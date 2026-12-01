@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "version": "3.9.5",
+  "title": "GregTech Leisure-Enhanced: 3.9.5",
+  "sections": [
+    {
+      "heading": "Update Notes",
+      "lines": [
+        "Universal Joint Factory restored its original structure, normal hatch mode, and Super Pattern Buffer order isolation.",
+        "Space-Based Endless Integrated Ore Processing Plant restored its Enhanced custom structure and JEI preview.",
+        "Fuxi Bagua Celestial Forge restored its Enhanced structure and JEI preview.",
+        "Restored Enhanced structures and JEI previews for Anti-Entropy Condensation Hub, Arcane Star Map, Light Dream Eater, Macro-Atomic Resonance Fragment Stripper, Quantum Siphon Matrix, Skeleton Shift Rift Machine, and Titan's Grip Earthbreaker. Anti-Entropy's blueprint block-collection animation is only enabled when using the ADD blueprint.",
+        "GTLAdditions updated to 3.6.3Custom.",
+        "Fixed file write failures when creating or deleting private dimensions on exFAT saves.",
+        "Added a new prefabricated dimension: Stone-Wood Forest Lake Park."
+      ]
+    }
+  ]
+}

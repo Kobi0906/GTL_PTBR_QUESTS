@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "version": "3.9.5",
+  "title": "GregTech Leisure-Enhanced: 3.9.5",
+  "sections": [
+    {
+      "heading": "Novidades da Atualização",
+      "lines": [
+        "A Fábrica Conjunta Universal (Universal Joint Factory) restaurou sua estrutura original, o modo de compartimento normal e o isolamento de pedidos do Conjunto de Padrões Super.",
+        "A Planta de Processamento de Minérios Integrada Sem Fim Baseada no Espaço restaurou a estrutura personalizada Enhanced e a pré-visualização no JEI.",
+        "A Fornalha Celestial Fuxi Bagua restaurou a estrutura Enhanced e a pré-visualização no JEI.",
+        "Restauradas as estruturas Enhanced e pré-visualizações no JEI para o Núcleo de Condensação Antientrópico, Mapa Estelar Arcano, Devorador de Sonhos de Luz, Descascador de Fragmentos de Ressonância Macroatômica, Matriz de Sifão Quântico, Máquina de Fenda de Mudança de Esqueleto e Escavadeira Garra de Titã. A animação de coleta de blocos do blueprint do Antientrópico só é ativada ao usar o blueprint ADD.",
+        "GTLAdditions atualizado para 3.6.3Custom.",
+        "Corrigida a falha de escrita de arquivos ao criar ou excluir dimensões privadas em saves no formato exFAT.",
+        "Adicionada uma nova dimensão pré-fabricada: Parque do Lago da Floresta de Pedra e Madeira."
+      ]
+    }
+  ]
+}

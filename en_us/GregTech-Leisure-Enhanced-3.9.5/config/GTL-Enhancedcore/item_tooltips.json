@@ -1,0 +1,2865 @@
+{
+  "schema": 1,
+  "items": {
+    "gtl_enhancedcore:adaptive_maintenance_hatch": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:assembling_plus": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:assembly_manager": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:basic_ore_processing_plant": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:causality_terminal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:central_teleporter": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:circuit_encoder_hatch": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:claim_replacement_terminal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:cloud_pattern_buffer": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:cloud_pattern_library": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:creative_computation_receiver_hatch": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:dragon_field_proliferation_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:ev_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:extreme_reactor": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:galaxy_connection_source_hatch": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:galaxy_connection_target_hatch": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:hadron_catalytic_refinery": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:high_flux_breeder_reactor": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:hv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:hydrothermal_leaching_complex": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:industrial_steam_platform": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:infinity_singularity_compressor": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:iv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:lanthanide_refining_hub": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:large_furnace": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:luv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:lv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:lv_wireless_charger": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_banded_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_banded_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_3_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_3_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_3_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_3_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_5_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_5_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_5_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_5_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_5_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_5_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_5_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_5_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_7_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_06": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_06_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_07": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_9_part_07_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_column_core_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_cross_joint": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_cross_joint_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_half_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_half_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_inner_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_inner_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_inverse_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_inverse_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_inverse_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_inverse_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_inverse_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_inverse_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_outer_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_outer_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_quarter_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_quarter_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_ribbed_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_ribbed_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_upper_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_upper_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_wall_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_wall_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_wide_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_wide_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_wide_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_architectural_wide_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:max_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:me_drive": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:mineral_liberation_flotation_complex": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:mixing_plus": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:mv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:mv_wireless_charger": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:neutron_control_factory": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_banded_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_banded_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_3_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_3_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_3_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_3_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_5_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_5_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_5_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_5_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_5_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_5_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_5_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_5_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_7_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_06": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_06_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_07": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_9_part_07_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_column_core_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_cross_joint": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_cross_joint_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_half_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_half_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_inner_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_inner_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_inverse_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_inverse_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_inverse_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_inverse_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_inverse_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_inverse_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_outer_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_outer_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_quarter_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_quarter_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_ribbed_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_ribbed_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_upper_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_upper_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_wall_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_wall_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_wide_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_wide_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_wide_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_architectural_wide_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:opv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:pattern_generator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:plasma_machine_tool": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:platinum_refining_matrix": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:plot_world_controller": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:portable_central_teleporter": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:processing_plus": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:quantum_data_access_hatch": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:quantum_mass_spectrum_array": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:separating_plus": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:star_core_stripper": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:stellar_confinement_fusion_reactor": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:stellar_vortex_space_station": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:superconducting_fusion_assembler": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_banded_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_banded_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_3_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_3_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_3_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_3_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_5_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_5_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_5_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_5_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_5_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_5_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_5_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_5_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_7_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_06": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_06_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_07": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_9_part_07_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_column_core_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_cross_joint": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_cross_joint_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_half_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_half_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_inner_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_inner_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_inverse_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_inverse_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_inverse_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_inverse_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_inverse_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_inverse_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_outer_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_outer_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_quarter_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_quarter_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_ribbed_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_ribbed_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_upper_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_upper_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_wall_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_wall_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_wide_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_wide_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_wide_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_architectural_wide_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uev_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_banded_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_banded_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_3_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_3_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_3_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_3_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_5_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_5_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_5_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_5_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_5_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_5_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_5_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_5_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_7_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_06": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_06_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_07": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_9_part_07_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_column_core_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_cross_joint": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_cross_joint_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_half_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_half_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_inner_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_inner_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_inverse_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_inverse_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_inverse_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_inverse_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_inverse_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_inverse_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_outer_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_outer_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_quarter_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_quarter_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_ribbed_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_ribbed_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_upper_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_upper_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_wall_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_wall_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_wide_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_wide_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_wide_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_architectural_wide_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uhv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_banded_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_banded_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_3_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_3_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_3_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_3_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_5_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_5_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_5_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_5_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_5_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_5_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_5_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_5_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_7_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_06": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_06_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_07": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_9_part_07_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_column_core_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_cross_joint": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_cross_joint_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_half_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_half_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_inner_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_inner_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_inverse_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_inverse_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_inverse_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_inverse_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_inverse_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_inverse_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_outer_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_outer_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_quarter_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_quarter_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_ribbed_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_ribbed_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_upper_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_upper_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_wall_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_wall_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_wide_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_wide_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_wide_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_architectural_wide_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uiv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:universal_joint_factory": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_banded_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_banded_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_3_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_3_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_3_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_3_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_5_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_5_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_5_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_5_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_5_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_5_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_5_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_5_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_7_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_06": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_06_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_07": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_9_part_07_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_column_core_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_cross_joint": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_cross_joint_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_half_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_half_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_inner_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_inner_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_inverse_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_inverse_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_inverse_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_inverse_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_inverse_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_inverse_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_outer_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_outer_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_quarter_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_quarter_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_ribbed_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_ribbed_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_upper_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_upper_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_wall_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_wall_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_wide_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_wide_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_wide_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_architectural_wide_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_banded_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_banded_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_3_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_3_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_3_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_3_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_5_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_5_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_5_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_5_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_5_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_5_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_5_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_5_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_7_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_06": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_06_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_07": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_9_part_07_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_column_core_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_cross_joint": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_cross_joint_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_half_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_half_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_inner_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_inner_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_inverse_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_inverse_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_inverse_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_inverse_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_inverse_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_inverse_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_outer_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_outer_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_quarter_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_quarter_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_ribbed_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_ribbed_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_upper_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_upper_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_wall_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_wall_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_wide_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_wide_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_wide_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_architectural_wide_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:uxv_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:virtual_marker": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:void_constrained_mining_field": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:weather_anchor": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_banded_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_banded_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_3_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_3_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_3_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_3_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_5_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_5_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_5_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_5_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_5_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_5_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_5_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_5_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_7_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_01": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_01_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_02": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_02_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_03": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_03_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_04": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_04_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_05": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_05_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_06": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_06_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_07": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_9_part_07_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_core": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_column_core_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_cross_joint": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_cross_joint_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_half_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_half_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_inner_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_inner_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_inverse_diagonal": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_inverse_diagonal_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_inverse_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_inverse_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_inverse_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_inverse_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_outer_corner": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_outer_corner_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_quarter_pillar": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_quarter_pillar_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_ribbed_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_ribbed_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_shallow_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_shallow_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_slope": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_slope_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_upper_slab": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_upper_slab_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_wall_panel": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_wall_panel_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_wide_beam": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_wide_beam_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_wide_post": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_architectural_wide_post_luminous": {
+      "mode": "default",
+      "lines": []
+    },
+    "gtl_enhancedcore:zpm_crystal_resonator": {
+      "mode": "default",
+      "lines": []
+    }
+  }
+}
