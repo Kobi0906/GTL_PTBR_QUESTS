@@ -1,0 +1,649 @@
+{
+  "source": "GregTech Leisure-增强版 4.2.zip",
+  "source_sha256": "7d0ed4ce588c8ea8c5895c736535d57ad03bdc3f79a37f1ee4640a2256f91916",
+  "minecraft": "1.20.1",
+  "forge": "47.4.16",
+  "excluded_client_mods": [
+    "GTL-SkyDirector-1.0.5.jar",
+    "JEIGuess-0.7.0.jar",
+    "JustEnoughResources-1.20.1-1.4.0.247.jar",
+    "ModernUI-Forge-1.20.1-3.12.0.1-universal.jar",
+    "MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+    "PackMenu-1.20.1-6.1.2.jar",
+    "chloride-FORGE-mc1.20.1-v1.8.1.jar",
+    "embeddium-0.3.31+mc1.20.1.jar",
+    "gpumemleakfix-1.20.1-1.8.jar",
+    "invtweaks-1.20.1-1.2.2.jar",
+    "jecharacters-1.20.1-forge-4.6.12.jar",
+    "jeiintegration_1.20.1-10.0.0.jar",
+    "oculus-mc1.20.1-1.8.0.jar",
+    "rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+    "texturescaler-1.20.1-forge-2.0.3.jar"
+  ],
+  "mods": {
+    "extendedae_plus_gtladd-1.0.3.jar": {
+      "sha256": "91135de0f3bd2be4bd3964d76fab4257fa08ab8afe356f271587ac2da41d2cde",
+      "source": "official 4.2 override"
+    },
+    "ftb-quests-forge-2001.4.22.jar": {
+      "sha256": "6b9cb292e75ee8424f8adae76d1bda2a962c40659507c220ecd2e741038ebc15",
+      "source": "official 4.2 override"
+    },
+    "GTL-Enhancedcore-7.8.3.jar": {
+      "sha256": "cba891979e1ac172b0462ac5135dae6ca70d3b5b75dd4e8399bb8b1e78cdab45",
+      "source": "official 4.2 override"
+    },
+    "gtladditions-3.6.12Custom_SubSpace.jar": {
+      "sha256": "859fb6a35afacf1c8ab0b780dccf7ad9d814a16c2b194c9aae914b20790cc889",
+      "source": "official 4.2 override"
+    },
+    "gtlcore-1.2.3.4-fix1.jar": {
+      "sha256": "a0e958b4c93cd24c0aed8b41f85e29c1e69220a4a2b365a839371563495f2b97",
+      "source": "official 4.2 override"
+    },
+    "GTMAdvancedHatch-1.20.1-0.1.10 fix10-Enhanced.jar": {
+      "sha256": "324c69d1c5ef3565e7331b80003aedefdf352e55832337be423f035ef7bd5f89",
+      "source": "official 4.2 override"
+    },
+    "gtmthings-1.3.5.fix.jar": {
+      "sha256": "8c17567cd4a0ca231cc2cd19877b3ebd14693bdaeb643ffcbf205c2b9b67be36",
+      "source": "official 4.2 override"
+    },
+    "questsadditions-1.4.7.jar": {
+      "sha256": "55400b976daa7b6cf059e40edefd71bd2be187d9631020a38f26327534b432f7",
+      "source": "official 4.2 override"
+    },
+    "renderpulse-forge-1.20.1-3.1.4.jar": {
+      "sha256": "3c54ee69dadcd56a6297a75f0ddfb042d43eac5c9494f45390e1249f424591f1",
+      "source": "official 4.2 override"
+    },
+    "ad_astra-forge-1.20.1-1.15.21.jar": {
+      "sha256": "d84dc1182b4c570d955df67b80703dc058ce944c7d9b0702e3577934c96d864c",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ae2wtlib-15.3.3-forge.jar": {
+      "sha256": "39e5cede37d5c6a07592d6c1e83398791e037f3d434bc44f7460cd085a4de5f4",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "appliedenergistics2-forge-15.4.10.jar": {
+      "sha256": "fbfee05c6674cb6b00fe425e945ca4818d41eb34069b60dcb4a36221a0390fcc",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "architectury-9.2.14-forge.jar": {
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "asynclogger-2.2.3+1.20.1-forge.jar": {
+      "sha256": "4f585ebbf9c78339138611845faa59fdde13c7d72841acf198a39b9448a2c126",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "botarium-forge-1.20.1-2.3.4.jar": {
+      "sha256": "470810a364ff4ad4d4fcd4e55798263938fc893970eacecc58e8b741a392b1cf",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "cloth-config-11.1.136-forge.jar": {
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "constructionwand-1.20.1-2.11.jar": {
+      "sha256": "b55ca6f0e734bad848adb06949675136f1d05cb4fb3efdde084c9842c40e1eec",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "curios-forge-5.14.1+1.20.1.jar": {
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "DefaultWorldType-1.20.1-4.0.5.jar": {
+      "sha256": "171d4a32f2f789b044f9e27e08420e3ecf8ac4e8b91fac31ef486785fbd04af4",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "extendedae_plus-1.5.4.1.jar": {
+      "sha256": "5aa20aa41d72d146d68b44a137fb73cfc81ce460af28bb6e86b31d5437c1d9e1",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "FastFurnace-1.20.1-8.0.2.jar": {
+      "sha256": "970c11c090e7a364e2e006aabb5e573f79901e710e97195334ee5802317776e8",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "FastSuite-1.20.1-5.1.2.jar": {
+      "sha256": "5e05cb3ce05785a0061a41b7a83443074a6c26dd7d9db75c453fa2487481d54e",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "FastWorkbench-1.20.1-8.0.4.jar": {
+      "sha256": "86d20c6879bf86ef76b3fd94998d3e5c3327acb5d5324b6eb0b5348354766620",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ferritecore-6.0.1-forge.jar": {
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "floatingexcavation-1.20.1.jar": {
+      "sha256": "58ae7fff5ba2c530f6d88cc194e513baa15c06dca6a186f9dad0ee4f2db2ee0b",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "FramedBlocks-9.4.3.jar": {
+      "sha256": "58f4a8d8fb759a9db8754d83461df1b7b2e94426888259286d3acc316e6c6589",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "fusion-1.3.16-forge-mc1.20.1.jar": {
+      "sha256": "a146fe1ccc05715b5e6e3d732c48fcb0ab1698b372e725c23d900b5efa46f349",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "Glodium-1.20-1.5-forge.jar": {
+      "sha256": "fc419cb5bf511750c0a2da498b925f5122ac4f78617aca6630fe80abf0b6f460",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "gtceu-1.20.1-1.4.4.jar": {
+      "sha256": "e7b5239e1fedd1096f55e9408cf673b01ddbed14c806f0368f02386137289f12",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "guideme-20.1.15.jar": {
+      "sha256": "cf8052ab3da121012efc59a20e731c24bfe7488dfa556c9b88809f42dea3b24a",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "Jade-1.20.1-Forge-11.13.3.jar": {
+      "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "jei-1.20.1-forge-15.49.0.200.jar": {
+      "sha256": "f61f8964725aa72a0d4affeb32184c642fd0e5807b73bd1495269f33d50a316b",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "kubejs-forge-2001.6.5-build.26.jar": {
+      "sha256": "1769312192fbf9d72f45054ba61130523bfb471b5f480a4bff8c210ec09400bb",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ldlib-forge-1.20.1-1.0.33.b.jar": {
+      "sha256": "5b1c73e63cd665249c79bd28146eac32a9f0838e1643e75b031d7062c393b86a",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "LibX-1.20.1-5.0.14.jar": {
+      "sha256": "6b795bbeeb320a4fc44438bec23f7937e8c70f7b87e809e044872e37a9ac1b27",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "mae2-2.0.0-alpha.jar": {
+      "sha256": "2263b0c468604cd8bf3b100f5b90e730ddf89af5bba31de223d7c0df208e9063",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "meplacementtool-2.1.4-forge1.20.1.jar": {
+      "sha256": "a5722272c5197d48fe4e7ababbea348b86e785490e6359d32a4b5c1c7f25cfad",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "merequester-forge-1.20.1-1.1.5.jar": {
+      "sha256": "119c23431ff06b1ebe57606daff460b7c74f74c8564a26f1cbac4cd3521968cd",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "modernfix-forge-5.27.92+mc1.20.1.jar": {
+      "sha256": "ffdcb06374ed4f867ebc0994f4c7063ad76d29530c00f27b53d34d4a6b8f627e",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "Placebo-1.20.1-8.6.3.jar": {
+      "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "polylib-forge-2000.0.3-build.143.jar": {
+      "sha256": "abf42a3240b083fc96b9c022a049323cd4130844fcef338e1ab8b2cd6502a04b",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "radium-mc1.20.1-0.12.4+git.26c9d8e.jar": {
+      "sha256": "b42584e2672d6b5329959ec2b0f342395b19389fed0ee4d86ea71072f42f77a0",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "Re-Avaritia-forged-1.20.1-1.3.8.3.jar": {
+      "sha256": "16bd812bc35657f2350f25546883ef09a647eff914fca43ee4e66ab45daf08b9",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "resourcefulconfig-forge-1.20.1-2.1.3.jar": {
+      "sha256": "c404b9e5cf8595427a72d4ca6ee5730289168762b463f169be3ae5dfe3727ded",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "resourcefullib-forge-1.20.1-2.1.29.jar": {
+      "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "rhino-forge-2001.2.3-build.10.jar": {
+      "sha256": "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "sgjourney-1.20.1-0.6.55.jar": {
+      "sha256": "cfaf939a4c2c8d6f49b21196cde128351f814cad9f9262cb3c9901c79cfacb77",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "Shrink-1.20.1-1.4.5.jar": {
+      "sha256": "a7af6dc3bc080c470a27ff691152c974bd13ce61e0c0948daf5eefece432abb1",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "SkyblockBuilder-1.20.1-5.1.33.jar": {
+      "sha256": "2973c5d8a0ce123f01ccd8597628f86da01593341101c2f3f2c97746965b074b",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ultimine_rewind-2.0.0.jar": {
+      "sha256": "885a3695c072f0ee444b647ab66974be68acf72c5789fdb84977e62a7aa29156",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "worldedit-mod-7.2.15.jar": {
+      "sha256": "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ae2ct-1.20.1-1.1.1.jar": {
+      "sha256": "0996cd736e5a951593f94125c059710800056de8def77995deb7ba6b50099367",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "alltheleaks-1.1.5-1.20.1-forge.jar": {
+      "sha256": "8c9a30ac9f4df04fb5067010ef88d7d92e3b510c183080390c4b3c6d8958c0c2",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "buildinggadgets2-1.0.8.jar": {
+      "sha256": "59efb399a4acdb69a01a970b1f1e3c5584495aabc726ff40857ab4aed9372c83",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ExtendedAE-1.20-1.4.19-forge.jar": {
+      "sha256": "89fc6d01d9799a0a06cc51d1230cbe238cd38501bc8396fd7fdf8ebe4a73c79e",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "FastLeafDecay-32.jar": {
+      "sha256": "ce48db06bfb5830c147969793771a8f8b5a5774b182543b906bc439efd4e9469",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ftb-chunks-forge-2001.3.8.jar": {
+      "sha256": "783f7aa42089b6f72500801284796f7cc8eb641ecddcf76f65bf586c017efb02",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ftb-essentials-forge-2001.2.4.jar": {
+      "sha256": "e0022bfe29dc10e373947701dae1bc4ce75ee15fe21f6d89269677fbb9aebf73",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ftb-library-forge-2001.2.13.jar": {
+      "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ftb-teams-forge-2001.3.2.jar": {
+      "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ftb-ultimine-forge-2001.1.8.jar": {
+      "sha256": "b80dde55b2c91fd27f09f15ed2aefb0756c7bd704316e488ae8a06b179e85730",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ftb-xmod-compat-forge-2.1.3.jar": {
+      "sha256": "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ftbbackups2-forge-1.20-1.0.23.jar": {
+      "sha256": "19cea280a56e533b9669d4f866aef38ebe54f6d8627efe6798016e17b6b4afda",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "Industrial Platform-1.20.1-2.0.1.jar": {
+      "sha256": "840a4c45b5f6100318be964f1c701aa36e217b6f85914b4eeecb431e459c1851",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "mixinextrasneoonforgefix-1.0.0.jar": {
+      "sha256": "f050fc15428cd7e8f358ae62d5389b3eed655b51959f35f3dc10375ed736bc9e",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "pipez-forge-1.20.1-1.2.26.jar": {
+      "sha256": "f692b0a24c46c954358db8535248021deaf3399973c4e746ba1e3e115a8a48c9",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "quest_enhance-1.20.1-forge-3.15.jar": {
+      "sha256": "2af103d086a479f016cd8b7f95669e8628615d4d07f141d4e1ed193a6da9e321",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "sophisticatedbackpacks-1.20.1-3.26.20.2248.jar": {
+      "sha256": "b1fade5591f6a27e096e5c61c795ece5bcf2299b9110893e5fde323b06fec029",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "sophisticatedcore-1.20.1-1.5.33.2475.jar": {
+      "sha256": "86a944ab17ce7939f459096f219ef056c0246dd2053aa318be88e9e69af9fd87",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "sophisticatedstorage-1.20.1-1.5.17.2230.jar": {
+      "sha256": "4130be3f6c1cb8efd6ee194ea9c0f2fbf5bc40007124a1b4860a3dd982454fc4",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "ToolBelt-1.20.1-1.20.03.jar": {
+      "sha256": "9c1b8c52d848055d7a4c60989f5b36247431c11d84a2e2975bb1ccfca2663030",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "TravelAnchors-1.20.1-5.0.1.jar": {
+      "sha256": "12fe743ffc70809c16cddd57fdf14e4e2a4b2bb0a168129f645e5e1aba467438",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "usclb-0.0.26.jar": {
+      "sha256": "e0783a0698022a99890dfa98bafa04abe1ffcba98361dcb1be333b62cdd9a105",
+      "source": "official 4.2 manifest verified SHA1 from existing Prism binary"
+    },
+    "GTL-EL-0.2.9.jar": {
+      "sha256": "7e410499d5369d334d705c8fc3a24d22998b79b20adf83f2f9f1246551e4316a",
+      "source": "user supplied addon"
+    },
+    "GTL-Supb-5.9.2.jar": {
+      "sha256": "9122abd9bc6a48b1ef4b2bccea08bde75b04dd7bc0d479a0cd0890094daf7640",
+      "source": "user supplied addon"
+    },
+    "hk3gtl-1.4.15.jar": {
+      "sha256": "6f0cf052919a5b7b0dac0d489f25ac11a8742745d4851646e78f46c47bc7a223",
+      "source": "user supplied addon"
+    },
+    "hk3gtl-quest-relay-1.0.1.jar": {
+      "sha256": "2ce310fd7ba4790a632ba146288f4fe36f8a64002815c2b5847dafa79872fb00",
+      "source": "user supplied addon"
+    },
+    "configuration-forge-1.20.1-2.2.1.jar": {
+      "sha256": "689b9f7a06928ac6a8da2b6976acf8ad3a52487eb55869101daa3dd8ee6fada8",
+      "source": "verified published 4.0.2 server explicit dependency"
+    }
+  },
+  "overrides": [
+    "config/ad_astra-client.jsonc",
+    "config/ad_astra.jsonc",
+    "config/ae2ct-client.toml",
+    "config/aea-client.toml",
+    "config/aewireless.yaml",
+    "config/alltheleaks.json",
+    "config/asynclogger.toml",
+    "config/avaritia-common.toml",
+    "config/buildinggadgets2-common.toml",
+    "config/camera-client.toml",
+    "config/chloride-client.toml",
+    "config/chloride-client.toml_backup1",
+    "config/chloride-client.toml_backup2",
+    "config/constructionwand-client.toml",
+    "config/curios-client.toml",
+    "config/curios-common.toml",
+    "config/embeddium++.toml",
+    "config/embeddium-fingerprint.json",
+    "config/embeddium-mixins.properties",
+    "config/embeddium-options.json",
+    "config/entityculling.json",
+    "config/expatternprovider-common.toml",
+    "config/extendedae_plus-common.toml",
+    "config/extendedae_plus.yaml",
+    "config/extendedae_plus_gtladd.yaml",
+    "config/fastbench.cfg",
+    "config/fastsuite.cfg",
+    "config/ferritecore-mixin.toml",
+    "config/fluxnetworks-client.toml",
+    "config/fluxnetworks-common.toml",
+    "config/flywheel-client.toml",
+    "config/fml.toml",
+    "config/forge-client.toml",
+    "config/framedblocks-client.toml",
+    "config/framedblocks-common.toml",
+    "config/ftbbackups2.json",
+    "config/ftbxmodcompat.snbt",
+    "config/graphene-common.toml",
+    "config/gtceu.yaml",
+    "config/gtladditions-client.yaml",
+    "config/gtladditions.yaml",
+    "config/gtlcore-pre-categories-15934542655325353189.yaml.bak",
+    "config/gtlcore-pre-categories-6605591608192372763.yaml.bak",
+    "config/gtlcore-pre-categories-952036226893701090.yaml.bak",
+    "config/gtlcore.yaml",
+    "config/gtlsw-common.toml",
+    "config/gtl_extend.yaml",
+    "config/gtmadvancedhatch.yaml",
+    "config/guideme.toml",
+    "config/ibeeditor-client.json",
+    "config/ibeeditor-common.json",
+    "config/ibeeditor-vault.dat",
+    "config/imblocker.json",
+    "config/inventorysorter-client.toml",
+    "config/invtweaks-client.toml",
+    "config/jecharacters.toml",
+    "config/jeiguess-client.toml",
+    "config/jeiguess-part.json",
+    "config/jeiguess-pinyin.json",
+    "config/jeiguess-whole.json",
+    "config/jeiguess_history.json",
+    "config/jeiintegration-client.toml",
+    "config/jeirender-client.toml",
+    "config/jeresources-common.toml",
+    "config/jeresources.toml",
+    "config/kiwi-client.yaml",
+    "config/kiwi-common.yaml",
+    "config/laserio-common.toml",
+    "config/lithium.properties",
+    "config/mae2-common.toml",
+    "config/mae2a-common.toml",
+    "config/meplacementtool-client.toml",
+    "config/meplacementtool-common.toml",
+    "config/merequester-common.toml",
+    "config/modernfix-common.toml",
+    "config/modernfix-mixins.properties",
+    "config/MouseTweaks.cfg",
+    "config/oculus.properties",
+    "config/packetfixer.properties",
+    "config/packmenu.cfg",
+    "config/patchouli-client.toml",
+    "config/polymorph-integrations.toml",
+    "config/ponder-client.toml",
+    "config/ponderer-client.toml",
+    "config/questsadditions-client.toml",
+    "config/quest_enhance-client.toml",
+    "config/ramization-common.toml",
+    "config/registerhelper-common.toml",
+    "config/remakefactory-common.toml",
+    "config/renderpulse-client.toml",
+    "config/renderscale.json5",
+    "config/resourceful-config-web.json",
+    "config/sampleintegration-common.toml",
+    "config/sgjourney-client.toml",
+    "config/sgjourney-common.toml",
+    "config/shimmer-client.toml",
+    "config/shrink-common.toml",
+    "config/sidebar_buttons.json",
+    "config/sodium-extra-options.json",
+    "config/sodium-extra.properties",
+    "config/sophisticatedbackpacks-common.toml",
+    "config/sophisticatedcore-client.toml",
+    "config/sophisticatedcore-common.toml",
+    "config/sophisticatedstorage-client.toml",
+    "config/sophisticatedstorage-common.toml",
+    "config/storagedrawers-client.toml",
+    "config/storagedrawers-common.toml",
+    "config/texturescaler-client.toml",
+    "config/toolbelt-client.toml",
+    "config/toolbelt-common.toml",
+    "config/transition.json",
+    "config/trender.json",
+    "config/ultimine_rewind-common.toml",
+    "config/useless_mod-common.toml",
+    "config/waterconfig.toml",
+    "config/ae2/client.json",
+    "config/ae2/common.json",
+    "config/ae2/common.json.bak",
+    "config/asynclogger/default.toml",
+    "config/avaritia/singularities/spacetime.json",
+    "config/de/mari_023/ae2wtlib.json5",
+    "config/defaultworldtype/biomes.txt",
+    "config/defaultworldtype/client-config.toml",
+    "config/defaultworldtype/world-presets.txt",
+    "config/e33chat/e33chat-client.toml",
+    "config/extendedae_plus/pinned_providers.json",
+    "config/extendedae_plus/recipe_type_names.json",
+    "config/ftbquests/quests/chapter_groups.snbt",
+    "config/ftbquests/quests/data.snbt",
+    "config/ftbquests/quests/chapters/06D08E7D80EB667F.snbt",
+    "config/ftbquests/quests/chapters/101C3C3848E97273.snbt",
+    "config/ftbquests/quests/chapters/1051E55CD6BF7E7B.snbt",
+    "config/ftbquests/quests/chapters/219401C56581188F.snbt",
+    "config/ftbquests/quests/chapters/23041C2CD2A7311B.snbt",
+    "config/ftbquests/quests/chapters/2366BEB7A81C122D.snbt",
+    "config/ftbquests/quests/chapters/2FBFEED9D83F24B7.snbt",
+    "config/ftbquests/quests/chapters/396EC5E3BC3FE314.snbt",
+    "config/ftbquests/quests/chapters/40507AA144BC3D21.snbt",
+    "config/ftbquests/quests/chapters/508EE47AA8D412FC.snbt",
+    "config/ftbquests/quests/chapters/576CB57EB6B77F84.snbt",
+    "config/ftbquests/quests/chapters/5786819A13D84D25.snbt",
+    "config/ftbquests/quests/chapters/5BC229BEA6EC2A7A.snbt",
+    "config/ftbquests/quests/chapters/5BE61467767CD2D5.snbt",
+    "config/ftbquests/quests/chapters/5D8BD23AA2113DC2.snbt",
+    "config/ftbquests/quests/chapters/606A554994C6B31D.snbt",
+    "config/ftbquests/quests/chapters/60BA9706123A0538.snbt",
+    "config/ftbquests/quests/chapters/65B7D8575F62632F.snbt",
+    "config/ftbquests/quests/chapters/788FB2D4EABACF18.snbt",
+    "config/ftbquests/quests/chapters/stargate.snbt",
+    "config/ftbquests/quests/chapters/zpm.snbt",
+    "config/ftbquests/quests/lang/en_us.snbt",
+    "config/ftbquests/quests/lang/zh_cn.snbt",
+    "config/ftbquests/quests/reward_tables/10ae.snbt",
+    "config/ftbquests/quests/reward_tables/5663b9afadbde9f2.snbt",
+    "config/ftbquests/quests/reward_tables/570444193a8f7396.snbt",
+    "config/ftbquests/quests/reward_tables/5fc539ec684af2b7.snbt",
+    "config/ftbquests/quests/reward_tables/6003aa3d419b17e9.snbt",
+    "config/ftbquests/quests/reward_tables/7e9f75f17432036a.snbt",
+    "config/ftbquests/quests/reward_tables/ae.snbt",
+    "config/GTL-Enhancedcore/ae_pins.json",
+    "config/GTL-Enhancedcore/builder.toml",
+    "config/GTL-Enhancedcore/changelog.json",
+    "config/GTL-Enhancedcore/cloud-terminal-views.json",
+    "config/GTL-Enhancedcore/common.toml",
+    "config/GTL-Enhancedcore/copy_keys.json",
+    "config/GTL-Enhancedcore/galaxy_connections.txt",
+    "config/GTL-Enhancedcore/galaxy_effects.properties",
+    "config/GTL-Enhancedcore/infinity_singularity_recipes.json",
+    "config/GTL-Enhancedcore/item_tooltips.json",
+    "config/GTL-Enhancedcore/item_tooltips.json1",
+    "config/GTL-Enhancedcore/preview.properties",
+    "config/GTL-Enhancedcore/startup.properties",
+    "config/GTL-Enhancedcore/terminal_dismantle.properties",
+    "config/GTL-Enhancedcore/pattern-generator-presets/preset-1c63afc6-f96b-4964-b62f-efadb8d02af1.json",
+    "config/GTL-Enhancedcore/pattern-generator-presets/preset-4a22520a-d6d2-4d1a-9e5b-9a763ae24dc8.json",
+    "config/GTL-Enhancedcore/pattern-generator-presets/preset-4ef0c9bd-461e-4099-977e-50aec1280bf0.json",
+    "config/GTL-Enhancedcore/pattern-generator-presets/preset-53ca5867-b5ff-4281-b013-bfe682b5a0ae.json",
+    "config/GTL-Enhancedcore/pattern-generator-presets/preset-fd2ccd1f-4413-4ec0-9a11-4cbdf06b06f8.json",
+    "config/gtlcore/pattern_modifier.json",
+    "config/jade/hide-blocks.json",
+    "config/jade/hide-entities.json",
+    "config/jade/jade.json",
+    "config/jade/plugins.json",
+    "config/jade/sort-order.json",
+    "config/jei/blacklist.cfg",
+    "config/jei/blacklist.json",
+    "config/jei/ingredient-list-mod-sort-order.ini",
+    "config/jei/ingredient-list-type-sort-order.ini",
+    "config/jei/jei-client.ini",
+    "config/jei/jei-colors.ini",
+    "config/jei/jei-debug.ini",
+    "config/jei/jei-mod-id-format.ini",
+    "config/jei/recipe-category-sort-order.ini",
+    "config/ModernUI/bootstrap.properties",
+    "config/ModernUI/client.toml",
+    "config/ModernUI/common.toml",
+    "config/ModernUI/text.toml",
+    "config/nebula/industrial_platform/common.toml",
+    "config/ponderer/.initialized",
+    "config/ponderer/scripts/advanced_assembly_line.json",
+    "config/ponderer/scripts/data_bank.json",
+    "config/ponderer/scripts/steam_integrated_ore_processing_center.json",
+    "config/ponderer/structures/basic.nbt",
+    "config/ponderer/structures/basic_l.nbt",
+    "config/ponderer/structures/basic_s.nbt",
+    "config/ponderer/structures/basic_xl.nbt",
+    "config/ponderer/structures/basic_xs.nbt",
+    "config/ponderer/structures/basic_xxl.nbt",
+    "config/ponderer/structures/jhzz.nbt",
+    "config/ponderer/structures/jinjiezhuangpeixian.nbt",
+    "config/ponderer/structures/sjk.nbt",
+    "config/ponderer/structures/tkdt.nbt",
+    "config/ponderer/structures/tyjgc.nbt",
+    "config/ponderer/structures/zqkc.nbt",
+    "config/quest_enhance/pack.mcmeta",
+    "config/quest_enhance/assets/quest_enhance/textures/ftb/clipboard_1792855000918.png",
+    "config/quest_enhance/assets/quest_enhance/textures/ftb/clipboard_1792855006515.png",
+    "config/quest_enhance/assets/quest_enhance/textures/ftb/clipboard_1793526139384.png",
+    "config/quest_enhance/assets/quest_enhance/textures/ftb/clipboard_1793526167166.png",
+    "config/quest_enhance/assets/quest_enhance/textures/ftb/clipboard_1793526418875.png",
+    "config/quest_enhance/assets/quest_enhance/textures/ftb/clipboard_1793526457330.png",
+    "config/quest_enhance/assets/quest_enhance/textures/ftb/clipboard_1796985536405.png",
+    "config/registerhelper/recipe_blacklist.json",
+    "config/registerhelper/recipe_overrides.json",
+    "config/skyblockbuilder/customization.json5",
+    "config/skyblockbuilder/dimensions.json5",
+    "config/skyblockbuilder/inventory.json5",
+    "config/skyblockbuilder/permissions.json5",
+    "config/skyblockbuilder/spawn.json5",
+    "config/skyblockbuilder/starter_inventory.json5",
+    "config/skyblockbuilder/structures.json5",
+    "config/skyblockbuilder/templates.json5",
+    "config/skyblockbuilder/world.json5",
+    "config/skyblockbuilder/data/biomes.txt",
+    "config/skyblockbuilder/data/carvers.txt",
+    "config/skyblockbuilder/data/dimensions.txt",
+    "config/skyblockbuilder/data/features.txt",
+    "config/skyblockbuilder/data/structures.txt",
+    "config/skyblockbuilder/templates/default.nbt",
+    "config/skyblockbuilder/templates/skyword.nbt",
+    "config/spark/config.json",
+    "config/travelanchors/client.json5",
+    "config/travelanchors/common.json5",
+    "config/worldedit/worldedit.properties",
+    "defaultconfigs/ftbessentials-server.snbt",
+    "defaultconfigs/ftbchunks/client-config.snbt",
+    "defaultconfigs/ftbchunks/ftbchunks-world.snbt",
+    "defaultconfigs/ftblibrary/ftblibrary-client.snbt",
+    "defaultconfigs/ftbquests/client-config.snbt",
+    "defaultconfigs/ftbultimine/ftbultimine-client.snbt",
+    "defaultconfigs/ftbultimine/ftbultimine-server.snbt",
+    "defaultconfigs/ftbxmodcompat/ftbxmodcompat.snbt",
+    "kubejs/assets/ftbquests/textures/picture/002.png",
+    "kubejs/client_scripts/fragile_toolkit.js",
+    "kubejs/client_scripts/jei_visibility.js",
+    "kubejs/config/client.properties",
+    "kubejs/config/common.properties",
+    "kubejs/config/kirin.json",
+    "kubejs/config/probejs.json",
+    "kubejs/data/expatternprovider/loot_tables/blocks/ex_emc_interface.json",
+    "kubejs/data/gtlcore/recipes/machine_monitor_linker.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/compressed_t1.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/compressed_t2.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/compressed_t3.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/compressed_t4.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/compressed_t5.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/fusion_t1.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/fusion_t2.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/fusion_t3.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/fusion_t4.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/fusion_t5.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/nano_t1.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/nano_t2.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/nano_t3.json",
+    "kubejs/data/gtl_enhancedcore/advancements/series_quests/nano_t4.json",
+    "kubejs/data/kubejs/dimension/flat.json",
+    "kubejs/data/kubejs/dimension_type/create.json",
+    "kubejs/data/kubejs/dimension_type/flat.json",
+    "kubejs/data/minecraft/tags/dimension/is_overworld.json",
+    "kubejs/server_scripts/bug144_rubber.js",
+    "kubejs/server_scripts/bug156_silicon.js",
+    "kubejs/server_scripts/command_tools.js",
+    "kubejs/server_scripts/enhanced_echo_unification.js",
+    "kubejs/server_scripts/enhanced_ingot_dust.js",
+    "kubejs/server_scripts/enhanced_ore_pack.js",
+    "kubejs/server_scripts/enhanced_rule_edits.js",
+    "kubejs/server_scripts/enhanced_rule_tags.js",
+    "kubejs/startup_scripts/disabled_rockets.js",
+    "kubejs/startup_scripts/enhanced_items.js",
+    "kubejs/startup_scripts/retained_space_materials.js",
+    "kubejs/startup_scripts/ui_application.js",
+    "kubejs/startup_scripts/ui_builder.js",
+    "kubejs/startup_scripts/ui_settings.js",
+    "config/ftbquests/quests/chapters/gtlsupb.snbt"
+  ],
+  "reward_table_numeric_ids": [
+    "48BE8F127C76A428",
+    "5663B9AFADBDE9F2",
+    "570444193A8F7396",
+    "5715FCEEF2D8BB4D",
+    "5FC539EC684AF2B7",
+    "6003AA3D419B17E9",
+    "7E9F75F17432036A"
+  ],
+  "missing_reward_table_ids": [],
+  "status": "local RC1, not published",
+  "translation_scope": {
+    "base": "PT-BR, EN-US (32 files) and original ZH",
+    "addons": "GTL-EL and HK3 embedded quest templates; Supb external chapter",
+    "resourcepack": "PT-BR and EN-US supplement; no private Flashback"
+  }
+}

@@ -1,0 +1,1612 @@
+{
+	autofocus_id: "1FE1D0DA06A31F1B"
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "gtlsupb"
+	group: ""
+	hide_quest_until_deps_complete: true
+	icon: "gtlsupb:weihe_pattern_assembly"
+	id: "52D50E9C1FE38E9C"
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["&l&aGTL-Supb é um mod complementar exclusivo do modpack GTL", "&l&aEsta árvore de missões apresenta as novas máquinas, escotilhas e recursos do mod", "&l&aFeedback QQ: 2700644513", "&l&aGrupo da Comunidade: 1109187746"]
+			icon: "gtlsupb:weihe_pattern_assembly"
+			id: "1FE1D0DA06A31F1B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53F50E9E1A90F44C"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B0589AF859F8C8F"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "24B94AC37E3AE497"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F169011AD579552"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6157317E526FD299"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45CA889F6131F0B3"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A7EE268B9AD8255"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13A0DB45450FF1B4"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57818B5FDD314CDD"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5EA7DC0A6F1BBA63"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.8d
+			subtitle: "&l&dAutor"
+			tasks: [{
+				id: "1E7EB987FD2D42B9"
+				title: "GTL-Supb"
+				type: "checkmark"
+			}]
+			title: "GTL-Supb"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão ULV]", "&l&6[Lista as máquinas e componentes do mod desbloqueáveis neste tier]", "&l&6[Clique nos nós abaixo para ver]"]
+			icon: "kubejs:suprachronal_ulv"
+			id: "562EB83A48E59D59"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C351E6C66599A17"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "17A7D346C22A3AA5"
+				title: "ULV"
+				type: "checkmark"
+			}]
+			title: "ULV"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão LV]", "&l&6[Inclui a série de Energia a Vapor, o Sifão de Matéria Cósmica e as escotilhas Nebulosa]", "&l&6[Clique nos nós abaixo para ver]"]
+			icon: "kubejs:suprachronal_lv"
+			id: "138CA5342CFACD03"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "35BBEC2C49552DC2"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "3592449E0CF8FB06"
+				title: "LV"
+				type: "checkmark"
+			}]
+			title: "LV"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão MV]", "&l&6[Inclui a Fábrica Universal e outros conteúdos do mod]", "&l&6[Clique nos nós abaixo para ver]"]
+			icon: "kubejs:suprachronal_mv"
+			id: "384EA0166EC4B811"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D89F6EE01069663"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "73F14279EC62F235"
+				title: "MV"
+				type: "checkmark"
+			}]
+			title: "MV"
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão HV]", "&l&6[Inclui a Escotilha Nebulosa de Vapor de Estoque ME, LingZhu e MoWan]", "&l&6[Clique nos nós abaixo para ver]"]
+			icon: "kubejs:suprachronal_hv"
+			id: "0682A2504A146765"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "76CB2173F1ED0336"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "519962667954C318"
+				title: "HV"
+				type: "checkmark"
+			}]
+			title: "HV"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão EV]", "&l&6[Inclui a Forja Alquímica e outros conteúdos do mod]", "&l&6[Clique nos nós abaixo para ver]"]
+			icon: "kubejs:suprachronal_ev"
+			id: "3F7778EA19E87D65"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19458494A5F4958A"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "703CA901B7CAE47F"
+				title: "EV"
+				type: "checkmark"
+			}]
+			title: "EV"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão IV]", "&l&6[Ainda não há nós de missão exclusivos do mod neste tier]", "&l&6[Basta continuar avançando na linha principal]"]
+			icon: "kubejs:suprachronal_iv"
+			id: "4621987C4F72D803"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D574709F656C443"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "3C7DBC855C35FEB6"
+				title: "IV"
+				type: "checkmark"
+			}]
+			title: "IV"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão LuV]", "&l&6[Inclui máquinas de dados e computação Hiperlimite, como a Matriz de Armazenamento Holográfico e o Motor de Ponto Flutuante]", "&l&6[Clique nos nós abaixo para ver]"]
+			icon: "kubejs:suprachronal_luv"
+			id: "4E523E8E26C5622F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13CC664D4A09DF00"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "676C8C0BC83B2743"
+				title: "LuV"
+				type: "checkmark"
+			}]
+			title: "LuV"
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão ZPM]", "&l&6[Ainda não há nós de missão exclusivos do mod neste tier]", "&l&6[Basta continuar avançando na linha principal]"]
+			icon: "kubejs:suprachronal_zpm"
+			id: "1226EFE60A466456"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "745A41D1C8498EB4"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "69AA95B700FB49CE"
+				title: "ZPM"
+				type: "checkmark"
+			}]
+			title: "ZPM"
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão UV]", "&l&6[Ainda não há nós de missão exclusivos do mod neste tier]", "&l&6[Basta continuar avançando na linha principal]"]
+			icon: "kubejs:suprachronal_uv"
+			id: "1C8E0FCDE934C21D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D68315FBF88FD47"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "7A148D28AC3502A3"
+				title: "UV"
+				type: "checkmark"
+			}]
+			title: "UV"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão UHV]", "&l&6[Ainda não há nós de missão exclusivos do mod neste tier]", "&l&6[Basta continuar avançando na linha principal]"]
+			icon: "kubejs:suprachronal_uhv"
+			id: "1F612AF3FE5825C7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27D78CBEEAACFB68"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "549E35908D69D431"
+				title: "UHV"
+				type: "checkmark"
+			}]
+			title: "UHV"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão UEV]", "&l&6[Ainda não há nós de missão exclusivos do mod neste tier]", "&l&6[Basta continuar avançando na linha principal]"]
+			icon: "kubejs:suprachronal_uev"
+			id: "4E503983AC2169A7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "32CACE4981287FFB"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "3F354ADD919A0B4C"
+				title: "UEV"
+				type: "checkmark"
+			}]
+			title: "UEV"
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão UIV]", "&l&6[Ainda não há nós de missão exclusivos do mod neste tier]", "&l&6[Basta continuar avançando na linha principal]"]
+			icon: "kubejs:suprachronal_uiv"
+			id: "314D10A882357AE3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6904217D7DCF9A18"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "05E53ADB937CA4C8"
+				title: "UIV"
+				type: "checkmark"
+			}]
+			title: "UIV"
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão UXV]", "&l&6[Ainda não há nós de missão exclusivos do mod neste tier]", "&l&6[Basta continuar avançando na linha principal]"]
+			icon: "kubejs:suprachronal_uxv"
+			id: "20656E0307B2884D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E6C81274E3D99D1"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "064C13C93EAE2FB0"
+				title: "UXV"
+				type: "checkmark"
+			}]
+			title: "UXV"
+			x: 18.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão OpV]", "&l&6[Inclui o Corrosor Químico Abissal e a Matriz de Montagem por Derivação de Ordem]", "&l&6[Clique nos nós abaixo para ver]"]
+			icon: "kubejs:suprachronal_opv"
+			id: "7F7FA38B88D949F9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "794834F0913C0EDF"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.05d
+			tasks: [{
+				id: "11E08AFEF4B7F3D3"
+				title: "OpV"
+				type: "checkmark"
+			}]
+			title: "OpV"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Tier de Tensão MAX]", "&l&6[Inclui as megaestruturas de endgame do mod e as escotilhas Nebulosa]", "&l&6[Clique nos nós abaixo para ver]"]
+			icon: "kubejs:suprachronal_max"
+			id: "0E3BEE2B2FB8C020"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "348573235A7EDDAD"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.45d
+			tasks: [{
+				id: "127B4AC84904F740"
+				title: "MAX"
+				type: "checkmark"
+			}]
+			title: "MAX"
+			x: 21.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["562EB83A48E59D59"]
+			description: ["&b&lFragment World Collector", "&7&oRecolha fragmentos dispersos nas fendas de um mundo despedaçado.", "", "&e▸ Coleta", "&f  Opera com paralelismo infinito, recolhendo fragmentos nas fendas do mundo despedaçado.", "&e▸ Produção", "&f  A chance de produção aumenta com a quantidade de entrada; aceita receitas de probabilidade inversa.", "&e▸ Recompensas", "&f  Complete a missão para receber três hatches ME como recompensa."]
+			id: "1701C3A35343E5A7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2CD9ABBDC0AF0687"
+					item: "gtceu:me_dual_hatch_stock_part_machine"
+					type: "item"
+				}
+				{
+					id: "2E259E318D843FAB"
+					item: "gtceu:me_extended_export_buffer"
+					type: "item"
+				}
+				{
+					id: "501BA2F4FED1EE1F"
+					item: "gtceu:tag_filter_me_stock_bus_part_machine"
+					type: "item"
+				}
+			]
+			size: 1.15d
+			tasks: [{
+				id: "358E1E5F27E73E8E"
+				item: "gtlsupb:fragment_world_collector"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["562EB83A48E59D59"]
+			description: ["&b&lPrimitive Stone Furnace", "&7&oFunda tudo da maneira mais simples.", "", "&e▸ Fundição", "&f  Executa receitas de fundição com paralelismo infinito. Consulte a categoria de fundição no JEI.", "&e▸ Recompensas", "&f  Complete a missão para receber três hatches ME como recompensa."]
+			id: "37EDCA0D8470FEEB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "00E90B7EF21325C5"
+					item: "gtceu:me_dual_hatch_stock_part_machine"
+					type: "item"
+				}
+				{
+					id: "5D36D99C961C8FF8"
+					item: "gtceu:me_extended_export_buffer"
+					type: "item"
+				}
+				{
+					id: "37D5019BC65EABEF"
+					item: "gtceu:tag_filter_me_stock_bus_part_machine"
+					type: "item"
+				}
+			]
+			size: 1.15d
+			tasks: [{
+				id: "48BB3C0DD1A1712C"
+				item: "gtlsupb:primitive_stone_furnace"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&aResgatável Repetidamente", "&l&6[Este ramo reúne os recursos de conveniência e ferramentas úteis do mod]", "&l&6[As recompensas das missões relacionadas podem ser resgatadas repetidamente]"]
+			icon: "gtceu:chocolate_coin"
+			id: "290E970D1EB26270"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2952AB21FE44AF25"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "60B9D861521C83F4"
+				title: "Pode"
+				type: "checkmark"
+			}]
+			title: "Pode"
+			x: -2.7d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["290E970D1EB26270"]
+			description: ["&b&lSuper Terminal", "&7&oUm terminal controla toda a estrutura da fábrica.", "", "&e▸ Construir/desmontar", "&f  Constrói ou desmonta multiblocos completos em um clique; a operação é processada imediatamente.", "&e▸ Verificação da estrutura", "&f  Localiza e destaca automaticamente as posições incorretas.", "&e▸ Integração ME", "&f  Após vincular a rede, completa automaticamente blocos ausentes e fabrica os materiais faltantes.", "&e▸ Opções de colocação", "&f  Sem hatches, substituição, espelhamento, número de repetições e modo de desmontagem.", "&e▸ Recuperação de produtos", "&f  Os produtos desmontados podem entrar na célula do Super Terminal ou diretamente na ME."]
+			icon: "gtlsupb:super_terminal"
+			id: "4763810CF1CEFD7E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "169269849D1C5A35"
+				item: "gtlsupb:super_terminal"
+				type: "item"
+			}]
+			size: 1.3d
+			tasks: [{
+				id: "6990AEAB5DB771B5"
+				title: "hiperterminal"
+				type: "checkmark"
+			}]
+			title: "hiperterminal"
+			x: -2.7d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["290E970D1EB26270"]
+			description: ["&b&lNebula Unified Function Hub", "&7&oDrives, missões FTB e computação overlimit em um só lugar.", "", "&e▸ ME Drive", "&f  Os slots aceitam apenas células de armazenamento AE e podem puxá-las automaticamente da rede.", "&e▸ Crafting CPU Overlimit", "&f  Paralelismo 64, coprocessadores 64, armazenamento disponível até Long.MAX_VALUE.", "&e▸ Missões FTB", "&f  É possível alternar detecção, envio automático e armazenamento das recompensas na rede ME correspondente."]
+			icon: "gtlsupb:nebula_unified_function_hub"
+			id: "40F6C605775D9A4F"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "51A146CF5C0BB4B3"
+				item: "gtlsupb:nebula_unified_function_hub"
+				type: "item"
+			}]
+			size: 1.3d
+			tasks: [{
+				id: "073E661FDEB8E9F6"
+				title: "Hub de Funções Unificado Nebulosa"
+				type: "checkmark"
+			}]
+			title: "Hub de Funções Unificado Nebulosa"
+			x: -2.7d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Melhorias de integração para FTB Quests, FTB Chunks/Mapa e AE2]", "&l&6[Abra os nós abaixo para ver cada recurso]"]
+			icon: "gtlcore:max_sensor"
+			id: "02FC6637E7BC5C63"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "330EC956D85F8893"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "672D636020FA3157"
+				title: "Descrição"
+				type: "checkmark"
+			}]
+			title: "Descrição"
+			x: -4.3d
+			y: 0.0d
+		}
+		{
+			dependencies: ["02FC6637E7BC5C63"]
+			description: ["Função", "&l&6[Recompensas de missão podem ser enviadas diretamente para a rede ME vinculada]", "&l&6[Segure ALT em uma missão repetível para abrir a interface de envio contínuo]"]
+			icon: "ftbquests:book"
+			id: "5FD85F96FD14245C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "39D581D73E7DCB45"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.05d
+			tasks: [{
+				id: "7AF1E95F43B61C84"
+				title: "Tarefas"
+				type: "checkmark"
+			}]
+			title: "Tarefas"
+			x: -4.3d
+			y: 1.5d
+		}
+		{
+			dependencies: ["02FC6637E7BC5C63"]
+			description: ["Função", "&l&6[Suporta seleção retangular para reivindicar e forçar o carregamento de chunks em lote]", "&l&cO botão de ajuste fica no canto superior direito da interface de carregamento forçado"]
+			icon: "minecraft:filled_map"
+			id: "789A1A1C73C29AFF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65CD5D07B8197759"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.05d
+			tasks: [{
+				id: "681AF37355E93B21"
+				title: "Mapa"
+				type: "checkmark"
+			}]
+			title: "Mapa"
+			x: -4.3d
+			y: 3.0d
+		}
+		{
+			dependencies: ["02FC6637E7BC5C63"]
+			description: ["Função", "&l&6[No terminal, pressione G em um item fabricável para ir até a posição do padrão correspondente]"]
+			icon: "ae2:controller"
+			id: "08DD8DEC5967AADD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "719C81405C37B5E3"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.05d
+			tasks: [{
+				id: "0FF30F6753E61E79"
+				title: "AE"
+				type: "checkmark"
+			}]
+			title: "AE"
+			x: -4.3d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6E7C84FD5F19FE4B"]
+			description: ["&b&lQuantum Weaver", "&7&oUse padrões ME como plantas para montar maravilhas microscópicas.", "", "&e▸ Operação", "&f  Executa receitas de montagem molecular e tecelagem quântica com paralelismo infinito.", "&e▸ Suprimento", "&f  Lê diretamente os padrões da rede ME para montagem automática.", "&e▸ Recompensas", "&f  Complete a missão para receber uma célula do Super Terminal contendo materiais da estrutura."]
+			icon: "gtlsupb:quantum_weaver"
+			id: "5C144091BA436018"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2758DD29E9D093E7"
+					item: {
+						Count: 1
+						id: "gtlsupb:super_terminal_cell"
+						tag: {
+							amts: [L;
+								396L
+								16L
+								4L
+								68L
+								17L
+								44L
+								203L
+								91L
+								1L
+								270L
+								8L
+								8L
+								8L
+								8L
+								28L
+								16L
+								444L
+								1L
+							]
+							ic: 1631L
+							keys: [
+								{
+									"#c": "ae2:i"
+									id: "gtlcore:iridium_casing"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:naquadah_alloy_frame"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtlcore:hyper_mechanical_casing"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:large_scale_assembler_casing"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:europium_frame"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:assembly_line_grating"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:me_craft_pattern_container"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:high_power_casing"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtlsupb:quantum_weaver"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:fusion_glass"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtlcore:advanced_assembly_line_unit"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtlcore:molecular_casing"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:trinium_frame"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:superconducting_coil"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:advanced_computer_casing"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:hsse_frame"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:assembly_line_casing"
+								}
+								{
+									"#c": "ae2:i"
+									id: "gtceu:me_molecular_assembler_io"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F1A879E3F6A3C55"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+			]
+			size: 1.2d
+			tasks: [{
+				id: "1010A633E37AD49D"
+				title: "Tecelão"
+				type: "checkmark"
+			}]
+			title: "Tecelão"
+			x: -5.9d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6E7C84FD5F19FE4B"]
+			description: ["&b&lAbsorvedor de Energia do Vazio", "&7&oExtrai energia do vazio e transmite à rede elétrica.", "", "&e▸ Geração de energia", "&f  O Nebula LV Void Energy Absorber extrai energia do vazio e transmite à rede elétrica sem fio.", "&e▸ Alimentação", "&f  Pode alimentar hatches de energia e laser sem fio e máquinas pequenas, além de transferir energia bidirecionalmente com a rede.", "&cEnergia sem fio exige carregamento forçado de chunks pelo mapa FTB."]
+			icon: "gtlsupb:lv_void_energy_absorber"
+			id: "3606A7116C8BAB8F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3F27CD7B37FE3D00"
+					item: "gtlsupb:lv_void_energy_absorber"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72308F8F647CA508"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+			]
+			size: 1.2d
+			tasks: [{
+				id: "2D1F35B6915F20F0"
+				title: "Absorvedor"
+				type: "checkmark"
+			}]
+			title: "Absorvedor"
+			x: -5.9d
+			y: 1.5d
+		}
+		{
+			dependencies: ["138CA5342CFACD03"]
+			description: ["&b&lSteam Modular Universal Factory (gerador de vapor)", "&7&oÁgua e vapor, conversão de um para um.", "", "&e▸ Geração de vapor", "&f  Recebe água continuamente e a converte em energia a vapor na proporção 1:1.", "&e▸ Uso", "&f  Fornece a energia a vapor necessária à Steam Universal Module e ao Steam Ore Integrated Hub."]
+			id: "10DDF548E95ED412"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6CEB82CBA8E4AB91"
+					item: "gtceu:reservoir_hatch"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4276E4B01EE39278"
+					table_id: 6225023274141477362L
+					type: "random"
+				}
+			]
+			size: 1.15d
+			tasks: [{
+				id: "63FCC1B71453B135"
+				item: "gtlsupb:steam_modular_factory"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["138CA5342CFACD03"]
+			description: ["&b&lSteam Universal Module", "&7&oVárias receitas, sem consumo de EU, acionadas por vapor.", "", "&e▸ Operação", "&f  Executa várias receitas de vapor sem consumir EU; aceita seleção de modo e configuração de motores.", "&e▸ Fornecimento de vapor", "&f  Requer a energia a vapor gerada pela máquina de produção de vapor para funcionar."]
+			id: "4E8DA569E0792743"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "240F1C8214E3F2CD"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.15d
+			tasks: [{
+				id: "226114A8136E69F4"
+				item: "gtlsupb:steam_universal_module"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["138CA5342CFACD03"]
+			description: ["&b&lSteam Ore Integrated Hub", "&7&oCentro de processamento de minério com a mesma estrutura da Steam Universal Module.", "", "&e▸ Operação", "&f  Estrutura idêntica à Steam Universal Module; consome energia a vapor sem fio vinculada ao operar.", "&e▸ Receitas", "&f  Aceita receitas de processamento de minério a vapor; exige suprimento da máquina geradora."]
+			id: "4E56C471DEFABFBF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "08BC51DB7DC31D01"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.15d
+			tasks: [{
+				id: "612BBD1EB25A4602"
+				item: "gtlsupb:steam_ore_integrated_hub"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0682A2504A146765"]
+			description: ["&b&lNebula ME Stock Steam Hatch", "&7&oPuxa vapor continuamente do armazenamento ME.", "", "&e▸ Fornecimento de vapor", "&f  Retira vapor do estoque ME para máquinas a vapor, suportando quantidades além de Long.", "&e▸ Aumento de pressão", "&f  Permite overclock de máquinas a vapor até EV.", "&e▸ Rede", "&f  Ao ser colocada, vincula automaticamente à rede ME de um jogador próximo; aceita AE sem fio."]
+			id: "21D5DF25B4521709"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B196CE11485491C"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "029256DEBDB01754"
+				item: "gtlsupb:ultimate_steam_boost_hatch"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0682A2504A146765"]
+			description: ["&b&lLingZhu", "&7&oNúcleo gêmeo que ressoa com MoWan.", "", "&e▸ Sinergia", "&f  Quando MoWan também está online, paralelos e threads aumentam para 4×.", "&e▸ Crescimento", "&f  Quanto maior a temperatura das bobinas, maior o paralelismo disponível."]
+			id: "779ABC974977C5F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22507475395F06B5"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "68C297427922B3C5"
+				item: "gtlsupb:ling_zhu"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0682A2504A146765"]
+			description: ["&b&lMoWan", "&7&oNúcleo gêmeo que ressoa com LingZhu.", "", "&e▸ Sinergia", "&f  Quando LingZhu também está online, paralelos e threads aumentam para 4×.", "&e▸ Crescimento", "&f  Quanto maior a temperatura das bobinas, maior o paralelismo disponível."]
+			id: "50D33885284BEC8C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C403D2F5AD77E8C"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "5B6DD9251E16ECD4"
+				item: "gtlsupb:mo_wan"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["384EA0166EC4B811"]
+			description: ["&b&lUniversal Factory", "&7&oUma máquina para 34 categorias de receitas de máquinas simples.", "", "&e▸ Receitas", "&f  Abrange 34 tipos de receita de máquinas de um bloco.", "&e▸ Paralelismo", "&f  Suporta paralelismo entre receitas."]
+			id: "0D4E8D34A0D6B396"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "389EF9CEDD78E77B"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "746B8A8F3F94F714"
+				item: "gtlsupb:universal_factory"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3F7778EA19E87D65"]
+			description: ["&b&lFornalha Alquímica", "&7&oEm altas temperaturas, a matéria é reformada.", "", "&e▸ Receitas", "&f  Executa receitas de fundição de alta temperatura.", "&e▸ Paralelismo", "&f  Paralelismo cresce exponencialmente com a temperatura das bobinas."]
+			id: "19B4799E6E102E77"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E074D9096207C58"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "51A1163370E30785"
+				item: "gtlsupb:alchemical_forge"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E523E8E26C5622F"]
+			description: ["&b&lHolographic Storage Array · Hatch de Recepção de Dados Overlimit", "&7&oInsira circuito 1 para fornecer dados ao jogador vinculado.", "", "&e▸ Holographic Storage Array", "&f  Opera com circuito 1 e fornece dados ao jogador vinculado.", "&e▸ Hatch de recepção de dados Overlimit", "&f  Enquanto o array estiver ativo, a máquina pode usar receitas de dados. Vincula automaticamente o jogador mais próximo ao colocar; dados separados por jogador e equipe."]
+			id: "091DB2F7BDBDE846"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DD48A9109A5E7DB"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.25d
+			tasks: [
+				{
+					id: "0478B67EB5920697"
+					item: "gtlsupb:holographic_storage_array"
+					type: "item"
+				}
+				{
+					id: "375C445AC3BFACD2"
+					item: "gtlsupb:overlimit_data_receive_hatch"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4E523E8E26C5622F"]
+			description: ["&b&lFloating Point Engine · Hatch de Recepção de CWU Overlimit", "&7&oInsira circuito 1 para fornecer computação CWU ao jogador vinculado.", "", "&e▸ Floating Point Engine", "&f  Opera com circuito 1 e fornece CWU ao jogador vinculado.", "&e▸ Hatch de recepção de CWU Overlimit", "&f  Enquanto o motor opera, fornece CWU à máquina. Vincula automaticamente ao jogador mais próximo; computação separada por jogador e equipe."]
+			id: "48EDBC39565C61FB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3DFC3EF2C95B73D8"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.25d
+			tasks: [
+				{
+					id: "68B70DA03D2268A4"
+					item: "gtlsupb:floating_point_engine"
+					type: "item"
+				}
+				{
+					id: "2533C102E7B8E10A"
+					item: "gtlsupb:overlimit_compute_receive_hatch"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0E3BEE2B2FB8C020"]
+			description: ["&b&lOmniversal Eye", "&7&oCruza inúmeros mundos e contempla o mar estelar holográfico da simulação cósmica.", "", "&e▸ Megaestrutura de endgame", "&f  Multiplicador de produção padrão de 100×, ajustável na configuração."]
+			id: "5642C06757BDCEF6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06AAA3B832F3A57F"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.35d
+			tasks: [{
+				id: "023EFC0382C70A5A"
+				item: "gtlsupb:omniversal_eye"
+				type: "item"
+			}]
+			x: 21.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7F7FA38B88D949F9"]
+			description: ["&b&lAbyssal Chemical Eroder", "&7&oMegaestrutura química que corrói matéria nas fendas abissais.", "", "&e▸ Receitas", "&f  Executa receitas químicas extremas, como distorção, aceleração de decaimento, produção de massa e ativação de nêutrons.", "&e▸ Produção", "&f  Multiplicador de produção padrão de 100×, ajustável na configuração."]
+			id: "57B1674684967C26"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41A92B3CCA7F4975"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.35d
+			tasks: [{
+				id: "141E3344C97FB4ED"
+				item: "gtlsupb:abyssal_chemical_eroder"
+				type: "item"
+			}]
+			x: 20.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F7FA38B88D949F9"]
+			description: ["&b&lRank Derivation Assembly Matrix", "&7&oMatriz colossal que reorganiza sequências de montagem por derivação de ranks.", "", "&e▸ Receitas", "&f  Integra receitas de montagem, montagem de circuitos, montagem de precisão e várias linhas de montagem.", "&e▸ Produção", "&f  Multiplicador de produção padrão de 100×, ajustável na configuração."]
+			id: "58D9FC8D68A3BAA9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19E3808245985414"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.35d
+			tasks: [{
+				id: "419F0EA2BA0AB1DE"
+				item: "gtlsupb:rank_derivation_assembly_matrix"
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0E3BEE2B2FB8C020"]
+			description: ["&b&lNave da Forja Celestial · Host de quatro módulos", "&7&oMultiplicadores de produção de quatro módulos se acumulam.", "", "&e▸ Host", "&f  Host modular sem consumo de energia; os multiplicadores de saída dos quatro submódulos se acumulam.", "&e▸ Forja Estelar", "&f  Executa receitas de Electric Blast Furnace.", "&e▸ Engenharia Celestial", "&f  Executa receitas de Alloy Smelter.", "&e▸ Mundo Universal", "&f  Executa receitas de Alloy Blast Smelter.", "&e▸ Singularidade", "&f  Ao conectar à Nave da Forja Celestial, fixa o multiplicador de produção, padrão 100×."]
+			id: "0720F3683C682D7A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58B10B4FDFD4E6E2"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.3d
+			tasks: [
+				{
+					id: "527FF05C891F3280"
+					item: "gtlsupb:forging_heaven_ship"
+					type: "item"
+				}
+				{
+					id: "523098C7A136B46B"
+					item: "gtlsupb:star_forge_module"
+					type: "item"
+				}
+				{
+					id: "1B3248578C221694"
+					item: "gtlsupb:celestial_module"
+					type: "item"
+				}
+				{
+					id: "0FC5BE4B190C874F"
+					item: "gtlsupb:world_module"
+					type: "item"
+				}
+				{
+					id: "709EB1AEEFE50BF3"
+					item: "gtlsupb:singularity_module"
+					type: "item"
+				}
+			]
+			x: 21.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0E3BEE2B2FB8C020"]
+			description: ["&b&lFundição de Microuniverso · Host de quatro módulos", "&7&oCada módulo conectado multiplica a produção por 20×.", "", "&e▸ Host", "&f  Aumenta a produção conforme a quantidade de módulos conectados; cada módulo multiplica por 20×.", "&e▸ Criação", "&f  Executa receitas de criação.", "&e▸ Gênese", "&f  Executa receitas de simulação cósmica e mineração.", "&e▸ Vazio", "&f  Executa receitas de matéria suprema e fundição estelar.", "&e▸ Eternidade", "&f  Ao conectar à estação espacial, fixa o multiplicador de produção, padrão 100×."]
+			id: "17BD74B3A3F1D37A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "471C8D27CAE5254E"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.3d
+			tasks: [
+				{
+					id: "0DF057A330612949"
+					item: "gtlsupb:microcosm_foundry"
+					type: "item"
+				}
+				{
+					id: "2AB8F108C1EC77CA"
+					item: "gtlsupb:creation_module"
+					type: "item"
+				}
+				{
+					id: "3F532C92EFF2A830"
+					item: "gtlsupb:genesis_module"
+					type: "item"
+				}
+				{
+					id: "098F70606364C70C"
+					item: "gtlsupb:void_module"
+					type: "item"
+				}
+				{
+					id: "5C2353A86C18AE58"
+					item: "gtlsupb:eternity_module"
+					type: "item"
+				}
+			]
+			x: 21.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0E3BEE2B2FB8C020"]
+			description: ["&b&lEleven-Dimensional Aggregation Tower", "&7&oOnze dimensões se dobram e tudo renasce no núcleo hipercúbico.", "", "&e▸ Papel do host", "&f  Megaestrutura multimodo sem consumo de energia; executa síntese supercrítica e mistura hiperdimensional.", "&e▸ Produção", "&f  Multiplicador fixo de produção de 100×."]
+			id: "54666CD81B4039D1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "135A95685F874A2E"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.45d
+			tasks: [{
+				id: "6E9291CC54149407"
+				item: "gtlsupb:hypercube_core_tower"
+				type: "item"
+			}]
+			x: 21.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["538C882601DBE78C"]
+			description: ["&b&lNebula Pattern Assembly", "&7&oPattern Provider AE2 integrado, com slots isolados.", "", "&e▸ Fornecimento", "&f  Herda as capacidades do Pattern Assembly nativo e inclui saída ME, sem hatch de saída extra.", "&e▸ Multiplicador e cache", "&f  Permite alterar o multiplicador de produção dos padrões, inclui cache de receitas, com uma receita por slot por padrão e configuração personalizável.", "&e▸ Gerenciamento de padrões", "&f  Empacota padrões em um clique, filtra e restaura por modo de máquina e identifica e nomeia modos automaticamente.", "&e▸ Catalisador virtual", "&f  Ao solicitar uma receita, encapsula virtualmente o catalisador; é necessário que o item real exista na rede.", "&e▸ Circuito virtual", "&f  O circuito definido no padrão funciona virtualmente sem consumo e substitui a configuração de circuito compartilhado."]
+			id: "6FDDE9BE17E457C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B5FE2A99D3F7A46"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.3d
+			tasks: [{
+				id: "74D5803F792E6103"
+				item: "gtlsupb:weihe_pattern_assembly"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["538C882601DBE78C"]
+			description: ["&b&lCentro de Estabilização de Energia Dimensional", "&7&oEstabiliza energia dimensional e concede níveis de overclock às máquinas.", "", "&e▸ Geração de energia", "&f  Estabiliza energia dimensional e fornece níveis de overclock; uma máquina recreativa com geração de energia colossal.", "&e▸ Vínculo", "&f  Depois de vincular ao jogador, compartilha energia entre dimensões.", "&cO uso incorreto pode interferir na sua geração de energia."]
+			id: "3DF087F33459FFAA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FE573B28908D484"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.3d
+			tasks: [{
+				id: "372BA88D9B210D63"
+				item: "gtlsupb:dimensional_energy_stabilization_hub"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0E3BEE2B2FB8C020"]
+			description: ["&b&lExecutor da Ordem Cósmica · Arrays Temporais", "&7&oRepita receitas nos ecos do tempo.", "", "&e▸ Executor da Ordem Cósmica", "&f  Identifica modos de máquina e aciona 16 módulos temporais; os 100 slots de modo aceitam apenas itens de máquinas GT.", "&e▸ Array de Derivação Temporal", "&f  Executa receitas do modo de máquina identificado pelo host, sem precisar cumprir condições como manutenção.", "&e▸ Array de Amplificação de Ressonância Temporal", "&f  Cada array formado fornece multiplicador base de 50×; circuitos 1–5 acrescentam multiplicador de 10× o número do circuito.", "&e▸ Circuitos e custos", "&f  A receita de circuito 1 do Executor consome espaço-tempo líquido e multiplica a produção total por ×10 durante a operação.", "&cAtenção: o Executor e o array amplificador não usam motores de paralelos, threads ou overclock."]
+			id: "42546DB034ED0B37"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "44C04C63A9F5B2B1"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "67E9284EAA1B9ABD"
+					item: "gtlsupb:universal_order_keeper"
+					type: "item"
+				}
+				{
+					id: "7056E9A25CBDC44D"
+					item: "gtlsupb:chrono_deduction_array"
+					type: "item"
+				}
+				{
+					id: "6344FC791136C8E4"
+					item: "gtlsupb:chrono_resonance_amplifier"
+					type: "item"
+				}
+			]
+			x: 23.0d
+			y: 1.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["290E970D1EB26270"]
+			description: ["&b&lPattern Debugger", "&7&oGrave receitas diretamente em padrões.", "", "&e▸ Filtro", "&f  Filtra por tipo de receita, número de circuito e multiplicador; permite listas de permissão/bloqueio de entradas e saídas e palavras-chave de nome.", "&e▸ Geração", "&f  Gera padrões sem duplicatas, analisa conflitos e copia padrões conforme o multiplicador.", "&e▸ Gravação", "&f  Grava diretamente neste mod e em outros Pattern Assemblies."]
+			icon: "gtlsupb:pattern_debugger"
+			id: "1D49498AEE90819A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A7EF1E2B79BB37F"
+				item: "gtlsupb:pattern_debugger"
+				type: "item"
+			}]
+			size: 1.15d
+			tasks: [{
+				id: "1154116C591B18FA"
+				title: "Depurador"
+				type: "checkmark"
+			}]
+			title: "Depurador"
+			x: -2.7d
+			y: 4.5d
+		}
+		{
+			dependencies: ["138CA5342CFACD03"]
+			description: ["&b&lCosmic Matter Siphoner", "&7&oExtrai recursos do fluxo de matéria cósmica.", "", "&e▸ Receitas", "&f  Troque os blocos de máquina da estrutura para desbloquear receitas do tier de tensão correspondente.", "&e▸ Produção", "&f  O nível das carcaças aumenta o multiplicador de produção.", "&e▸ Overclock", "&f  O overclock do sifão pode ser alternado na interface."]
+			id: "4218865CA89CEFCF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D2DF2F5D6CD2857"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.15d
+			tasks: [{
+				id: "727C594F956B8302"
+				item: "gtlsupb:cosmic_matter_siphoner"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&aBônus Inicial", "&l&6[Conclua esta missão para resgatar um componente de materiais estruturais do Tecelão Quântico e um Absorvedor de Energia do Vazio]", "&l&6[Ajuda novos saves a começarem rapidamente]"]
+			icon: "gtceu:neutronium_credit"
+			id: "6E7C84FD5F19FE4B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3015B9201540B822"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "6A8721B3DFAB3A26"
+				title: "Benefícios"
+				type: "checkmark"
+			}]
+			title: "Benefícios"
+			x: -5.9d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FE1D0DA06A31F1B"]
+			description: ["&l&6[Este ramo reúne máquinas opcionais de utilidade e entretenimento fora da progressão principal]", "&l&6[Não afeta o avanço na linha principal; fabrique conforme necessário]"]
+			icon: "gtlcore:max_electric_motor"
+			id: "538C882601DBE78C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E92E7E47FBCF26F"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				id: "5C304C88EC068BEA"
+				title: "Posicionamento"
+				type: "checkmark"
+			}]
+			title: "Posicionamento"
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0E3BEE2B2FB8C020"]
+			description: ["&b&lNebula Wireless Power Grid Terminal Hatch", "&7&oInterface bidirecional de energia sem limite de distância ou dimensão.", "", "&e▸ Retirada de energia", "&f  Retira energia da conta global da rede sem fio para operar a máquina.", "&e▸ Armazenamento de energia", "&f  Pode depositar EU produzido pela máquina na conta da rede elétrica sem fio.", "&e▸ Vínculo", "&f  Com um data stick GTCEu, clique com o botão direito para vincular e esquerdo para desvincular."]
+			id: "768F88ECFBC76F16"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06230797B8BB4A69"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.15d
+			tasks: [{
+				id: "56CBB12E88F33FED"
+				item: "gtlsupb:nebula_wireless_grid_hatch"
+				type: "item"
+			}]
+			x: 23.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0E3BEE2B2FB8C020"]
+			description: ["&b&lNebula Parallel Control Hatch", "&7&oUltrapassa de longe o limite de paralelismo nativo.", "", "&e▸ Expansão de paralelos", "&f  Limite seguro de Long: 2^40. Amplia a capacidade de paralelismo da máquina.", "&e▸ Interface de compatibilidade", "&f  A interface int nativa informa o limite Integer.MAX_VALUE."]
+			id: "7FB8D92ABFF59799"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D52B462F4DC5E14"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.15d
+			tasks: [{
+				id: "502355A3A5CDEB87"
+				item: "gtlsupb:nebula_parallel_hatch"
+				type: "item"
+			}]
+			x: 23.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["138CA5342CFACD03"]
+			description: ["&b&lNebula Maintenance Hatch", "&7&oCondições de manutenção nunca expiram.", "", "&e▸ Manutenção automática", "&f  Mantém todas as condições de manutenção automaticamente, sem ferramentas ou consumíveis."]
+			id: "39A9D96D0EE87053"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45FC2780539031DA"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "262646DCE4F378F5"
+				item: "gtlsupb:nebula_maintenance_hatch"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["138CA5342CFACD03"]
+			description: ["&b&lNebula ME Muffler Hatch", "&7&oAbsorve ruído e envia resíduos à rede.", "", "&e▸ Função Muffler Hatch", "&f  Participa da estrutura como Muffler Hatch comum, com capacidade MUFFLER.", "&e▸ Armazenamento ME", "&f  Produtos recuperados são enviados prioritariamente à ME, em lotes mesmo com quantidades enormes; se a rede estiver indisponível, permanecem no hatch.", "&cInstalação: coloque-o na borda externa da estrutura e mantenha a frente livre."]
+			id: "0E898556628DF6F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5140C72276E424C3"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "7CE57C81C1AC9CFB"
+				item: "gtlsupb:overlimit_me_muffler_hatch"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["138CA5342CFACD03"]
+			description: ["&b&lNebula Integrated Hatch", "&7&oUm hatch controla saídas, estoques, tags e circuitos.", "", "&e▸ Cinco funções simultâneas", "&f  Saída ME aumentada, entrada de estoque ME, filtros por tag de item e fluido e codificação de circuito.", "&e▸ Cinco páginas laterais", "&f  Saída, estoque ME, tags de item, tags de fluido e codificação de circuito.", "&e▸ Configuração da página principal", "&f  Frequência de saída, intervalo de atualização de tags, número de páginas de estoque e tags e controle de saída para a ME.", "&e▸ Buffer de números grandes", "&f  O buffer de saída armazena quantidades enormes de itens e fluidos, inseridos em lotes na ME."]
+			id: "6DB15EAA53EF337E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "316A2980977620A9"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			size: 1.3d
+			tasks: [{
+				id: "40FB54C482ED338B"
+				item: "gtlsupb:overlimit_integrated_hatch"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6FDDE9BE17E457C2"]
+			description: ["&b&lNebula Mirror Pattern Assembly", "&7&oEspelha um Pattern Assembly no outro lado da estrutura.", "", "&e▸ Vínculo", "&f  Com a unidade flash, clique com o botão direito no Nebula Pattern Assembly para gravar coordenadas e depois neste hatch para vinculá-lo.", "&e▸ Espelhamento", "&f  Aceita somente coordenadas de Nebula Pattern Assembly; compartilha os padrões e a rede ME após vincular.", "&e▸ Instalação", "&f  Instale como hatch de multibloco para expandir a estrutura."]
+			icon: "gtlsupb:weihe_pattern_assembly_proxy"
+			id: "35A7DC5D9EBA407B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7BF08C682944FDC8"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "1F4223AEED98079A"
+				item: "gtlsupb:weihe_pattern_assembly_proxy"
+				type: "item"
+			}]
+			title: "Nebula Mirror Pattern Assembly"
+			x: -9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6FDDE9BE17E457C2"]
+			description: ["&b&lPattern Cut Tool", "&7&oRecorte, salve e cole padrões para migrá-los em lote.", "", "&e▸ Recortar", "&f  Clique com o botão direito no Pattern Assembly para transferir todos os padrões à ferramenta.", "&e▸ Colar", "&f  Clique com o botão direito no Pattern Assembly de destino para restaurar os padrões; a ferramenta será consumida.", "&e▸ Filtro", "&f  Nebula Pattern Assemblies permitem recortar e colar conforme critérios de filtro."]
+			icon: "gtlsupb:pattern_cut_tool"
+			id: "5CD2E064DE711300"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "54637BF159BE4435"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "6F278CFE6E0799F1"
+				item: "gtlsupb:pattern_cut_tool"
+				type: "item"
+			}]
+			title: "Ferramenta de corte de padrão"
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4763810CF1CEFD7E"]
+			description: ["&b&lCélula do Super Terminal", "&7&oItens e fluidos juntos em uma célula que acompanha o terminal.", "", "&e▸ Armazenamento", "&f  Armazena itens e fluidos simultaneamente.", "&e▸ Recuperação", "&f  Ao desmontar com o Super Terminal, os produtos entram diretamente na célula.", "&e▸ Retirada", "&f  Agache e clique com o botão direito para desmontar a célula e enviar seu conteúdo à rede ME (requer terminal AE sem fio no inventário)."]
+			icon: "gtlsupb:super_terminal_cell"
+			id: "70BFC25459684689"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25B909751A6D1F73"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7727515276BDDFA4"
+				item: "gtlsupb:super_terminal_cell"
+				type: "item"
+			}]
+			title: "Célula do Super Terminal"
+			x: -1.2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["290E970D1EB26270"]
+			description: ["&b&lStructure Exporter", "&7&oDelimite um espaço e transforme-o em código copiável.", "", "&e▸ Seleção", "&f  Clique com botão direito em um bloco para definir o primeiro canto; Shift+botão direito define o segundo.", "&e▸ Exportação", "&f  Clique com o botão direito no ar para exportar código Java em dois modos: estruturas e receitas.", "&f  Escaneia todos os blocos selecionados e gera automaticamente o código da estrutura multibloco.", "&e▸ Limite", "&f  Seleção limitada a 1 milhão de blocos, com aviso automático se excedida."]
+			icon: "gtlsupb:structure_exporter"
+			id: "4555EC75B941E210"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3239DA32E322BEE0"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4AB23533BAFB77CB"
+				item: "gtlsupb:structure_exporter"
+				type: "item"
+			}]
+			title: "Exportador de Estrutura"
+			x: -1.2d
+			y: 3.0d
+		}
+		{
+			dependencies: ["40F6C605775D9A4F"]
+			description: ["&b&lNebula Entropy Singularity Infinite Disk", "&7&oOnde as estrelas se apagam, tudo cabe nesta singularidade.", "", "&e▸ Armazenamento", "&f  Célula AE que registra a quantidade total com BigInteger; uma única célula comporta quantidades enormes de itens.", "&e▸ Exibição", "&f  Mostra tipos armazenados, quantidade total e número da singularidade. Pode ser instalada no ME Drive ou Nebula Unified Function Hub."]
+			icon: "gtlsupb:nebula_entropy_singularity_disk"
+			id: "373FA9BB27EA880E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E609EDB0946D09B"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.1d
+			tasks: [{
+				id: "00D01031DCAE85F7"
+				item: "gtlsupb:nebula_entropy_singularity_disk"
+				type: "item"
+			}]
+			title: "Nebula Entropy Singularity Infinite Disk"
+			x: -1.2d
+			y: 4.5d
+		}
+		{
+			dependencies: ["138CA5342CFACD03"]
+			description: ["&b&lHatches Nebula de bônus por tier", "&7&oBônus de overclock, economia e geração, divididos por tier de tensão.", "", "&e▸ Hatch de overclock", "&f  Aumenta o tier de tensão de overclock da máquina instalada (velocidade ×4 por tier); vários podem ser acumulados.", "&e▸ Hatch de economia", "&f  Reduz consumo de energia e vapor da máquina instalada (×0.9 por hatch, multiplicativo).", "&e▸ Hatch de bônus de geração", "&f  Amplifica a produção do gerador (×2 por hatch, multiplicativo; tiers superiores têm multiplicadores maiores).", "&e▸ Tiers", "&f  De ULV a MAX, conforme o tier de tensão; instale em multiblocos que suportem a capacidade correspondente."]
+			icon: "gtlsupb:lv_overclock_hatch"
+			id: "3F534129117C2EC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "656D62F603E8D6B4"
+				table_id: 6225023274141477362L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "07F7CE8E56AB6476"
+					item: "gtlsupb:lv_overclock_hatch"
+					type: "item"
+				}
+				{
+					id: "4C299FF30B378DFC"
+					item: "gtlsupb:lv_efficiency_hatch"
+					type: "item"
+				}
+				{
+					id: "211EF4D138BC0B9F"
+					item: "gtlsupb:lv_energy_boost_hatch"
+					type: "item"
+				}
+			]
+			title: "Hatches Nebula de bônus por tier"
+			x: 2.0d
+			y: 12.0d
+		}
+	]
+	title: "GTL-Supb"
+}

@@ -2,6 +2,8 @@
 
 Baixe o **GregTech Leisure (GTL)** com o idioma das quests já aplicado. Cada versão tem uma release própria, com três opções: **português do Brasil**, **inglês** ou **chinês original**.
 
+**Servidor 4.0.2:** [kit de reparo](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases/download/gtl-enhanced-4.0.2/GTL-Enhanced-4.0.2-Server-Repair.zip) (Forge, scripts, Ultimine Rewind e Jade). Aplique sobre o servidor 4.0.2 com backup; detalhes na release.
+
 ## Downloads prontos para importar
 
 Escolha **um arquivo de idioma** da versão desejada. Os pacotes incluem as quests no idioma escolhido; o launcher instala as dependências declaradas pelo modpack durante a importação.
