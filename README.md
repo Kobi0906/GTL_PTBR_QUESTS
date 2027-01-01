@@ -2,6 +2,8 @@
 
 Baixe o **GregTech Leisure (GTL)** com o idioma das quests já aplicado. Cada versão tem uma release própria, com três opções: **português do Brasil**, **inglês** ou **chinês original**.
 
+> **Qual baixar?** Para jogar agora, use a versão estável mais recente da tabela abaixo. A **Enhanced 4.2 RC1** está em [pre-release](https://github.com/Raishxn/GTL_PTBR_QUESTS/releases) para testes: ela inclui pacote de servidor, exige Java 21 e ainda não teve o cliente gráfico validado, então não migre seu save principal para ela sem backup. As versões marcadas como histórico/legacy ficam disponíveis apenas para quem já tem mundo nelas.
+
 ## Downloads prontos para importar
 
 Escolha **um arquivo de idioma** da versão desejada. Os pacotes incluem as quests no idioma escolhido; o launcher instala as dependências declaradas pelo modpack durante a importação.
@@ -29,12 +31,14 @@ Escolha **um arquivo de idioma** da versão desejada. Os pacotes incluem as ques
 1. Baixe o arquivo do idioma desejado na tabela acima.
 2. No **Prism Launcher**, use **Adicionar instância → Importar** e selecione o `.mrpack` ou `.zip` baixado, sem extrair.
 3. Aguarde o launcher baixar os mods e concluir a instalação.
-4. Para o **GTL 11th, selecione Java 21** nas configurações de Java da instância. Alguns mods incluídos nessa versão exigem Java 21.
+4. Para o **GTL 11th, selecione Java 21** nas configurações de Java da instância. Alguns mods incluídos nessa versão exigem Java 21. As releases recentes da linha Enhanced também foram testadas com **Java 21** no servidor dedicado; no Prism, lançar o cliente com Java 21 pode exigir desativar a verificação de compatibilidade de Java da instância.
 5. Inicie a instância. As quests e a opção de idioma do Minecraft já estarão configuradas para a variante escolhida.
 
 Também é possível usar outro launcher compatível com o formato do pacote. As versões `.mrpack` usam o formato Modrinth; os arquivos `.zip` da versão 1.4.5.0 usam o formato CurseForge. A instalação exige acesso à internet para baixar as dependências.
 
 Os arquivos **Source code** que o GitHub mostra automaticamente não são o modpack para importar. Use um dos arquivos `pt_br`, `en_us` ou `zh_cn` em **Assets**.
+
+Quando a release inclui **pacote de servidor** (arquivo `Server` em `.zip`), ele é para servidor dedicado: extraia em uma pasta própria, leia o README do servidor, aceite o EULA você mesmo e inicie com Java 21. Não importe o pacote de servidor no launcher como se fosse o cliente.
 
 ### O que muda entre os idiomas
 
@@ -52,6 +56,8 @@ Para quem já tem uma instância e deseja aplicar a tradução manualmente, os a
 
 | Versão | Português do Brasil | English |
 | --- | --- | --- |
+| GregTech Leisure 增强版 4.0 | [PT-BR](GregTech-Leisure-Enhanced-4.0) | [English](en_us/GregTech-Leisure-Enhanced-4.0) |
+| GregTech Leisure 增强版 3.9.5 | [PT-BR](GregTech-Leisure-Enhanced-3.9.5) | [English](en_us/GregTech-Leisure-Enhanced-3.9.5) |
 | GregTech Leisure 增强版 3.9.3 | [PT-BR](GregTech-Leisure-Enhanced-3.9.3/) | [English](en_us/GregTech-Leisure-Enhanced-3.9.3/) |
 | GregTech Leisure 增强版 3.8 | [PT-BR](GregTech-Leisure-Enhanced-3.8/) | [English](en_us/GregTech-Leisure-Enhanced-3.8/) |
 | GregTech Leisure 增强版 3.1 | [PT-BR](GregTech-Leisure-Enhanced-3.1/) | [English](en_us/GregTech-Leisure-Enhanced-3.1/) |
@@ -112,3 +118,7 @@ Créditos aos autores do GregTech Leisure, dos mods e addons e aos responsáveis
 Alguns símbolos técnicos e glifos de materiais, como `鿫`, `鿏` e `鿭`, são preservados. Os arquivos de idioma do KubeJS existentes no repositório foram criados a partir dos assets traduzidos quando a fonte só tinha `zh_cn`.
 
 Os scripts de tradução e empacotamento ficam em [`tools/`](tools/). Consulte [`tools/RELEASES.md`](tools/RELEASES.md) para reproduzir a geração e as verificações das releases.
+
+## Contribuindo
+
+Correções de tradução, relatos de crash e melhorias nos scripts são bem-vindos. Veja o [guia de contribuição](CONTRIBUTING.md) para saber como reportar um texto errado (versão, capítulo e ID da quest ajudam muito), como testar uma alteração e o que um pull request precisa conter.

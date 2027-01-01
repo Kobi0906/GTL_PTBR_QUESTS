@@ -1,0 +1,48 @@
+name: Problema de tradução
+description: Texto errado, cortado, sem sentido ou ainda em chinês/inglês
+title: "[tradução] "
+labels: ["tradução"]
+body:
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do modpack
+      description: A versão exata do pacote que você instalou.
+      placeholder: "Ex.: GregTech Leisure Enhanced 4.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: idioma
+    attributes:
+      label: Idioma
+      options:
+        - Português do Brasil (pt_br)
+        - English (en_us)
+        - Chinês original (zh_cn)
+    validations:
+      required: true
+  - type: input
+    id: local
+    attributes:
+      label: Onde está o texto
+      description: Capítulo e título da quest, item, tooltip ou tela. Se souber o ID da quest, inclua.
+      placeholder: "Ex.: capítulo Steam, quest 'Primeira caldeira'"
+    validations:
+      required: true
+  - type: textarea
+    id: texto-atual
+    attributes:
+      label: Texto atual
+      description: Copie o texto como aparece no jogo.
+    validations:
+      required: true
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: Correção sugerida
+      description: Como o texto deveria ficar. Se não souber, descreva o problema.
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto adicional
+      description: Captura de tela, formatação quebrada, texto cortado etc.
