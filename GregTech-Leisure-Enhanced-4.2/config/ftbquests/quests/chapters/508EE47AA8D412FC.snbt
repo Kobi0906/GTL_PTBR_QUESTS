@@ -631,7 +631,7 @@
 	quests: [
 		{
 			dependencies: ["01EE0F4156F0578B"]
-			description: ["§fVerifique os isótopos depois de coletar os elementos. Hélio, urânio e plutônio têm metas extras."]
+			description: ["§fConfira os isótopos depois de coletar os elementos; hélio, urânio e plutônio têm metas extras."]
 			icon: "gtceu:nan_certificate"
 			id: "58CCCFF70575B019"
 			quest_enhance_disable_scroll_paging: false
@@ -949,7 +949,7 @@
 			y: 6.8863d
 		}
 		{
-			description: ["§fVocê pode voar e ainda escolheu o caminho longo."]
+			description: ["§fPodia voar, mas escolheu o caminho mais longo."]
 			id: "10D1AC3BF2518822"
 			invisible: true
 			optional: true
@@ -988,7 +988,7 @@
 		}
 		{
 			dependencies: ["46F82A0A3D57C225"]
-			description: ["§6O prêmio de speedrun encerra quando o cronômetro acabar."]
+			description: ["§6A recompensa de speedrun acaba quando o cronômetro zerar."]
 			id: "7BE4C64EE74C8A69"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -1005,7 +1005,7 @@
 			y: 6.8863d
 		}
 		{
-			description: ["§fForme o reator de fusão, depois §bagache-se e clique com o botão direito no controlador§f\n§fcom a mão principal vazia.", "§fRegistre cada nível separadamente. Apenas desbloquear a melhoria não concede crédito."]
+			description: ["§fMonte o reator de fusão e depois §bagache e clique com o botão direito no controlador§f,\n§fcom a mão principal vazia.", "§fRegistre cada nível em separado. Só desbloquear a melhoria não conta."]
 			icon: "gtl_enhancedcore:fusion_reactor_series"
 			id: "3F8F416C5B04949B"
 			optional: true
@@ -1059,7 +1059,7 @@
 			y: 6.8863d
 		}
 		{
-			description: ["§fAgache-se e clique com o botão direito no controlador da §bfusão compacta§f formada com a mão vazia.", "§fEste registro é contado separadamente; níveis da fusão comum não contam."]
+			description: ["§fAgache e clique com o botão direito no controlador da §bfusão compacta§f já formada, com a mão vazia.", "§fEste registro conta em separado; os níveis da fusão comum não valem aqui."]
 			icon: "gtl_enhancedcore:compressed_fusion_reactor_series"
 			id: "4E8131F6758D31D0"
 			optional: true
@@ -1113,7 +1113,7 @@
 			y: 6.8863d
 		}
 		{
-			description: ["§fAgache e clique com o botão direito no controlador da Nanoforja formada com a mão principal vazia\n§fpara registrar seu nível atual.", "§fApós melhorar, deixe a estrutura se formar novamente antes de registrar o novo nível."]
+			description: ["§fAgache e clique com o botão direito no controlador da Nanoforja já formada, com a mão principal vazia,\n§fpara registrar o nível atual.", "§fDepois da melhoria, espere a estrutura se formar de novo antes de registrar o novo nível."]
 			icon: "gtl_enhancedcore:nano_forge_series"
 			id: "2246066DF35D3BDB"
 			optional: true

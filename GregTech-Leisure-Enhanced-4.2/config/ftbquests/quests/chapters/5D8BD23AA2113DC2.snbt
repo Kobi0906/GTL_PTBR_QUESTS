@@ -124,7 +124,7 @@
 	]
 	quests: [
 		{
-			description: ["§fHidrogênio e deutério são verificados como fluidos, §b1.000 mB§f cada.\n§fHá duas entradas de deutério; confira se ambas foram atendidas."]
+			description: ["§fHidrogênio e deutério contam como fluidos, §b1.000 mB§f de cada.\n§fO deutério aparece duas vezes; confira se as duas entradas foram atendidas."]
 			icon: "gtceu:hydrogen_bucket"
 			id: "23E60BBE7A49F66E"
 			quest_enhance_disable_scroll_paging: false
@@ -1321,7 +1321,7 @@
 			y: 0.1701d
 		}
 		{
-			description: ["§fTraga §b1.000 mB de cada§f: hélio e hélio-3."]
+			description: ["§fTraga §b1.000 mB§f de hélio e §b1.000 mB§f de hélio-3."]
 			icon: "gtceu:helium_bucket"
 			id: "4475B95DD62610E3"
 			quest_enhance_disable_scroll_paging: false
