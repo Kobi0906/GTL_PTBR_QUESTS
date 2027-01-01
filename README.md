@@ -122,3 +122,11 @@ Os scripts de tradução e empacotamento ficam em [`tools/`](tools/). Consulte [
 ## Contribuindo
 
 Correções de tradução, relatos de crash e melhorias nos scripts são bem-vindos. Veja o [guia de contribuição](CONTRIBUTING.md) para saber como reportar um texto errado (versão, capítulo e ID da quest ajudam muito), como testar uma alteração e o que um pull request precisa conter.
+
+## Licença e créditos
+
+A origem do conteúdo, os créditos e a situação da licença estão em
+[NOTICE.md](NOTICE.md). Resumo: ainda não há uma licença declarada
+para as traduções e os scripts, então a redistribuição depende de
+autorização dos autores. Este é um projeto de fãs, sem afiliação com a
+Mojang ou a Microsoft.
