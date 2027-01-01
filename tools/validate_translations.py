@@ -30,7 +30,10 @@ from quest_text import fields, strings
 CJK = re.compile(r"[㐀-䶿一-鿿豈-﫿]")
 # Custom material glyphs that intentionally stay in Chinese.
 CJK_ALLOWLIST = set("鿫鿏鿭")
-ID_RE = re.compile(r'(?<![A-Za-z0-9_])id:\s*"([^"]+)"')
+# FTB Quests object ids are 16 hex characters. Item ids inside tasks and
+# rewards also use an "id:" key ("minecraft:iron_ingot"), so matching every
+# id: value would report thousands of false duplicates.
+ID_RE = re.compile(r'(?<![A-Za-z0-9_])id:\s*"([0-9A-Fa-f]{16})"')
 QUESTS_REL = Path("config/ftbquests/quests")
 
 

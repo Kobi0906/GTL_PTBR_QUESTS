@@ -51,13 +51,13 @@ class ValidateTranslationsTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
             write_pack(root, "Pack-1.0", {
-                "chapters/a.snbt": '{id: "A" title: "Um"}',
-                "chapters/b.snbt": '{id: "A" title: "Dois"}',
+                "chapters/a.snbt": '{id: "AAAAAAAAAAAAAAAA" title: "Um"}',
+                "chapters/b.snbt": '{id: "AAAAAAAAAAAAAAAA" title: "Dois"}',
                 "chapters/broken.snbt": '{id: "C" title: ',
             })
             results, code = validate_translations.validate(root, {"Pack-1.0"})
             self.assertEqual(code, 1)
-            self.assertEqual(results[0]["duplicate_ids"], ["A"])
+            self.assertEqual(results[0]["duplicate_ids"], ["AAAAAAAAAAAAAAAA"])
             self.assertTrue(any("parse error" in e for e in results[0]["errors"]))
 
     def test_empty_file_is_a_warning_not_an_error(self):
@@ -70,6 +70,16 @@ class ValidateTranslationsTests(unittest.TestCase):
             results, code = validate_translations.validate(root, {"Pack-1.0"})
             self.assertEqual(code, 0)
             self.assertEqual(len(results[0]["warnings"]), 1)
+
+    def test_item_ids_are_not_object_id_duplicates(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_pack(root, "Pack-1.0", {"chapters/a.snbt":
+                '{id: "0123456789ABCDEF" tasks: [{id: "minecraft:iron_ingot"} '
+                '{id: "minecraft:iron_ingot"}]}'})
+            results, code = validate_translations.validate(root, {"Pack-1.0"})
+            self.assertEqual(code, 0)
+            self.assertEqual(results[0]["duplicate_ids"], [])
 
     def test_pack_filter_limits_the_scan(self):
         with TemporaryDirectory() as tmp:
