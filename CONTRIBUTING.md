@@ -21,9 +21,10 @@ Use o template **Crash ou erro de instalação** e anexe o `latest.log` e o cras
 
 1. Faça um fork e crie uma branch a partir da `main` atualizada.
 2. Altere apenas os campos de texto (`title`, `subtitle`, `description`, `lock_message` e textos de idioma equivalentes). Não mude IDs, tarefas, recompensas, dependências, comandos nem valores numéricos: o empacotador preserva a mecânica das quests e rejeita alterações fora dos campos de texto.
-3. Preserve códigos de formatação (`&a`, `§6`, `&l` etc.), placeholders, IDs de itens (`gtceu:machine`), números, unidades (`EU/t`, `FE/t`) e tiers (`ULV`, `LV`, `MV`, ..., `MAX`). Alguns glifos de materiais em chinês são intencionais e devem ser mantidos.
-4. Aplique a mesma correção nas outras versões e idiomas em que o texto aparece, quando fizer sentido, e mencione isso no pull request.
-5. Confira se o arquivo continua válido: JSON precisa continuar sendo JSON, e arquivos `.snbt` não podem perder chaves ou aspas.
+3. Siga o [glossário PT-BR](docs/GLOSSARIO-PT-BR.md) para os termos técnicos. Se o texto trouxer um termo novo, adicione a linha dele ao glossário no mesmo pull request.
+4. Preserve códigos de formatação (`&a`, `§6`, `&l` etc.), placeholders, IDs de itens (`gtceu:machine`), números, unidades (`EU/t`, `FE/t`) e tiers (`ULV`, `LV`, `MV`, ..., `MAX`). Alguns glifos de materiais em chinês são intencionais e devem ser mantidos.
+5. Aplique a mesma correção nas outras versões e idiomas em que o texto aparece, quando fizer sentido, e mencione isso no pull request.
+6. Confira se o arquivo continua válido: JSON precisa continuar sendo JSON, e arquivos `.snbt` não podem perder chaves ou aspas.
 
 ## Mexendo nos scripts
 
