@@ -126,6 +126,37 @@ def validate(root: Path, strict_packs: set[str], all_strict: bool = False,
     return results, exit_code
 
 
+def coverage_markdown(results: list[dict]) -> str:
+    """Markdown table of translation coverage per pack.
+
+    Coverage is the share of quest text fields with no remaining Chinese
+    (proper names in the credits chapter and pattern-provider mapping
+    names that must stay in Chinese do not count against it).
+    """
+    lines = [
+        "# Cobertura de tradução",
+        "",
+        "Gerado por `python tools/validate_translations.py --coverage-md docs/COBERTURA.md`.",
+        "Cobertura é a parcela dos campos de texto das quests sem chinês restante;",
+        "nomes próprios dos créditos e nomes de mapeamento do fornecedor de padrões,",
+        "que precisam ficar em chinês, não contam contra.",
+        "",
+        "| Pacote | Idioma | Arquivos | Campos de texto | Com chinês | Cobertura | IDs duplicados |",
+        "| --- | --- | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    for result in results:
+        pack = result["pack"]
+        language = "Inglês" if pack.startswith("en_us/") else "PT-BR"
+        name = pack.removeprefix("en_us/")
+        fields = result["text_fields"]
+        coverage = 100.0 * (fields - result["cjk_fields"]) / fields if fields else 100.0
+        lines.append(
+            f"| {name} | {language} | {result['files']} | {fields} | "
+            f"{result['cjk_fields']} | {coverage:.2f}% | {len(result['duplicate_ids'])} |")
+    lines.append("")
+    return "\n".join(lines)
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=str(Path(__file__).resolve().parents[1]),
@@ -140,10 +171,16 @@ def main(argv=None) -> int:
                              "check the recent packs without scanning every legacy "
                              "version on each pull request.")
     parser.add_argument("--json", action="store_true", help="print the full report as JSON")
+    parser.add_argument("--coverage-md", metavar="PATH",
+                        help="also write a Markdown coverage table to PATH")
     args = parser.parse_args(argv)
 
     results, exit_code = validate(Path(args.root), set(args.strict_pack), args.all_strict,
                                   set(args.pack) or None)
+
+    if args.coverage_md:
+        Path(args.coverage_md).write_text(coverage_markdown(results), encoding="utf-8")
+        print(f"Coverage table written to {args.coverage_md}")
 
     if args.json:
         print(json.dumps(results, ensure_ascii=False, indent=2))

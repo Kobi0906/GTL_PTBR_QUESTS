@@ -129,3 +129,16 @@ class ValidateTranslationsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CoverageTests(unittest.TestCase):
+    def test_coverage_table(self):
+        results = [
+            {"pack": "GregTech-Leisure-Enhanced-4.0", "files": 51,
+             "text_fields": 200, "cjk_fields": 2, "duplicate_ids": []},
+            {"pack": "en_us/GregTech-Leisure-Enhanced-4.0", "files": 51,
+             "text_fields": 200, "cjk_fields": 0, "duplicate_ids": ["A" * 16]},
+        ]
+        table = validate_translations.coverage_markdown(results)
+        self.assertIn("| GregTech-Leisure-Enhanced-4.0 | PT-BR | 51 | 200 | 2 | 99.00% | 0 |", table)
+        self.assertIn("| GregTech-Leisure-Enhanced-4.0 | Inglês | 51 | 200 | 0 | 100.00% | 1 |", table)
