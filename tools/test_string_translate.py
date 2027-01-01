@@ -42,6 +42,14 @@ class CheckTests(unittest.TestCase):
         self.assertEqual(self.check([row("开始 &a游戏 {player}", "Comece o jogo")]), 1)
 
 
+    def test_empty_file_fails(self):
+        self.assertEqual(self.check([]), 1)
+
+    def test_duplicate_ids_fail(self):
+        rows = [row("开始", "Comece"), row("结束", "Termine")]
+        self.assertEqual(self.check(rows), 1)
+
+
 class ApplyTests(unittest.TestCase):
     def test_apply_refuses_broken_tokens(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -58,6 +66,33 @@ class ApplyTests(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 st.cmd_apply(args)
             self.assertFalse((base / "out").exists())
+
+
+    def test_apply_refuses_output_inside_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "root"
+            root.mkdir()
+            path = write_rows(Path(tmp), [row("开始", "Comece")])
+            args = Namespace(root=str(root), translations=str(path),
+                             out=str(root / "out"), force=True, allow_warnings=False)
+            with self.assertRaises(SystemExit):
+                st.cmd_apply(args)
+
+    def test_apply_refuses_overlapping_spans(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            root = base / "root"
+            root.mkdir()
+            (root / "a.snbt").write_text('{title: "开始游戏结束"}', encoding="utf-8")
+            first = row("开始游戏结束", "Comece e termine")
+            first.update(span_start=8, span_end=8 + len('"开始游戏结束"'))
+            second = row("游戏", "jogo")
+            second.update(id="y", span_start=11, span_end=13)
+            path = write_rows(base, [first, second])
+            args = Namespace(root=str(root), translations=str(path),
+                             out=str(base / "out"), force=False, allow_warnings=False)
+            with self.assertRaises(SystemExit):
+                st.cmd_apply(args)
 
 
 class ExtractTests(unittest.TestCase):
@@ -79,6 +114,16 @@ class ExtractTests(unittest.TestCase):
             rows = list(st.extract_file(path, root, "zh"))
             self.assertEqual(len(rows), 1)
             self.assertEqual(rows[0]["quote"], "double")
+
+
+    def test_apostrophes_outside_snbt_do_not_swallow_strings(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "a.js"
+            path.write_text('const s = "don\'t"; const t = "开始游戏"; const u = "can\'t";',
+                            encoding="utf-8")
+            rows = list(st.extract_file(path, root, "zh"))
+            self.assertEqual([r["source"] for r in rows], ["开始游戏"])
 
 
 if __name__ == "__main__":

@@ -89,8 +89,12 @@ def extract_file(path: Path, root: Path, source_lang: str):
     text = path.read_text(encoding="utf-8")
     relpath = str(path.relative_to(root)).replace("\\", "/")
     seen_spans: set[tuple[int, int]] = set()
-    all_spans = ([(match.start(), match.end()) for match in DOUBLE_STRING_RE.finditer(text)]
-                 + [(match.start(), match.end()) for match in SINGLE_STRING_RE.finditer(text)])
+    extractors = [(DOUBLE_STRING_RE, "double", decode_double)]
+    if path.suffix.lower() == ".snbt":
+        extractors.append((SINGLE_STRING_RE, "single", decode_single))
+    all_spans = [(match.start(), match.end())
+                 for regex, _quote, _decoder in extractors
+                 for match in regex.finditer(text)]
 
     def inside_another(span: tuple[int, int]) -> bool:
         # A quoted string inside another quoted string is part of the outer
@@ -100,8 +104,7 @@ def extract_file(path: Path, root: Path, source_lang: str):
         return any(o_start <= start and end <= o_end and (o_end - o_start) > (end - start)
                    for o_start, o_end in all_spans)
 
-    for regex, quote, decoder in ((DOUBLE_STRING_RE, "double", decode_double),
-                                  (SINGLE_STRING_RE, "single", decode_single)):
+    for regex, quote, decoder in extractors:
         for match in regex.finditer(text):
             span = (match.start(), match.end())
             if inside_another(span):
@@ -175,6 +178,9 @@ def cmd_apply(args):
         raise SystemExit(
             f"Apply abortado: {len(warnings)} avisos de tokens protegidos e "
             f"{len(cjk)} traducoes ainda com chines. Corrija ou use --allow-warnings.")
+    if out_root.resolve() == source_root.resolve() or \
+            source_root.resolve() in out_root.resolve().parents:
+        raise SystemExit("Saida nao pode ser a pasta de origem nem ficar dentro dela.")
     if out_root.exists():
         if not args.force:
             raise SystemExit(f"Saida ja existe: {out_root}. Use --force.")
@@ -188,6 +194,12 @@ def cmd_apply(args):
     changed_files = 0
     applied = 0
     for relpath, file_rows in by_file.items():
+        spans = sorted((row["span_start"], row["span_end"]) for row in file_rows)
+        for (start, end), (next_start, _next_end) in zip(spans, spans[1:]):
+            if next_start < end:
+                raise SystemExit(
+                    f"Spans sobrepostos em {relpath}: {start}-{end} e {next_start}. "
+                    "Reextraia as strings antes de aplicar.")
         path = out_root / relpath
         text = path.read_text(encoding="utf-8")
         for row in sorted(file_rows, key=lambda item: item["span_start"], reverse=True):
@@ -246,16 +258,19 @@ def cmd_check(args) -> int:
     pending = len(rows) - len(done)
     cjk = sum(1 for row in done if CJK_RE.search(row["translation"]))
     warnings = token_warnings(rows)
+    ids = [row["id"] for row in rows]
+    duplicates = len(ids) - len(set(ids))
     print(f"Entradas: {len(rows)}")
     print(f"Traduzidas: {len(done)}")
     print(f"Pendentes: {pending}")
     print(f"Traducoes ainda com chines: {cjk}")
     print(f"Avisos de tokens protegidos: {len(warnings)}")
+    print(f"IDs duplicados: {duplicates}")
     for warning in warnings[:40]:
         print("!", *warning)
-    if pending or cjk or warnings:
-        print("Check FALHOU: ha pendencias, chines restante ou tokens quebrados.",
-              file=sys.stderr)
+    if not rows or pending or cjk or warnings or duplicates:
+        print("Check FALHOU: arquivo vazio, pendencias, chines restante, "
+              "tokens quebrados ou IDs duplicados.", file=sys.stderr)
         return 1
     print("Check OK.")
     return 0
