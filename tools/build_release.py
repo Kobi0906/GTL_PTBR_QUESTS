@@ -19,6 +19,13 @@ RUNTIME_FILES = {'usercache.json', 'usernamecache.json', 'accounts.json'}
 
 LANGUAGES = {'pt_br': 'Português do Brasil', 'en_us': 'English', 'zh_cn': '中文（原版）'}
 CJK = re.compile(r'[\u3400-\u9fff]')
+# Custom material glyphs that intentionally stay in Chinese.
+CJK_ALLOWLIST = set('鿫鿏鿭')
+# Translation folders may only overlay these instance directories. Anything
+# else (mods, executables, runtime files) must be added deliberately here,
+# never copied silently into a release package.
+OVERLAY_PREFIXES = ('config/', 'kubejs/', 'defaultconfigs/')
+BLOCKED_SUFFIXES = {'.jar', '.exe', '.dll', '.so', '.dylib', '.bat', '.cmd', '.sh', '.ps1', '.msi', '.com', '.scr'}
 
 
 def digest(data):
@@ -54,7 +61,9 @@ def overlay_quest(source, translated):
     result_tree, _ = fields(result)
     if mechanics(original_tree) != mechanics(result_tree):
         raise ValueError('A non-text quest value changed')
-    return result.encode('utf-8'), len(edits)
+    cjk_fields = sum(1 for _, _, value in edits
+                     if any(ch not in CJK_ALLOWLIST for ch in CJK.findall(value)))
+    return result.encode('utf-8'), len(edits), cjk_fields
 
 
 def build(args):
@@ -89,6 +98,7 @@ def build(args):
         for lang, label in LANGUAGES.items():
             changes = {}
             changed_fields = 0
+            cjk_fields = 0
             if lang != 'zh_cn':
                 base = ROOT / args.version if lang == 'pt_br' else ROOT / 'en_us' / args.version
                 if base.is_dir():
@@ -98,14 +108,19 @@ def build(args):
                         rel = target.relative_to(base).as_posix()
                         if rel.startswith('config/ftbquests/quests/'):
                             continue
+                        if not rel.startswith(OVERLAY_PREFIXES):
+                            raise ValueError(f'Translation file outside the overlay allowlist: {rel}')
+                        if target.suffix.lower() in BLOCKED_SUFFIXES:
+                            raise ValueError(f'Executable or binary file in translation folder: {rel}')
                         name = prefix + rel
                         changes[name] = target.read_bytes()
                 for name in quests:
                     target = base / 'config/ftbquests/quests' / name[len(quest_prefix):]
                     if not target.is_file():
                         raise ValueError(f'Missing translation: {target}')
-                    changes[name], count = overlay_quest(original.read(name).decode('utf-8'), target.read_text(encoding='utf-8'))
+                    changes[name], count, cjk = overlay_quest(original.read(name).decode('utf-8'), target.read_text(encoding='utf-8'))
                     changed_fields += count
+                    cjk_fields += cjk
             manifest = dict(source_manifest)
             manifest['name'] = f"{source_manifest.get('name', args.version)} [{lang}]"
             version_key = 'versionId' if manifest_name == 'modrinth.index.json' else 'version'
@@ -114,7 +129,10 @@ def build(args):
             option_path = prefix + 'options.txt'
             options = original.read(option_path).decode('utf-8') if option_path in original.namelist() else ''
             options = re.sub(r'^lang:.*(?:\n|$)', '', options, flags=re.MULTILINE)
-            changes[option_path] = (options.rstrip('\n') + '\nlang:' + lang + '\n').encode()
+            game_lang = getattr(args, 'game_lang', None) or lang
+            if game_lang not in LANGUAGES:
+                raise ValueError(f'Unknown game language: {game_lang}')
+            changes[option_path] = (options.rstrip('\n') + '\nlang:' + game_lang + '\n').encode()
             info = {'pack_version': args.version, 'quest_language': lang, 'language': label,
                     'source_url': args.source_url, 'source_sha256': source_sha,
                     'translation_repository': 'https://github.com/Raishxn/GTL_PTBR_QUESTS',
@@ -157,9 +175,10 @@ def build(args):
                         unchanged += 1
             variant = {'language': lang, 'file': target.name, 'bytes': target.stat().st_size,
                        'sha256': digest(target.read_bytes()), 'quest_files_verified': verified_quests,
-                       'text_fields': changed_fields, 'other_original_files_verified': unchanged,
+                       'text_fields': changed_fields, 'text_fields_with_cjk': cjk_fields,
+                       'other_original_files_verified': unchanged,
                        'archive_integrity': 'passed', 'quest_mechanics_preserved': True,
-                       'game_launch_tested': False}
+                       'game_launch_tested': bool(getattr(args, 'launch_tested', False))}
             report['variants'].append(variant)
             print(json.dumps(variant, ensure_ascii=False), flush=True)
     (out / 'validation.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -172,4 +191,9 @@ if __name__ == '__main__':
     for option in ('source', 'version', 'slug', 'source-url', 'out'):
         parser.add_argument('--' + option, required=True)
     parser.add_argument('--recovery-report')
+    parser.add_argument('--game-lang', choices=sorted(LANGUAGES),
+                        help='initial Minecraft language; defaults to the quest language '
+                             '(use en_us to keep item/recipe names in English with pt_br quests)')
+    parser.add_argument('--launch-tested', action='store_true',
+                        help='record in validation.json that this build was launch-tested')
     build(parser.parse_args())

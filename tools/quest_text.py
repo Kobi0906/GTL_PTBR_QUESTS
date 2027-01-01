@@ -37,7 +37,9 @@ def fields(text):
   if n.kind=='object':
    ident=n.value.get('id'); ident=ident.value if ident else '/'.join(map(str,path))
    for k,v in n.value.items():
-    if k in TEXT:out[(ident,k)]=v
+    if k in TEXT:
+     if (ident,k) in out:raise ValueError(f'Duplicate quest text field: {ident} {k}')
+     out[(ident,k)]=v
     walk(v,path+(k,))
   elif n.kind=='list':
    for i,v in enumerate(n.value):walk(v,path+(i,))
