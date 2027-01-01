@@ -126,5 +126,16 @@ class ExtractTests(unittest.TestCase):
             self.assertEqual([r["source"] for r in rows], ["开始游戏"])
 
 
+    def test_apostrophes_in_double_strings_do_not_hide_single_strings(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "a.snbt"
+            path.write_text("{a:\"don't 开始\", b:'结束游戏', c:\"can't 完成\"}",
+                            encoding="utf-8")
+            rows = list(st.extract_file(path, root, "zh"))
+            self.assertEqual([r["source"] for r in rows],
+                             ["don't 开始", "can't 完成", "结束游戏"])
+
+
 if __name__ == "__main__":
     unittest.main()

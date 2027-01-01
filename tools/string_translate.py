@@ -49,7 +49,7 @@ def looks_like_identifier(text: str) -> bool:
 
 def protected_tokens(text: str) -> dict[str, list[str]]:
     return {
-        "format": sorted(FORMAT_RE.findall(text)),
+        "format": sorted(code.lower() for code in FORMAT_RE.findall(text)),
         "resources": sorted(RESOURCE_RE.findall(text)),
         "placeholders": sorted(PLACEHOLDER_RE.findall(text)),
     }
@@ -89,12 +89,26 @@ def extract_file(path: Path, root: Path, source_lang: str):
     text = path.read_text(encoding="utf-8")
     relpath = str(path.relative_to(root)).replace("\\", "/")
     seen_spans: set[tuple[int, int]] = set()
-    extractors = [(DOUBLE_STRING_RE, "double", decode_double)]
+    double_matches = list(DOUBLE_STRING_RE.finditer(text))
+    double_spans = [(match.start(), match.end()) for match in double_matches]
+    single_matches = []
     if path.suffix.lower() == ".snbt":
-        extractors.append((SINGLE_STRING_RE, "single", decode_single))
+        # Scan manually: an apostrophe inside a double-quoted string would
+        # otherwise consume the real single-quoted string after it.
+        pos = 0
+        while (match := SINGLE_STRING_RE.search(text, pos)) is not None:
+            holder = next(((start, end) for start, end in double_spans
+                           if start < match.start() < end), None)
+            if holder is not None:
+                pos = holder[1]
+                continue
+            single_matches.append(match)
+            pos = match.end()
+    match_groups = [(double_matches, "double", decode_double),
+                    (single_matches, "single", decode_single)]
     all_spans = [(match.start(), match.end())
-                 for regex, _quote, _decoder in extractors
-                 for match in regex.finditer(text)]
+                 for matches, _quote, _decoder in match_groups
+                 for match in matches]
 
     def inside_another(span: tuple[int, int]) -> bool:
         # A quoted string inside another quoted string is part of the outer
@@ -104,8 +118,8 @@ def extract_file(path: Path, root: Path, source_lang: str):
         return any(o_start <= start and end <= o_end and (o_end - o_start) > (end - start)
                    for o_start, o_end in all_spans)
 
-    for regex, quote, decoder in extractors:
-        for match in regex.finditer(text):
+    for matches, quote, decoder in match_groups:
+        for match in matches:
             span = (match.start(), match.end())
             if inside_another(span):
                 continue
@@ -200,7 +214,9 @@ def cmd_apply(args):
                 raise SystemExit(
                     f"Spans sobrepostos em {relpath}: {start}-{end} e {next_start}. "
                     "Reextraia as strings antes de aplicar.")
-        path = out_root / relpath
+        path = (out_root / relpath).resolve()
+        if out_root.resolve() not in path.parents:
+            raise SystemExit(f"relpath fora da saida: {relpath}")
         text = path.read_text(encoding="utf-8")
         for row in sorted(file_rows, key=lambda item: item["span_start"], reverse=True):
             original = text[row["span_start"] : row["span_end"]]
