@@ -1,4 +1,5 @@
 import tempfile
+from unittest import mock
 import unittest
 from pathlib import Path
 
@@ -51,6 +52,32 @@ class MergeQuestTranslationsTests(unittest.TestCase):
             pack = {"name": "Pack-1.0", "public": str(base / "nada"), "merge": False}
             with self.assertRaises(SystemExit):
                 merge.process_pack(pack, base / "repo", execute=True)
+
+    def test_public_inside_destination_is_refused(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            repo = base / "repo"
+            public = write_quests(repo / "Pack-1.0" / "config", "开始")
+            pack = {"name": "Pack-1.0", "public": str(public), "merge": False}
+            with self.assertRaises(SystemExit):
+                merge.process_pack(pack, repo, execute=True)
+
+    def test_copy_failure_restores_backup(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            public = write_quests(base / "public", "开始")
+            repo = base / "repo"
+            old = repo / "Pack-1.0"
+            old.mkdir(parents=True)
+            (old / "old.txt").write_text("traducao antiga", encoding="utf-8")
+            pack = {"name": "Pack-1.0", "public": str(public), "merge": False}
+            with mock.patch.object(merge.shutil, "copytree",
+                                   side_effect=OSError("disco cheio")):
+                with self.assertRaises(OSError):
+                    merge.process_pack(pack, repo, execute=True)
+            self.assertEqual((old / "old.txt").read_text(encoding="utf-8"),
+                             "traducao antiga")
+            self.assertEqual(list(repo.glob("Pack-1.0.backup-*")), [])
 
     def test_pack_name_cannot_escape_repository(self):
         with tempfile.TemporaryDirectory() as tmp:

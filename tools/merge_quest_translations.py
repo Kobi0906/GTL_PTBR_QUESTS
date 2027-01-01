@@ -123,7 +123,9 @@ def process_pack(pack: dict, root: Path, execute: bool) -> None:
     pack_dir = (root / name).resolve()
     if root.resolve() not in pack_dir.parents:
         raise SystemExit(f"{name}: destino fora do repositorio: {pack_dir}")
-    if public.resolve() == pack_dir or pack_dir in public.resolve().parents:
+    public_resolved = public.resolve()
+    if (public_resolved == pack_dir or pack_dir in public_resolved.parents
+            or public_resolved in pack_dir.parents):
         raise SystemExit(f"{name}: origem e destino se sobrepoem: {public} -> {pack_dir}")
     target = pack_dir / "config" / "ftbquests"
 
@@ -136,6 +138,7 @@ def process_pack(pack: dict, root: Path, execute: bool) -> None:
             print(f"{name}: [dry-run] mesclaria textos de {sources}")
         return
 
+    backup = None
     if pack_dir.exists():
         stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
         backup = pack_dir.with_name(f"{pack_dir.name}.backup-{stamp}")
@@ -143,7 +146,16 @@ def process_pack(pack: dict, root: Path, execute: bool) -> None:
             raise SystemExit(f"{name}: backup ja existe, abortando: {backup}")
         shutil.move(str(pack_dir), str(backup))
         print(f"{name}: backup criado em {backup}")
-    shutil.copytree(public, target)
+    try:
+        shutil.copytree(public, target)
+    except Exception:
+        # Never leave the pack missing: drop the partial copy and put the
+        # backup back where it was.
+        shutil.rmtree(pack_dir, ignore_errors=True)
+        if backup is not None:
+            shutil.move(str(backup), str(pack_dir))
+            print(f"{name}: copia falhou, backup restaurado em {pack_dir}")
+        raise
     strip_build_noise(target)
 
     if pack.get("merge", True):
