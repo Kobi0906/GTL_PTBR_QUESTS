@@ -1,0 +1,108 @@
+{
+  "enhancedcore_sha256": "c1da5035a7e82f60f9657bfeca6541cab3cce00353749d64550122492736ef03",
+  "source": "working author instance + previously published 4.0.1 overrides/manifest; private materials excluded",
+  "runtime_tests": [
+    {
+      "name": "normal world dedicated server, exact PT-BR server mod set",
+      "result": "PASS",
+      "done_seconds": 6.971,
+      "elapsed_seconds": 81.14,
+      "exit": 0,
+      "all_dimensions_saved": true
+    },
+    {
+      "name": "Skyblock dedicated control, exact working JAR, Configuration 2.2.1 bundled only",
+      "result": "PASS",
+      "done_seconds": 11.105,
+      "elapsed_seconds": 85.04,
+      "exit": 0,
+      "all_dimensions_saved": true
+    }
+  ],
+  "graphical_client_runtime": "not independently retested; PT-BR equals author public mod hashes",
+  "java": 21,
+  "forge": "47.4.16",
+  "results": [
+    {
+      "name": "GregTech-Leisure-Enhanced-4.0.2-Server-en_us.zip",
+      "size": 565459926,
+      "sha256": "f8c7b4965093defef1abda0ad5d16f8a6545b2516368064c34197a94459c9500",
+      "mod_count": 78,
+      "changed": [
+        "mods/GTL-Enhancedcore-6.9.5.jar",
+        "gtl-release.json"
+      ],
+      "removed": [],
+      "localized_jar_differences": [
+        "GTL-EL-0.2.4.jar"
+      ],
+      "crc": "PASS"
+    },
+    {
+      "name": "GregTech-Leisure-Enhanced-4.0.2-Server-pt_br.zip",
+      "size": 565484661,
+      "sha256": "fd15ae1c7dd59dce6fa00104aaa5ac6257958aca6bddedaf28dcd7d4f9778e7f",
+      "mod_count": 78,
+      "changed": [
+        "mods/GTL-Enhancedcore-6.9.5.jar",
+        "gtl-release.json"
+      ],
+      "removed": [],
+      "localized_jar_differences": [],
+      "crc": "PASS"
+    },
+    {
+      "name": "GregTech-Leisure-Enhanced-4.0.2-en_us.mrpack",
+      "size": 535694013,
+      "sha256": "8471f053f05985586a7125358607cb61a7407d3d531c40d34f65a4b2e3ea95d3",
+      "mod_count": 93,
+      "changed": [
+        "overrides/mods/GTL-Enhancedcore-6.9.5.jar",
+        "overrides/gtl-release.json",
+        "modrinth.index.json"
+      ],
+      "removed": [
+        "overrides/mods/configuration-forge-1.20.1-2.2.1.jar"
+      ],
+      "localized_jar_differences": [
+        "GTL-EL-0.2.4.jar"
+      ],
+      "crc": "PASS"
+    },
+    {
+      "name": "GregTech-Leisure-Enhanced-4.0.2-pt_br.mrpack",
+      "size": 535718797,
+      "sha256": "b96d001796f470f70f96a109e84f6157af9b2f79d6bf789f39b7deddfb7d582d",
+      "mod_count": 93,
+      "changed": [
+        "overrides/mods/GTL-Enhancedcore-6.9.5.jar",
+        "overrides/gtl-release.json",
+        "modrinth.index.json"
+      ],
+      "removed": [
+        "overrides/mods/configuration-forge-1.20.1-2.2.1.jar"
+      ],
+      "localized_jar_differences": [],
+      "crc": "PASS"
+    },
+    {
+      "name": "GregTech-Leisure-Enhanced-4.0.2-zh_cn.mrpack",
+      "size": 535686973,
+      "sha256": "75b948856792832cb85245eff69202a7a8a1a16af73ce347b141283101647008",
+      "mod_count": 93,
+      "changed": [
+        "overrides/mods/GTL-Enhancedcore-6.9.5.jar",
+        "overrides/gtl-release.json",
+        "modrinth.index.json"
+      ],
+      "removed": [
+        "overrides/mods/configuration-forge-1.20.1-2.2.1.jar"
+      ],
+      "localized_jar_differences": [
+        "GTL-Supb-5.3.jar",
+        "GTMAdvancedHatch-1.20.1-0.1.10 fix9-Enhanced.jar"
+      ],
+      "crc": "PASS"
+    }
+  ]
+}

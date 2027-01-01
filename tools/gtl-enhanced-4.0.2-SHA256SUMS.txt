@@ -1,0 +1,5 @@
+f8c7b4965093defef1abda0ad5d16f8a6545b2516368064c34197a94459c9500  GregTech-Leisure-Enhanced-4.0.2-Server-en_us.zip
+fd15ae1c7dd59dce6fa00104aaa5ac6257958aca6bddedaf28dcd7d4f9778e7f  GregTech-Leisure-Enhanced-4.0.2-Server-pt_br.zip
+8471f053f05985586a7125358607cb61a7407d3d531c40d34f65a4b2e3ea95d3  GregTech-Leisure-Enhanced-4.0.2-en_us.mrpack
+b96d001796f470f70f96a109e84f6157af9b2f79d6bf789f39b7deddfb7d582d  GregTech-Leisure-Enhanced-4.0.2-pt_br.mrpack
+75b948856792832cb85245eff69202a7a8a1a16af73ce347b141283101647008  GregTech-Leisure-Enhanced-4.0.2-zh_cn.mrpack
