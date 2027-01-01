@@ -260,6 +260,8 @@ def token_warnings(rows: list[dict]) -> list[tuple]:
         if not (row.get("translation") or "").strip():
             continue
         before = row.get("protected") or protected_tokens(row["source"])
+        # JSONL antigo pode ter codigo de formatacao em maiuscula.
+        before = {**before, "format": sorted(c.lower() for c in before.get("format", []))}
         after = protected_tokens(row["translation"])
         for key in ("format", "resources", "placeholders"):
             if before.get(key, []) != after.get(key, []):
