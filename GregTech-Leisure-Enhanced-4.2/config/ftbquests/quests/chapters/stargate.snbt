@@ -161,13 +161,13 @@
 	quests: [
 		{
 			dependencies: ["470DDCCD8E017A4F"]
-			description: ["§fBlocos de anel, divisas e cristais podem ser preparados em paralelo.", "§fEssas missões de material apenas verificam seu estoque. Reúna um lote inteiro, espere a verificação concluir e só então fabrique."]
+			description: ["§fDá para preparar blocos de anel, chevrons e cristais em paralelo.", "§fEstas quests de material só conferem o que você tem guardado. Junte um lote inteiro, espere a conferência terminar e só depois fabrique."]
 			icon: "minecraft:nether_star"
 			id: "62574D1D7095A62C"
 			quest_enhance_disable_scroll_paging: false
 			shape: "hexagon"
 			size: 1.48d
-			subtitle: "Rota de tutorial passo a passo; você também pode seguir seu próprio ritmo, as missões não vão te travar"
+			subtitle: "Rota guiada passo a passo; se preferir, siga no seu ritmo: as quests não vão travar você"
 			tasks: [{
 				id: "396BDED3E161345E"
 				type: "checkmark"
@@ -284,13 +284,13 @@
 				item: "sgjourney:universe_stargate_chevron"
 				type: "item"
 			}]
-			title: "03 · Divisa do Universo"
+			title: "03 · Chevron do Universo"
 			x: -2.1418d
 			y: -3.1466d
 		}
 		{
 			dependencies: ["62574D1D7095A62C"]
-			description: ["§fSubstitua o revestimento central de blindagem estelar reforçada com singularidade de um assento por um controlador de módulo. Aponte-o como a forja e deixe §b14 blocos§f livres atrás.", "§fConecte cada assento separadamente. Os módulos podem ser misturados. Dois ou mais assentos vinculados disparam descarga em arco.", "§fO forno de chamas faz tratamento térmico, o jato faz mudanças de fase.\n§fO transmutador faz conversão de matéria, o gerador de plasma faz reações de alta energia.\n§6O cristalizador só funciona com a forja em eficiência máxima."]
+			description: ["§fTroque o revestimento central de blindagem estelar reforçada com singularidade de um assento por um controlador de módulo. Vire ele para o mesmo lado da forja e deixe §b14 blocos§f livres atrás.", "§fConecte cada assento por conta própria. Dá para misturar os módulos. Com dois ou mais assentos vinculados, acontece a descarga em arco.", "§fA fornalha de chamas cuida do tratamento térmico, e o jato, das mudanças de fase.\n§fO transmutador converte matéria, e o gerador de plasma faz as reações de alta energia.\n§6O cristalizador só roda com a forja em eficiência máxima."]
 			hide_dependency_lines: true
 			icon: "gtladditions:heliofluix_melting_core"
 			id: "64E09D0CDAE08AB7"
@@ -373,14 +373,14 @@
 					type: "item"
 				}
 			]
-			title: "A forja e seus cinco módulos Helio"
+			title: "A Forja e Seus Cinco Módulos Helio"
 			x: -12.0445d
 			y: 2.4263d
 		}
 		{
 			can_repeat: true
 			dependencies: ["743D7460FEE6E666"]
-			description: ["§fO controlador pré-fabricado mantém 4 h de aquecimento. Monte a forja, vincule o arranjo e mantenha-o ativo ou ancorado."]
+			description: ["§fO controlador pré-fabricado guarda 4 h de aquecimento. Monte a forja, vincule o arranjo e mantenha tudo ativo ou ancorado."]
 			id: "63808E4CF9A59DA6"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -515,7 +515,7 @@
 				"313E77579EB2A9F1"
 				"0B87BB83444F0ED0"
 			]
-			description: ["§fAté 16 módulos por forja. Produza o total da missão em lotes.", "§fDê E/S própria a cada cristalizador. Mantenha a forja em eficiência máxima e ativa ou ancorada."]
+			description: ["§fAté 16 módulos por forja. Faça o total da quest em lotes.", "§fDê entrada e saída próprias para cada cristalizador. Mantenha a forja em eficiência máxima, ativa ou ancorada."]
 			hide_dependency_lines: true
 			icon: "gtladditions:heliophase_leyline_crystallizer"
 			id: "6E09FE8181B30CD7"
@@ -542,7 +542,7 @@
 				"6E09FE8181B30CD7"
 				"5CC48478C1A067FF"
 			]
-			description: ["§6Registre primeiro todos os 31 blocos de anel.", "§fUse 17 para chevrons e guarde 14 para o portal.", "§fCada melhoria de chevron consome um lote de materiais de linha ley e espaço-tempo;\n§fprepare-os antes de melhorar."]
+			description: ["§6Registre os 31 blocos de anel primeiro.", "§fUse 17 para chevrons e guarde 14 para o portal.", "§fCada melhoria de chevron consome um lote de materiais de linha ley e de espaço-tempo:\n§fprepare tudo antes de melhorar."]
 			icon: "sgjourney:classic_stargate_ring_block"
 			id: "2091D997759FBA0C"
 			quest_enhance_disable_scroll_paging: false
@@ -665,7 +665,7 @@
 				"4EA63FCC97E0B064"
 				"732D2D05F62AE92A"
 			]
-			description: ["§fRegistre §b70§f melhorias de divisa antes de usá-las."]
+			description: ["§fRegistre as §b70§f melhorias de chevron antes de usar."]
 			hide_dependency_lines: true
 			icon: "gtladditions:stargate_chevron_upgrade"
 			id: "7997CAFCFEDE9F1B"
@@ -679,7 +679,7 @@
 				item: "gtladditions:stargate_chevron_upgrade"
 				type: "item"
 			}]
-			title: "Produção de Melhorias de Divisa"
+			title: "Produção de Melhorias de Chevron"
 			x: 1.1606d
 			y: -3.1466d
 		}
@@ -710,7 +710,7 @@
 				"7997CAFCFEDE9F1B"
 				"5CC48478C1A067FF"
 			]
-			description: ["§6Registre primeiro todos os 17 chevrons.", "§fUse 8 na base e guarde 9 para o portal."]
+			description: ["§6Registre os 17 chevrons primeiro.", "§fUse 8 na base e guarde 9 para o portal."]
 			icon: "sgjourney:classic_stargate_chevron_block"
 			id: "0FCDE80D9A8C35D8"
 			quest_enhance_disable_scroll_paging: false
@@ -723,7 +723,7 @@
 				item: "sgjourney:classic_stargate_chevron_block"
 				type: "item"
 			}]
-			title: "05 · Produzir 17 Blocos de Divisa"
+			title: "05 · Produzir 17 Blocos de Chevron"
 			x: 1.1606d
 			y: -1.4437d
 		}
@@ -734,7 +734,7 @@
 				"6FE5409DB7A22427"
 				"31EDE3D976DE5A33"
 			]
-			description: ["§fInstale pelo menos um módulo de energia nível 5 no elevador espacial."]
+			description: ["§fColoque pelo menos um módulo de energia de nível 5 no elevador espacial."]
 			icon: "sgjourney:crystal_base"
 			id: "4807078F3C8D25CA"
 			quest_enhance_disable_scroll_paging: false
@@ -755,7 +755,7 @@
 				"0FCDE80D9A8C35D8"
 				"4807078F3C8D25CA"
 			]
-			description: ["§cA base consome uma Célula Infinita Rápida e uma Célula Infinita de Fluido.", "§fUse células vazias antes de comprometer os 8 chevrons."]
+			description: ["§cA base consome uma Célula Infinita Rápida e uma Célula Infinita de Fluido.", "§fTeste com células vazias antes de gastar os 8 chevrons de verdade."]
 			icon: "sgjourney:classic_stargate_base_block"
 			id: "138FB98168C19D9C"
 			quest_enhance_disable_scroll_paging: false
@@ -806,7 +806,7 @@
 		}
 		{
 			dependencies: ["330675646847A427"]
-			description: ["§fClique com o botão direito na base, depois mire no portal por 2 s.", "§61 Chevron  §b2 Anel  §a3 Base  §70 Vazio", "§80 §61 §b2 §61 §b2 §61 §80", "§b2 §b2 §80 §80 §80 §b2 §b2", "§61 §80 §80 §80 §80 §80 §61", "§b2 §80 §80 §80 §80 §80 §b2", "§b2 §80 §80 §80 §80 §80 §b2", "§61 §b2 §80 §80 §80 §b2 §61", "§80 §b2 §61 §a3 §61 §b2 §80"]
+			description: ["§fClique com o botão direito na base e depois mire no portal por 2 s.", "§61 Chevron  §b2 Anel  §a3 Base  §70 Vazio", "§80 §61 §b2 §61 §b2 §61 §80", "§b2 §b2 §80 §80 §80 §b2 §b2", "§61 §80 §80 §80 §80 §80 §61", "§b2 §80 §80 §80 §80 §80 §b2", "§b2 §80 §80 §80 §80 §80 §b2", "§61 §b2 §80 §80 §80 §b2 §61", "§80 §b2 §61 §a3 §61 §b2 §80"]
 			icon: "sgjourney:classic_stargate"
 			id: "4EC5ECBE9A0C9E7D"
 			quest_enhance_disable_scroll_paging: false
@@ -825,7 +825,7 @@
 			y: 0.4827d
 		}
 		{
-			description: ["Atravesse um Stargate para concluir a missão."]
+			description: ["Atravesse um Stargate para completar a quest."]
 			icon: "sgjourney:universe_stargate"
 			id: "571E7270727E9C10"
 			quest_enhance_disable_scroll_paging: false
@@ -916,7 +916,7 @@
 				"4F68C4C9A4F8942A"
 				"5F145D9019C4BC48"
 			]
-			description: ["§fDeixe §b241 de largura × 181 de altura × 173 de profundidade§f. Use as escadas centrais até os altares. Quatro assentos em cada um dos dois níveis por lado somam 16.", "§fA forja principal puxa energia da rede. Mantenha as escadas livres, coloque E/S ao lado do controlador e evite buffers de padrões integrados de tipo de receita ME.", "§6A coroa se abre após 4 h. Ociosa perde 16 s por segundo. Ancore antes de parar."]
+			description: ["§fReserve §b241 de largura × 181 de altura × 173 de profundidade§f. Suba pelas escadas centrais até os altares. São quatro assentos em cada um dos dois níveis, de cada lado: 16 no total.", "§fA forja principal puxa energia da rede. Deixe as escadas livres, coloque a entrada e a saída ao lado do controlador e evite buffers de padrões integrados de tipo de receita da ME.", "§6A coroa abre depois de 4 h. Parada, ela perde 16 s por segundo: ancore antes de desligar."]
 			icon: "gtladditions:forge_of_the_antichrist"
 			id: "743D7460FEE6E666"
 			quest_enhance_disable_scroll_paging: false
@@ -996,7 +996,7 @@
 				"75CE99CD1614FB64"
 				"009F0B69806C67CB"
 			]
-			description: ["§fEnquanto o Astrógrafo Arcano comprime arranjos, a Armilar Arcana vinculada\n§fpode produzir arranjos comprimidos em massa por meio de Infusão Arcana."]
+			description: ["§fEnquanto o Astrógrafo Arcano comprime arranjos, a Armilar Arcana vinculada\n§fproduz arranjos comprimidos em massa por Infusão Arcana."]
 			icon: "gtladditions:compressed_astral_array"
 			id: "4BF3799D090C6556"
 			quest_enhance_disable_scroll_paging: false
@@ -1013,7 +1013,7 @@
 		}
 		{
 			dependencies: ["571E7270727E9C10"]
-			description: ["§fDisque este endereço no DHD de Pégaso:\n§b%s§r\n§fDepois pegue o artefato em frente ao DHD do portal de destino."]
+			description: ["§fDisque este endereço no DHD de Pégaso:\n§b%s§r\n§fDepois, pegue o artefato em frente ao DHD do portal de destino."]
 			hide_dependency_lines: true
 			icon: "sgjourney:sandstone_hieroglyphs"
 			id: "5B768093CD705BAC"
@@ -1048,7 +1048,7 @@
 		}
 		{
 			dependencies: ["571E7270727E9C10"]
-			description: ["§fDisque este endereço no DHD de Pégaso:\n§b%s§r\n§fDepois pegue o artefato em frente ao DHD do portal de destino."]
+			description: ["§fDisque este endereço no DHD de Pégaso:\n§b%s§r\n§fDepois, pegue o artefato em frente ao DHD do portal de destino."]
 			hide_dependency_lines: true
 			icon: {
 				Count: 1
@@ -1089,7 +1089,7 @@
 		}
 		{
 			dependencies: ["571E7270727E9C10"]
-			description: ["§fDisque este endereço no DHD de Pégaso:\n§b%s§r\n§fDepois pegue o artefato em frente ao DHD do portal de destino."]
+			description: ["§fDisque este endereço no DHD de Pégaso:\n§b%s§r\n§fDepois, pegue o artefato em frente ao DHD do portal de destino."]
 			hide_dependency_lines: true
 			icon: "minecraft:deepslate_diamond_ore"
 			id: "05DC57CDE093C644"
@@ -1124,7 +1124,7 @@
 		}
 		{
 			dependencies: ["571E7270727E9C10"]
-			description: ["§fDisque este endereço no DHD de Pégaso:\n§b%s§r\n§fDepois pegue o artefato em frente ao DHD do portal de destino."]
+			description: ["§fDisque este endereço no DHD de Pégaso:\n§b%s§r\n§fDepois, pegue o artefato em frente ao DHD do portal de destino."]
 			hide_dependency_lines: true
 			icon: "sgjourney:polished_naquadah_iron_block"
 			id: "484E5BACA30747BB"
@@ -1159,7 +1159,7 @@
 		}
 		{
 			dependencies: ["427A52E59B47DC55"]
-			description: ["§fClique com o botão direito na forja usando o módulo de dados espaço-temporais e depois no arranjo.\n§fAtive o arranjo quando ambos estiverem vinculados.", "§fApós 4 h, mantenha a forja ativa ou ancorada. Mantenha o propulsor funcionando em §b93.000–97.000 K§f.", "§fEspere os quatro altares acenderem. Selos acesos sobrevivem a interrupções."]
+			description: ["§fClique com o botão direito na forja com o módulo de dados de espaço-tempo na mão, depois no arranjo.\n§fAtive o arranjo quando os dois estiverem vinculados.", "§fDepois das 4 h, mantenha a forja ativa ou ancorada e o propulsor rodando entre §b93.000 e 97.000 K§f.", "§fEspere os quatro altares acenderem. Selo aceso não apaga se algo interromper."]
 			hide_dependency_lines: true
 			icon: "gtladditions:supratemporal_boosting_engine"
 			id: "006464C9141180B0"
@@ -1171,7 +1171,7 @@
 				id: "18F568F7F1632FC6"
 				observe_type: 0
 				timer: 40L
-				title: "Observe o controlador posicionado do Motor de Impulso Supratemporal"
+				title: "Motor de Impulso Supratemporal colocado"
 				to_observe: "gtladditions:supratemporal_boosting_engine"
 				type: "observation"
 			}]
@@ -1187,7 +1187,7 @@
 				"120E567751C273F8"
 				"006464C9141180B0"
 			]
-			description: ["§fEspere até que todos os quatro artefatos sejam detectados antes de colocá-los nos altares.", "§fFique de frente para o núcleo da forja e coloque-os na ordem da esquerda para a direita:", "§bAnel de Sumeru, Stargate do Universo, anel do vazio e guarda-chuva.", "§fColoque um artefato por altar em qualquer ordem. Itens colocados no lugar errado podem ser recolhidos.", "§fApós o impacto final, colete o baú no bloco branco entre os dois altares internos."]
+			description: ["§fEspere os quatro artefatos serem detectados antes de colocar nos altares.", "§fDe frente para o núcleo da forja, coloque nesta ordem, da esquerda para a direita:", "§bAnel de Sumeru, Stargate do Universo, Anel do Vazio e guarda-chuva.", "§fUm artefato por altar, em qualquer ordem. Se colocar no lugar errado, dá para pegar de volta.", "§fDepois do impacto final, pegue o baú sobre o bloco branco entre os dois altares internos."]
 			icon: "gtceu:creative_chest"
 			id: "60584B33EDA76919"
 			quest_enhance_disable_scroll_paging: false
@@ -1219,7 +1219,7 @@
 		}
 		{
 			dependencies: ["743D7460FEE6E666"]
-			description: ["§fInstale um módulo Helio e fique perto do controlador ou de um altar\n§fpara confirmar que a forja o reconhece."]
+			description: ["§fInstale um módulo Helio e fique perto do controlador ou de um altar\n§fpara a forja reconhecer o módulo."]
 			hide_dependency_lines: true
 			icon: "gtladditions:helioflare_power_forge"
 			id: "7A10D001ABC15411"
@@ -1239,7 +1239,7 @@
 		}
 		{
 			dependencies: ["7A10D001ABC15411"]
-			description: ["§fConecte pelo menos dois módulos formados à mesma forja.\n§fTipos mistos contam, mas um controlador não formado não."]
+			description: ["§fVincule pelo menos dois módulos já formados à mesma forja.\n§fTipos mistos contam; controlador ainda não formado, não."]
 			hide_dependency_lines: true
 			icon: "gtladditions:heliofusion_exoticizer"
 			id: "7A10D002ABC15411"
@@ -1259,7 +1259,7 @@
 		}
 		{
 			dependencies: ["743D7460FEE6E666"]
-			description: ["§fMantenha a forja funcionando ou ancorada em estase por um total de §64 horas§r.\n§fDepois fique perto do controlador ou de um altar para testemunhar a ignição."]
+			description: ["§fMantenha a forja rodando ou ancorada em estase por §64 horas§r no total.\n§fDepois, fique perto do controlador ou de um altar para ver a ignição."]
 			hide_dependency_lines: true
 			icon: "gtladditions:forge_of_the_antichrist"
 			id: "7A10D003ABC15411"
@@ -1279,7 +1279,7 @@
 		}
 		{
 			dependencies: ["7A10D003ABC15411"]
-			description: ["§fFique perto dos altares até que a forja produza o Baú Criativo.\n§fPegue-o pessoalmente para concluir."]
+			description: ["§fFique perto dos altares até a forja produzir o Baú Criativo.\n§fPegue ele você mesmo para completar."]
 			hide_dependency_lines: true
 			icon: "gtladditions:god_forge_energy_casing"
 			id: "7A10D004ABC15411"
@@ -1299,7 +1299,7 @@
 		}
 		{
 			dependencies: ["60584B33EDA76919"]
-			description: ["&6&lParabéns por zerar o modpack!&r", "Obrigado por jogar uma linha tecnológica tão longa até o final.", "", "Esta versão Enhanced é mantida principalmente por uma só pessoa. Se você gostou dessa jornada e quiser apoiar o desenvolvimento e os testes futuros, fique à vontade para pagar um chá no Afdian.", "", "&aDoações são totalmente voluntárias.&r Sem doar, você joga exatamente o mesmo conteúdo e recebe as mesmas atualizações. Patrocinar não desbloqueia nenhum item, recurso ou benefício.", "", "&7Este projeto é um modpack derivado não oficial do GregTech Leisure. O apoio é usado apenas para manutenção, testes e desenvolvimento original da versão Enhanced. O conteúdo original e de terceiros pertence aos seus respectivos autores.&r", "", "{\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://afdian.com/a/hstmdpg\"},\"text\":\"Clique para apoiar o autor (Afdian)\"}"]
+			description: ["&6&lParabéns por zerar o modpack!&r", "Obrigado por levar uma árvore tecnológica tão longa até o fim.", "", "A versão Enhanced é mantida quase só por uma pessoa. Se curtiu a jornada e quiser apoiar o desenvolvimento e os testes daqui para a frente, pode pagar um chá no Afdian.", "", "&aApoiar é totalmente voluntário.&r Sem apoiar, o conteúdo e as atualizações são exatamente os mesmos: patrocinar não desbloqueia item, recurso nem benefício nenhum.", "", "&7Este é um modpack derivado, não oficial, do GregTech Leisure. O apoio vai só para manutenção, testes e desenvolvimento original da versão Enhanced. O conteúdo original e o de terceiros pertence aos respectivos autores.&r", "", "{\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://afdian.com/a/hstmdpg\"},\"text\":\"Clique para apoiar o autor (Afdian)\"}"]
 			hide_until_deps_complete: true
 			icon: "gtladditions:compressed_astral_array"
 			id: "576B3E336975824E"

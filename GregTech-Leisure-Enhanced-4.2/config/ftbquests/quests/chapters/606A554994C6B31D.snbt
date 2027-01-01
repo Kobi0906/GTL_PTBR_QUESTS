@@ -183,7 +183,7 @@
 		}
 		{
 			can_repeat: true
-			description: ["§fAgache e clique com o botão direito em uma máquina GT ativa para gastar fome e uma carga.\n§fRecupera uma carga por segundo, até 20.", "§fVapor, LV, MV e HV economizam 4, 3, 2 e 1 segundos respectivamente.\n§fAcima de 20 s a economia dobra; acima de 10 s é normal; acima de 2 s cai pela metade.", "§fAltos-fornos primitivos economizam 5 s. Sem efeito acima de HV."]
+			description: ["§fAgachado, clique com o botão direito numa máquina GT em funcionamento para gastar fome e uma carga.\n§fRecupera 1 carga por segundo, até 20.", "§fVapor, LV, MV e HV economizam 4, 3, 2 e 1 segundo, respectivamente.\n§fReceita acima de 20 s: economia dobrada; acima de 10 s: normal; acima de 2 s: metade.", "§fAltos-fornos primitivos economizam 5 s. Sem efeito acima de HV."]
 			icon: {
 				Count: 1
 				id: "kubejs:time_twister"
@@ -226,7 +226,7 @@
 		}
 		{
 			can_repeat: true
-			description: ["§cO clique direito mata mobs próximos. Fique longe das criações."]
+			description: ["§cClique com o botão direito para matar mobs próximos. Fique longe dos seus animais."]
 			icon: "avaritia:infinity_sword"
 			id: "59E9131BD015B4F5"
 			optional: true
@@ -255,7 +255,7 @@
 			y: -3.5143d
 		}
 		{
-			description: ["§fSaturação, visão noturna e voo criativo sem energia.", "§fPressione §bX§f para voo até 4×. Agachar + X redefine. Z alterna a visão noturna. Os trajes do infinito e astral compartilham os controles."]
+			description: ["§fSaturação, visão noturna e voo criativo sem energia.", "§fPressione §bX§f para voar até 4× mais rápido. Agachar + X redefine. Z liga e desliga a visão noturna. Os trajes do Infinito e Astral usam os mesmos controles."]
 			icon: {
 				Count: 1
 				id: "kubejs:fermium_chestplate"
@@ -441,13 +441,13 @@
 				item: "gtceu:gold_credit"
 				type: "item"
 			}]
-			title: "Super Buffers de Moldes ×10"
+			title: "Super Buffers de Padrões ×10"
 			x: 4.4551d
 			y: 1.8252d
 		}
 		{
 			can_repeat: true
-			description: ["§bJ§f ajusta a velocidade. Agache-se para ajustar mais rápido. Reinicia ao passar de 1.000. Agache-se e clique com o botão esquerdo para alternar o ímã.", "§fTambém funciona como chave inglesa e alicate de corte, sem custo de energia ou durabilidade."]
+			description: ["§bJ§f ajusta a velocidade; agachado, ajusta mais rápido. Passou de 1.000, reinicia. Agachado, clique com o botão esquerdo para ligar e desligar o ímã.", "§fTambém funciona como chave inglesa e alicate de corte, sem custo de energia ou durabilidade."]
 			icon: {
 				Count: 1
 				id: "gtceu:echoite_vajra"
@@ -530,7 +530,7 @@
 				item: "gtceu:cupronickel_credit"
 				type: "item"
 			}]
-			title: "Carcaças a Vapor ×10"
+			title: "Revestimentos a Vapor ×10"
 			x: 4.4551d
 			y: 5.8253d
 		}
@@ -944,7 +944,7 @@
 			size: 1.38d
 			tasks: [{
 				id: "01ED6237660732C1"
-				title: "Ilha Celeste"
+				title: "Ilha do Céu"
 				type: "checkmark"
 			}]
 			title: "Skyblock"
@@ -972,7 +972,7 @@
 				item: "gtceu:gold_credit"
 				type: "item"
 			}]
-			title: "Coletor de Mundo de Fragmentos"
+			title: "Coletor do Mundo de Fragmentos"
 			x: -10.6977d
 			y: 5.8253d
 		}
@@ -1004,7 +1004,7 @@
 		}
 		{
 			can_repeat: true
-			description: ["§fUm sorteio de dez custa §6648 Moedas de Ouro Antigas§f.", "§fO pool de Doge Coins ao lado é para sorteios únicos; confira a moeda antes de enviar."]
+			description: ["§fUm sorteio de dez custa §6648 Moedas de Ouro Antigas§f.", "§fO sorteio de Doge Coins ao lado é de um por vez; confira a moeda antes de enviar."]
 			disable_toast: true
 			icon: "gtceu:portable_debug_scanner"
 			id: "3D3257C9F9C151F1"
@@ -1134,7 +1134,7 @@
 		}
 		{
 			can_repeat: true
-			description: ["§fColoque um na rede principal, clique com o botão direito para defini-lo como host e trave com uma chave inglesa.", "§fUnidades seguintes vêm como clientes por padrão. Coloque-as nas plantas remotas."]
+			description: ["§fColoque um na rede principal, clique com o botão direito para marcá-lo como host e trave com a chave inglesa.", "§fAs unidades seguintes já vêm como clientes. Coloque-as nas plantas remotas."]
 			disable_toast: true
 			icon: "expatternprovider:wireless_connect"
 			id: "288F75626178A5E5"
@@ -1229,13 +1229,13 @@
 				item: "gtceu:gold_credit"
 				type: "item"
 			}]
-			title: "Coletor de Mundo de Fragmentos"
+			title: "Coletor do Mundo de Fragmentos"
 			x: -4.3997d
 			y: 5.8253d
 		}
 		{
 			can_repeat: true
-			description: ["§fEmpacote uma interface ME, provedor de padrões ou unidade mantendo as configurações. Clique com o botão direito para posicionar o pacote.", "§fSe permanecer offline, interaja com ele para reconectar."]
+			description: ["§fEmpacote uma interface ME, um fornecedor de padrões ou uma unidade mantendo as configurações. Clique com o botão direito para colocar o pacote no mundo.", "§fSe continuar offline, interaja com ele para reconectar."]
 			icon: {
 				Count: 1
 				id: "expatternprovider:me_packing_tape"
@@ -1695,7 +1695,7 @@
 			y: -1.288d
 		}
 		{
-			description: ["§fTenha §b128 controladores de Biosfera III§f detectados.\n§fA célula de armazenamento portátil da recompensa contém 28 células infinitas de plantações,\n§6excluindo plantações de Barnard C."]
+			description: ["§fTenha §b128 controladores de Biosfera III§f detectados.\n§fA célula portátil da recompensa guarda 28 células infinitas de plantações,\n§6exceto as plantações de Barnard C."]
 			icon: "gtladditions:biosphere_iii"
 			id: "4850EC4B20555B06"
 			optional: true
@@ -2134,7 +2134,7 @@
 		}
 		{
 			can_repeat: true
-			description: ["§fEntregue §6128§f controladores de Destilaria de Fracionamento Grande\n§fpara obter 1 §bCélula de Água Destilada Infinita§f. Repetível."]
+			description: ["§fEntregue §6128§f controladores de Destilaria de Fracionamento Grande\n§fpara receber 1 §bCélula de Água Destilada Infinita§f. Repetível."]
 			icon: "gtceu:large_distillery"
 			id: "6C149BA3CE0CA86E"
 			optional: true
@@ -2169,7 +2169,7 @@
 		}
 		{
 			can_repeat: true
-			description: ["§fEntregue §6128§f controladores de Caldeira a Vapor Dimensionalmente Transcendente\n§fpor 1 §bCélula de Vapor Infinito§f. Repetível."]
+			description: ["§fEntregue §6128§f controladores de Caldeira a Vapor Dimensionalmente Transcendente\n§fpara receber 1 §bCélula de Vapor Infinito§f. Repetível."]
 			icon: "gtceu:dimensionally_transcendent_steam_boiler"
 			id: "2978E1DA6C405B10"
 			optional: true
@@ -2203,7 +2203,7 @@
 			y: -3.5143d
 		}
 		{
-			description: ["Se sua sorte for realmente ruim"]
+			description: ["Se sua sorte for ruim de verdade"]
 			disable_toast: true
 			hide_until_deps_complete: true
 			id: "147AB99B45DBFC6A"
@@ -2366,7 +2366,7 @@
 				item: "gtceu:steel_drill_head"
 				type: "item"
 			}]
-			title: "Parece uma missão bem misteriosa"
+			title: "Parece uma quest bem misteriosa"
 			x: 8.6663d
 			y: 7.72d
 		}
