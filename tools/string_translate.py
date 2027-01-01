@@ -49,7 +49,7 @@ def looks_like_identifier(text: str) -> bool:
 
 def protected_tokens(text: str) -> dict[str, list[str]]:
     return {
-        "format": sorted(FORMAT_RE.findall(text)),
+        "format": sorted(code.lower() for code in FORMAT_RE.findall(text)),
         "resources": sorted(RESOURCE_RE.findall(text)),
         "placeholders": sorted(PLACEHOLDER_RE.findall(text)),
     }
@@ -89,16 +89,39 @@ def extract_file(path: Path, root: Path, source_lang: str):
     text = path.read_text(encoding="utf-8")
     relpath = str(path.relative_to(root)).replace("\\", "/")
     seen_spans: set[tuple[int, int]] = set()
-    double_spans = [(match.start(), match.end()) for match in DOUBLE_STRING_RE.finditer(text)]
+    double_matches = list(DOUBLE_STRING_RE.finditer(text))
+    double_spans = [(match.start(), match.end()) for match in double_matches]
+    single_matches = []
+    if path.suffix.lower() == ".snbt":
+        # Scan manually: an apostrophe inside a double-quoted string would
+        # otherwise consume the real single-quoted string after it.
+        pos = 0
+        while (match := SINGLE_STRING_RE.search(text, pos)) is not None:
+            holder = next(((start, end) for start, end in double_spans
+                           if start < match.start() < end), None)
+            if holder is not None:
+                pos = holder[1]
+                continue
+            single_matches.append(match)
+            pos = match.end()
+    match_groups = [(double_matches, "double", decode_double),
+                    (single_matches, "single", decode_single)]
+    all_spans = [(match.start(), match.end())
+                 for matches, _quote, _decoder in match_groups
+                 for match in matches]
 
-    def inside_double(span: tuple[int, int]) -> bool:
+    def inside_another(span: tuple[int, int]) -> bool:
+        # A quoted string inside another quoted string is part of the outer
+        # string (item NBT text components, quoted speech), not a separate
+        # entry. Only the outermost string is extracted.
         start, end = span
-        return any(start > d_start and end < d_end for d_start, d_end in double_spans)
+        return any(o_start <= start and end <= o_end and (o_end - o_start) > (end - start)
+                   for o_start, o_end in all_spans)
 
-    for regex, quote, decoder in ((DOUBLE_STRING_RE, "double", decode_double),):
-        for match in regex.finditer(text):
+    for matches, quote, decoder in match_groups:
+        for match in matches:
             span = (match.start(), match.end())
-            if quote == "single" and inside_double(span):
+            if inside_another(span):
                 continue
             if span in seen_spans:
                 continue
@@ -160,7 +183,18 @@ def cmd_extract(args):
 def cmd_apply(args):
     source_root = Path(args.root)
     out_root = Path(args.out)
-    rows = [row for row in read_jsonl(Path(args.translations)) if row.get("translation")]
+    rows = [row for row in read_jsonl(Path(args.translations)) if (row.get("translation") or "").strip()]
+    warnings = token_warnings(rows)
+    cjk = [row for row in rows if CJK_RE.search(row["translation"])]
+    if (warnings or cjk) and not args.allow_warnings:
+        for warning in warnings[:40]:
+            print("!", *warning)
+        raise SystemExit(
+            f"Apply abortado: {len(warnings)} avisos de tokens protegidos e "
+            f"{len(cjk)} traducoes ainda com chines. Corrija ou use --allow-warnings.")
+    if out_root.resolve() == source_root.resolve() or \
+            source_root.resolve() in out_root.resolve().parents:
+        raise SystemExit("Saida nao pode ser a pasta de origem nem ficar dentro dela.")
     if out_root.exists():
         if not args.force:
             raise SystemExit(f"Saida ja existe: {out_root}. Use --force.")
@@ -174,7 +208,15 @@ def cmd_apply(args):
     changed_files = 0
     applied = 0
     for relpath, file_rows in by_file.items():
-        path = out_root / relpath
+        spans = sorted((row["span_start"], row["span_end"]) for row in file_rows)
+        for (start, end), (next_start, _next_end) in zip(spans, spans[1:]):
+            if next_start < end:
+                raise SystemExit(
+                    f"Spans sobrepostos em {relpath}: {start}-{end} e {next_start}. "
+                    "Reextraia as strings antes de aplicar.")
+        path = (out_root / relpath).resolve()
+        if out_root.resolve() not in path.parents:
+            raise SystemExit(f"relpath fora da saida: {relpath}")
         text = path.read_text(encoding="utf-8")
         for row in sorted(file_rows, key=lambda item: item["span_start"], reverse=True):
             original = text[row["span_start"] : row["span_end"]]
@@ -200,7 +242,7 @@ def cmd_merge(args):
         paths = sorted(Path().glob(input_text)) if any(char in input_text for char in "*?[") else [Path(input_text)]
         for path in paths:
             for row in read_jsonl(path):
-                if row.get("translation"):
+                if (row.get("translation") or "").strip():
                     updates[row["id"]] = row["translation"]
     changed = 0
     for row in rows:
@@ -212,24 +254,44 @@ def cmd_merge(args):
     print(f"Arquivo: {args.out}")
 
 
-def cmd_check(args):
-    rows = read_jsonl(Path(args.translations))
-    done = [row for row in rows if row.get("translation")]
-    cjk = sum(1 for row in done if CJK_RE.search(row["translation"]))
+def token_warnings(rows: list[dict]) -> list[tuple]:
     warnings = []
-    for row in done:
+    for row in rows:
+        if not (row.get("translation") or "").strip():
+            continue
         before = row.get("protected") or protected_tokens(row["source"])
+        # JSONL antigo pode ter codigo de formatacao em maiuscula.
+        before = {**before, "format": sorted(c.lower() for c in before.get("format", []))}
         after = protected_tokens(row["translation"])
         for key in ("format", "resources", "placeholders"):
             if before.get(key, []) != after.get(key, []):
-                warnings.append((row["id"], row["relpath"], row.get("line", 0), key, before.get(key, []), after.get(key, [])))
+                warnings.append((row["id"], row["relpath"], row.get("line", 0), key,
+                                 before.get(key, []), after.get(key, [])))
+    return warnings
+
+
+def cmd_check(args) -> int:
+    rows = read_jsonl(Path(args.translations))
+    done = [row for row in rows if (row.get("translation") or "").strip()]
+    pending = len(rows) - len(done)
+    cjk = sum(1 for row in done if CJK_RE.search(row["translation"]))
+    warnings = token_warnings(rows)
+    ids = [row["id"] for row in rows]
+    duplicates = len(ids) - len(set(ids))
     print(f"Entradas: {len(rows)}")
     print(f"Traduzidas: {len(done)}")
-    print(f"Pendentes: {len(rows) - len(done)}")
+    print(f"Pendentes: {pending}")
     print(f"Traducoes ainda com chines: {cjk}")
     print(f"Avisos de tokens protegidos: {len(warnings)}")
+    print(f"IDs duplicados: {duplicates}")
     for warning in warnings[:40]:
         print("!", *warning)
+    if not rows or pending or cjk or warnings or duplicates:
+        print("Check FALHOU: arquivo vazio, pendencias, chines restante, "
+              "tokens quebrados ou IDs duplicados.", file=sys.stderr)
+        return 1
+    print("Check OK.")
+    return 0
 
 
 def main():
@@ -257,11 +319,13 @@ def main():
     apply.add_argument("--translations", required=True)
     apply.add_argument("--out", required=True)
     apply.add_argument("--force", action="store_true")
+    apply.add_argument("--allow-warnings", action="store_true",
+                       help="aplica mesmo com tokens quebrados ou chines restante")
     apply.set_defaults(func=cmd_apply)
 
     args = parser.parse_args()
-    args.func(args)
+    return args.func(args) or 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
