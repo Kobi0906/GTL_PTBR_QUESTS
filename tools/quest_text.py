@@ -1,5 +1,5 @@
 import re,json
-TOKEN=re.compile(r'\s+|"(?:\\.|[^"\\])*"|[{}\[\]:,]|[^\s{}\[\]:,]+')
+TOKEN=re.compile(r"""\s+|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|[{}[\]:,]|[^\s{}[\]:,]+""")
 TEXT={'title','subtitle','description','lock_message'}
 class Node:
  def __init__(self,kind,start,end,value=None):self.kind,self.start,self.end,self.value=kind,start,end,value
@@ -26,6 +26,7 @@ class Reader:
   if t.startswith('"'):
    try:v=json.loads(t)
    except ValueError:v=t[1:-1]
+  elif t.startswith("'"):v=t[1:-1].replace("\\'","'").replace('\\\\','\\')
   else:v=t
   return Node('scalar',s,e,v)
 def fields(text):

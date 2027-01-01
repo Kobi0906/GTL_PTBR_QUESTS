@@ -71,6 +71,18 @@ class ValidateTranslationsTests(unittest.TestCase):
             self.assertEqual(code, 0)
             self.assertEqual(len(results[0]["warnings"]), 1)
 
+    def test_single_quoted_snbt_strings_parse(self):
+        # Item NBT in real chapters uses single-quoted JSON text components
+        # such as '{"text":"..."}', which contain braces and colons.
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_pack(root, "Pack-1.0", {"chapters/a.snbt":
+                "{id: \"AAAAAAAAAAAAAAAA\" title: \"Ok\" item: {tag: "
+                "{displayName: '{\"text\":\"Nome: teste\"}'}}}"})
+            results, code = validate_translations.validate(root, {"Pack-1.0"})
+            self.assertEqual(code, 0)
+            self.assertEqual(results[0]["errors"], [])
+
     def test_item_ids_are_not_object_id_duplicates(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
