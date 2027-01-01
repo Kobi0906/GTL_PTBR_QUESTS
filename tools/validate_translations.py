@@ -99,10 +99,13 @@ def validate_pack(name: str, pack_dir: Path) -> dict:
     }
 
 
-def validate(root: Path, strict_packs: set[str], all_strict: bool = False) -> tuple[list[dict], int]:
+def validate(root: Path, strict_packs: set[str], all_strict: bool = False,
+             only_packs: set[str] | None = None) -> tuple[list[dict], int]:
     results = []
     exit_code = 0
     for name, pack_dir in discover_packs(root):
+        if only_packs and name not in only_packs:
+            continue
         result = validate_pack(name, pack_dir)
         result["strict"] = all_strict or name in strict_packs
         results.append(result)
@@ -120,10 +123,15 @@ def main(argv=None) -> int:
                              "English packs use the en_us/ prefix.")
     parser.add_argument("--all-strict", action="store_true",
                         help="fail on errors in every pack")
+    parser.add_argument("--pack", action="append", default=[],
+                        help="only validate this pack; repeatable. The CI uses this to "
+                             "check the recent packs without scanning every legacy "
+                             "version on each pull request.")
     parser.add_argument("--json", action="store_true", help="print the full report as JSON")
     args = parser.parse_args(argv)
 
-    results, exit_code = validate(Path(args.root), set(args.strict_pack), args.all_strict)
+    results, exit_code = validate(Path(args.root), set(args.strict_pack), args.all_strict,
+                                  set(args.pack) or None)
 
     if args.json:
         print(json.dumps(results, ensure_ascii=False, indent=2))

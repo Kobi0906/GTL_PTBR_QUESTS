@@ -71,6 +71,16 @@ class ValidateTranslationsTests(unittest.TestCase):
             self.assertEqual(code, 0)
             self.assertEqual(len(results[0]["warnings"]), 1)
 
+    def test_pack_filter_limits_the_scan(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            write_pack(root, "Pack-1.0", {"chapters/a.snbt": '{id: "A" title: "Ok"}'})
+            write_pack(root, "Pack-2.0", {"chapters/a.snbt": '{id: "A" title: "开始"}'})
+            results, code = validate_translations.validate(
+                root, {"Pack-1.0"}, only_packs={"Pack-1.0"})
+            self.assertEqual(code, 0)
+            self.assertEqual([r["pack"] for r in results], ["Pack-1.0"])
+
     def test_english_packs_are_discovered_with_prefix(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
