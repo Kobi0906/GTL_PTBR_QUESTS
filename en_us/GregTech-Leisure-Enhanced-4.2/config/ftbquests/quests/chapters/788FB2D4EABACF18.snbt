@@ -9,7 +9,7 @@
 		{
 			click: "#4A96F99E9B466799"
 			height: 3.6d
-			hover: ["碎片世界采集器"]
+			hover: ["Fragment World Collector"]
 			image: "item:gtceu:ulv_fragment_world_collection_machine"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#338B78A9B370B1C1"
 			height: 0.825d
-			hover: ["初来乍到"]
+			hover: ["New Arrival"]
 			image: "item:minecraft:oak_sapling"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#2205BD26091810A7"
 			height: 0.825d
-			hover: ["安家落户"]
+			hover: ["Settling Down"]
 			image: "item:gtl_enhancedcore:plot_world_controller"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#4AB25C15F0B05AA0"
 			height: 0.825d
-			hover: ["随身终端"]
+			hover: ["Portable Terminal"]
 			image: "item:gtlcore:ultimate_terminal"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#4A96F99E9B466799"
 			height: 0.825d
-			hover: ["碎片世界采集"]
+			hover: ["Fragment World Collection"]
 			image: "item:gtceu:ulv_fragment_world_collection_machine"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#4A96F99E9B466799"
 			height: 0.825d
-			hover: ["空岛采矿"]
+			hover: ["Sky Island Mining"]
 			image: "item:minecraft:iron_pickaxe"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#3F38A56BBD3D0F9E"
 			height: 0.825d
-			hover: ["任务检测"]
+			hover: ["Quest Detection"]
 			image: "item:ae2:controller"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -772,7 +772,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"无限混凝土元件包\",\"italic\":false}"
+							Name: "{\"text\":\"Infinite Concrete Cell Kit\",\"italic\":false}"
 						}
 						ic: 16L
 						internalCurrentPower: 20000.0d
@@ -1056,7 +1056,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"脆弱工具元件包\"}"
+							Name: "{\"text\":\"Fragile Tool Cell Kit\"}"
 						}
 						ic: 10L
 						internalCurrentPower: 20000.0d

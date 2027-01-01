@@ -9,7 +9,7 @@
 		{
 			click: "#027197A71E630966"
 			height: 4.58d
-			hover: ["真空冷冻机"]
+			hover: ["Vacuum Freezer"]
 			image: "item:gtceu:vacuum_freezer"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#4302F67F2B0B22D0"
 			height: 0.825d
-			hover: ["传感与控制"]
+			hover: ["Sensing & Control"]
 			image: "item:minecraft:ender_eye"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#5E9EA7E22BE663AF"
 			height: 0.825d
-			hover: ["超净维护"]
+			hover: ["Ultraclean Maintenance"]
 			image: "item:gtceu:cleaning_maintenance_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#027197A71E630966"
 			height: 0.825d
-			hover: ["真空冷冻"]
+			hover: ["Vacuum Freezing"]
 			image: "item:gtceu:vacuum_freezer"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#29450DC426C4E2D6"
 			height: 0.825d
-			hover: ["高压化工"]
+			hover: ["HV Chemistry"]
 			image: "item:gtceu:large_chemical_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#1C320B245EAC8D14"
 			height: 0.825d
-			hover: ["微型处理器"]
+			hover: ["Microprocessor"]
 			image: "item:gtceu:micro_processor_computer"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#0931ECBAAD9252C7"
 			height: 0.825d
-			hover: ["登月取钛"]
+			hover: ["Titanium on the Moon"]
 			image: "item:kubejs:disabled_rocket_tier_1"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#6C41B053B31153E2"
 			height: 0.825d
-			hover: ["维护小考"]
+			hover: ["Maintenance Quiz"]
 			image: "item:minecraft:clock"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -869,7 +869,7 @@
 					tag: {
 						RepairCost: 0
 						display: {
-							Name: "{\"text\":\"准考证\"}"
+							Name: "{\"text\":\"Admission Ticket\"}"
 						}
 					}
 				}
@@ -1370,7 +1370,7 @@
 						tag: {
 							RepairCost: 0
 							display: {
-								Name: "{\"text\":\"准考证\"}"
+								Name: "{\"text\":\"Admission Ticket\"}"
 							}
 						}
 					}

@@ -9,7 +9,7 @@
 		{
 			click: "#6E09FE8181B30CD7"
 			height: 4.85d
-			hover: ["恒星相位龙脉结晶器"]
+			hover: ["Stellar Dragon Vein Crystallizer"]
 			image: "item:gtladditions:heliophase_leyline_crystallizer"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#6E09FE8181B30CD7"
 			height: 0.825d
-			hover: ["龙脉结晶"]
+			hover: ["Dragon Vein Crystal"]
 			image: "item:gtladditions:heliophase_leyline_crystallizer"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#3DB4C40CB12DB86C"
 			height: 0.825d
-			hover: ["辐射屏蔽"]
+			hover: ["Radiation Shielding"]
 			image: "item:gtladditions:stargate_shielding_foil"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#732D2D05F62AE92A"
 			height: 0.825d
-			hover: ["宇宙导标"]
+			hover: ["Cosmic Beacon"]
 			image: "item:sgjourney:universe_stargate_chevron"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#4807078F3C8D25CA"
 			height: 0.825d
-			hover: ["水晶基座"]
+			hover: ["Crystal Pedestal"]
 			image: "item:sgjourney:crystal_base"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#743D7460FEE6E666"
 			height: 0.825d
-			hover: ["铸世王座"]
+			hover: ["Throne of Creation"]
 			image: "item:gtladditions:forge_of_the_antichrist"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#571E7270727E9C10"
 			height: 0.825d
-			hover: ["星门远征"]
+			hover: ["Stargate Expedition"]
 			image: "item:sgjourney:universe_stargate"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#60584B33EDA76919"
 			height: 0.825d
-			hover: ["万象归炉"]
+			hover: ["Universal Furnace"]
 			image: "item:gtceu:creative_chest"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -468,7 +468,7 @@
 							]
 						}
 						display: {
-							Lore: ["\"该伪神已经预热至4小时满状态\""]
+							Lore: ["\"This false god has warmed up to its 4-hour full state\""]
 						}
 					}
 				}

@@ -9,7 +9,7 @@
 		{
 			click: "#118FDF6D9F868002"
 			height: 5.27d
-			hover: ["核聚变反应堆"]
+			hover: ["Nuclear Fusion Reactor"]
 			image: "item:gtl_enhancedcore:fusion_reactor_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#118FDF6D9F868002"
 			height: 0.825d
-			hover: ["首次聚变"]
+			hover: ["First Fusion"]
 			image: "item:gtl_enhancedcore:fusion_reactor_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#09F132EE8A88C872"
 			height: 0.825d
-			hover: ["硅岩冶炼"]
+			hover: ["Naquadah Smelting"]
 			image: "item:gtceu:naquadah_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#5BB55AABB91EEF9D"
 			height: 0.825d
-			hover: ["晶体处理器"]
+			hover: ["Crystal Processor"]
 			image: "item:gtceu:crystal_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#2CEEFDACE7B13D5A"
 			height: 0.825d
-			hover: ["超导材料"]
+			hover: ["Superconductor Materials"]
 			image: "item:gtceu:indium_tin_barium_titanium_cuprate_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#50FFFB0EBEDAE50B"
 			height: 0.825d
-			hover: ["算力与科研"]
+			hover: ["Computing & Research"]
 			image: "item:gtceu:high_performance_computation_array"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#43A83C00715285B5"
 			height: 0.825d
-			hover: ["压缩聚变"]
+			hover: ["Compression Fusion"]
 			image: "item:gtl_enhancedcore:compressed_fusion_reactor_series"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#298369255C8130F7"
 			height: 0.825d
-			hover: ["研究站"]
+			hover: ["Research Station"]
 			image: "item:gtceu:research_station"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

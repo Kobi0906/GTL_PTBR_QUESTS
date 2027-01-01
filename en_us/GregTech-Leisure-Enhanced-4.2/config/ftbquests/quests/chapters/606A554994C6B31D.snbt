@@ -11,7 +11,7 @@
 		{
 			click: "#4850EC4B20555B06"
 			height: 5.13d
-			hover: ["生态圈 3 号"]
+			hover: ["Ecosphere No. 3"]
 			image: "item:gtladditions:biosphere_iii"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -22,7 +22,7 @@
 		{
 			click: "#4850EC4B20555B06"
 			height: 0.825d
-			hover: ["温室元件包"]
+			hover: ["Greenhouse Cell Kit"]
 			image: "item:gtladditions:biosphere_iii"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -33,7 +33,7 @@
 		{
 			click: "#15A4420D900FEDE6"
 			height: 0.825d
-			hover: ["上古宝物"]
+			hover: ["Ancient Treasures"]
 			image: "item:kubejs:time_twister"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -44,7 +44,7 @@
 		{
 			click: "#2D03768503C09D2D"
 			height: 0.825d
-			hover: ["货币兑换"]
+			hover: ["Currency Exchange"]
 			image: "item:gtceu:gold_credit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -55,7 +55,7 @@
 		{
 			click: "#7F3D9F19428262A4"
 			height: 0.825d
-			hover: ["空岛补给"]
+			hover: ["Sky Island Supplies"]
 			image: "item:minecraft:grass_block"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -66,7 +66,7 @@
 		{
 			click: "#30787B18066763DB"
 			height: 0.825d
-			hover: ["ME 配件"]
+			hover: ["ME Accessories"]
 			image: "item:ae2:wireless_receiver"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -77,7 +77,7 @@
 		{
 			click: "#74D4AA7CA6A67F59"
 			height: 0.825d
-			hover: ["散装与整包"]
+			hover: ["Bulk & Packs"]
 			image: "item:ae2:fluix_glass_cable"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -88,7 +88,7 @@
 		{
 			click: "#3D3257C9F9C151F1"
 			height: 0.825d
-			hover: ["碰个运气"]
+			hover: ["Try Your Luck"]
 			image: "item:minecraft:gold_nugget"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -99,7 +99,7 @@
 		{
 			click: "#6C149BA3CE0CA86E"
 			height: 0.825d
-			hover: ["流体元件"]
+			hover: ["Fluid Cells"]
 			image: "item:minecraft:water_bucket"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -754,7 +754,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"无限染料元件包\",\"italic\":false}"
+							Name: "{\"text\":\"Infinite Dye Cell Kit\",\"italic\":false}"
 						}
 						ic: 16L
 						internalCurrentPower: 20000.0d
@@ -1307,7 +1307,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"无限透镜元件包\",\"italic\":false}"
+							Name: "{\"text\":\"Infinite Lens Cell Kit\",\"italic\":false}"
 						}
 						ic: 24L
 						internalCurrentPower: 20000.0d
@@ -1738,7 +1738,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"温室元件包\",\"italic\":false}"
+							Name: "{\"text\":\"Greenhouse Cell Kit\",\"italic\":false}"
 						}
 						ic: 28L
 						internalCurrentPower: 20000.0d
@@ -2061,7 +2061,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"AE元件包\",\"italic\":false}"
+							Name: "{\"text\":\"AE Cell Kit\",\"italic\":false}"
 						}
 						ic: 5L
 						internalCurrentPower: 19954.0d

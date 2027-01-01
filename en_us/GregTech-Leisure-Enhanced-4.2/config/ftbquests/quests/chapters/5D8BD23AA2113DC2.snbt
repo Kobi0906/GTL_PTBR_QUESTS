@@ -8,7 +8,7 @@
 		{
 			click: "#46C33CC4A1420A10"
 			height: 4.02d
-			hover: ["元素复制机"]
+			hover: ["Element Replicator"]
 			image: "item:gtceu:element_copying"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -19,7 +19,7 @@
 		{
 			click: "#6E6E8E4BA9B4D2FC"
 			height: 0.825d
-			hover: ["镧系"]
+			hover: ["Lanthanides"]
 			image: "item:gtceu:lanthanum_dust"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -30,7 +30,7 @@
 		{
 			click: "#1279431AB8DAAF72"
 			height: 0.825d
-			hover: ["锕系"]
+			hover: ["Actinides"]
 			image: "item:gtceu:actinium_dust"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -41,7 +41,7 @@
 		{
 			click: "#66E89322DE8499A3"
 			height: 0.825d
-			hover: ["碱金属"]
+			hover: ["Alkali Metals"]
 			image: "item:gtceu:lithium_dust"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -52,7 +52,7 @@
 		{
 			click: "#60E8908833FD2617"
 			height: 0.825d
-			hover: ["过渡金属"]
+			hover: ["Transition Metals"]
 			image: "item:minecraft:iron_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -63,7 +63,7 @@
 		{
 			click: "#723C6ABDD486B3DD"
 			height: 0.825d
-			hover: ["主族元素"]
+			hover: ["Main Group Elements"]
 			image: "item:gtceu:boron_dust"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -74,7 +74,7 @@
 		{
 			click: "#1BAB6994F7CDA875"
 			height: 0.825d
-			hover: ["卤素"]
+			hover: ["Halogens"]
 			image: "item:gtceu:fluorine_bucket"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -85,7 +85,7 @@
 		{
 			click: "#4475B95DD62610E3"
 			height: 0.825d
-			hover: ["稀有气体"]
+			hover: ["Noble Gases"]
 			image: "item:gtceu:helium_bucket"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -96,7 +96,7 @@
 		{
 			click: "#46C33CC4A1420A10"
 			height: 0.825d
-			hover: ["元素复制"]
+			hover: ["Element Replication"]
 			image: "item:gtceu:element_copying"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

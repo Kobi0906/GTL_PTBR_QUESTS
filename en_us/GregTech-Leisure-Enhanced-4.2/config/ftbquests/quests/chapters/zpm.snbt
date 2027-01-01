@@ -9,7 +9,7 @@
 		{
 			click: "#147CF724BD94F283"
 			height: 4.83d
-			hover: ["中子控制工厂"]
+			hover: ["Neutron Control Factory"]
 			image: "item:gtl_enhancedcore:neutron_control_factory"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#4DD127E33DCEC616"
 			height: 0.825d
-			hover: ["聚变升级"]
+			hover: ["Fusion Upgrade"]
 			image: "item:gtceu:fusion_coil"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#147CF724BD94F283"
 			height: 0.825d
-			hover: ["中子控制"]
+			hover: ["Neutron Control"]
 			image: "item:gtl_enhancedcore:neutron_control_factory"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#6DDE77C23FC5D067"
 			height: 0.825d
-			hover: ["虚空矿产"]
+			hover: ["Void Ores"]
 			image: "item:gtceu:large_void_miner"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#2802E34A99CE1D79"
 			height: 0.825d
-			hover: ["粒子对撞"]
+			hover: ["Particle Collision"]
 			image: "item:gtceu:super_particle_collider"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#5E86110BBAEA92BA"
 			height: 0.825d
-			hover: ["网络交换"]
+			hover: ["Network Exchange"]
 			image: "item:gtceu:network_switch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#503C03C654730F65"
 			height: 0.825d
-			hover: ["细胞培养"]
+			hover: ["Cell Culture"]
 			image: "item:gtceu:large_incubator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#425D7CD010B9C90E"
 			height: 0.825d
-			hover: ["湿件电路"]
+			hover: ["Wetware Circuits"]
 			image: "item:gtceu:wetware_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -97,7 +97,7 @@
 		{
 			click: "#0A2D46609F5C3CAB"
 			height: 0.825d
-			hover: ["大型工厂"]
+			hover: ["Large Factories"]
 			image: "item:gtceu:wetware_processor_mainframe"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

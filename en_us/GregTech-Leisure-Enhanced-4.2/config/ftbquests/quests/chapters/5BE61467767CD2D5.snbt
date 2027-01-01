@@ -9,7 +9,7 @@
 		{
 			click: "#24472A24B4F47B93"
 			height: 5.15d
-			hover: ["基础矿石处理厂"]
+			hover: ["Basic Ore Processing Plant"]
 			image: "item:gtl_enhancedcore:basic_ore_processing_plant"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#4C2AD408BAB73087"
 			height: 0.825d
-			hover: ["中压零件"]
+			hover: ["MV Parts"]
 			image: "item:gtceu:mv_electric_motor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#27C18D37D5E19043"
 			height: 0.825d
-			hover: ["不锈钢"]
+			hover: ["Stainless Steel"]
 			image: "item:gtceu:stainless_steel_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#24472A24B4F47B93"
 			height: 0.825d
-			hover: ["矿石处理"]
+			hover: ["Ore Processing"]
 			image: "item:gtl_enhancedcore:basic_ore_processing_plant"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#79AE49C5DE7900FF"
 			height: 0.825d
-			hover: ["坎塔尔线圈"]
+			hover: ["Kanthal Coil"]
 			image: "item:gtceu:kanthal_coil_block"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#56EA21AD61D2ACB1"
 			height: 0.825d
-			hover: ["接入电网"]
+			hover: ["Connect to Power Grid"]
 			image: "item:gtmadvancedhatch:mv_2a_net_energy_input_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#4AEBF1743DC2C92C"
 			height: 0.825d
-			hover: ["切片与封装"]
+			hover: ["Slicing & Packaging"]
 			image: "item:gtceu:basic_integrated_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#242AFA510EC14878"
 			height: 0.825d
-			hover: ["终极控制"]
+			hover: ["Final Control"]
 			image: "item:kubejs:ultimate_control_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -418,7 +418,7 @@
 							RepairCost: 0
 							display: {
 								Lore: ["\"(+NBT)\""]
-								Name: "{\"text\":\"通用联合工厂\"}"
+								Name: "{\"text\":\"Universal United Factory\"}"
 							}
 							woodType: "oak"
 						}
