@@ -44,6 +44,70 @@ class ReleaseSafetyTests(unittest.TestCase):
     def test_missing_translation_field_is_rejected(self):
         with self.assertRaises(ValueError):
             build_release.overlay_quest('{id:"A" title:"原文"}', '{id:"A"}')
+    def test_duplicate_quest_ids_are_rejected(self):
+
+        raw = '{quests: [{id: "A" title: "one"}, {id: "A" title: "two"}]}'
+
+        with self.assertRaises(ValueError):
+
+            build_release.overlay_quest(raw, raw)
+
+    def test_translation_overlay_allowlist_and_game_language(self):
+
+        with TemporaryDirectory() as tmp:
+
+            root = Path(tmp)
+
+            raw = '{ id: "A" title: "原文" }'
+
+            source = root / 'source.mrpack'
+
+            manifest = {'game': 'minecraft', 'formatVersion': 1, 'name': 'Pack', 'versionId': '1', 'files': [], 'dependencies': {'minecraft': '1.20.1'}}
+
+            with ZipFile(source, 'w') as z:
+
+                z.writestr('modrinth.index.json', json.dumps(manifest))
+
+                z.writestr('overrides/config/ftbquests/quests/test.snbt', raw)
+
+            for lang, base in [('pt_br', root / 'Version'), ('en_us', root / 'en_us/Version')]:
+
+                p = base / 'config/ftbquests/quests/test.snbt'
+
+                p.parent.mkdir(parents=True)
+
+                p.write_text(raw.replace('原文', lang))
+
+            evil = root / 'Version/mods/evil.jar'
+
+            evil.parent.mkdir(parents=True)
+
+            evil.write_bytes(b'not a translation')
+
+            args = SimpleNamespace(source=str(source), version='Version', slug='Pack', source_url='https://example.com/source', out=str(root / 'out'), recovery_report=None, game_lang='en_us', launch_tested=True)
+
+            with patch.object(build_release, 'ROOT', root), contextlib.redirect_stdout(io.StringIO()):
+
+                with self.assertRaises(ValueError):
+
+                    build_release.build(args)
+
+            evil.unlink()
+
+            with patch.object(build_release, 'ROOT', root), contextlib.redirect_stdout(io.StringIO()):
+
+                report = build_release.build(args)
+
+            pt = next(v for v in report['variants'] if v['language'] == 'pt_br')
+
+            self.assertTrue(pt['game_launch_tested'])
+
+            self.assertEqual(pt['text_fields_with_cjk'], 0)
+
+            with ZipFile(root / 'out' / pt['file']) as z:
+
+                self.assertIn('lang:en_us', z.read('overrides/options.txt').decode())
+
     def test_unsafe_archive_paths_are_rejected(self):
         for path in ['../outside', '/absolute', 'overrides/../../outside', 'overrides\\outside']:
             with self.subTest(path=path), self.assertRaises(ValueError):
