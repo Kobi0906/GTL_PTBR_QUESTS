@@ -1,290 +1,113 @@
+"""Merge translated quest text from a private instance into a pack folder.
+
+For each pack, the public ftbquests folder is copied into
+``<repo>/<pack name>/config/ftbquests`` and the title/subtitle/description/
+lock_message fields are replaced with the versions from the private instance
+(and optional fallbacks), matched by quest object id. When several sources
+have the same object, the one with fewer fields still in Chinese wins.
+
+Paths come from the command line or a JSON config file, never from constants
+in this script. Example config:
+
+    [
+      {
+        "name": "GregTech-Leisure-3.7",
+        "public": "D:/packs/GregTech Leisure 3.7/overrides/config/ftbquests",
+        "private": "C:/Users/you/PrismLauncher/instances/GTL 3.7/minecraft/config/ftbquests",
+        "fallbacks": ["C:/Users/you/PrismLauncher/instances/GTL 7TH/minecraft/config/ftbquests"],
+        "merge": true
+      }
+    ]
+
+Usage:
+    python tools/merge_quest_translations.py --config packs.json [--yes]
+    python tools/merge_quest_translations.py --name PACK --public PATH \
+        --private PATH [--fallback PATH] [--no-merge] [--yes]
+
+Without --yes the script only prints what it would do. With --yes, an
+existing pack folder is moved to a timestamped backup next to it before
+anything is copied over it; nothing is deleted without that backup.
+"""
 from __future__ import annotations
 
+import argparse
+import json
 import re
 import shutil
-from dataclasses import dataclass
+import sys
+from datetime import datetime
 from pathlib import Path
 
+from quest_text import fields, strings
 
 ROOT = Path(__file__).resolve().parents[1]
-TEXT_KEYS = {"title", "subtitle", "description", "lock_message"}
+CJK = re.compile(r"[㐀-䶿一-鿿豈-﫿]")
 
 
-PACKS = [
-    {
-        "name": "GregTech-Leisure-3.7",
-        "public": Path(r"C:\Users\erick\Downloads\gtl") / "GregTech Leisure-私货版 3.7" / "overrides/config/ftbquests",
-        "private": Path.home() / "AppData/Roaming/PrismLauncher/instances/GregTech Leisure-私货版 3.7/minecraft/config/ftbquests",
-        "fallbacks": [Path.home() / "AppData/Roaming/PrismLauncher/instances/GTL 7TH/minecraft/config/ftbquests"],
-        "merge": True,
-    },
-    {
-        "name": "GregTech-Leisure-1.4.5.0",
-        "public": Path(r"C:\Users\erick\Downloads\gtl\GregTech-Leisure-1.4.5.0\.minecraft\config\ftbquests"),
-        "private": Path.home() / "AppData/Roaming/PrismLauncher/instances/GregTech-Leisure-1.4.5.0/minecraft/config/ftbquests",
-        "fallbacks": [Path.home() / "AppData/Roaming/PrismLauncher/instances/GTL 7TH/minecraft/config/ftbquests"],
-        "merge": True,
-    },
-    {
-        "name": "GTL-7TH",
-        "public": Path.home() / "AppData/Roaming/PrismLauncher/instances/GTL 7TH/minecraft/config/ftbquests",
-        "private": None,
-        "fallbacks": [],
-        "merge": False,
-    },
-]
+def cjk_field_count(text_nodes) -> dict[str, int]:
+    """Per object id, how many text fields still contain Chinese."""
+    counts: dict[str, int] = {}
+    for (ident, _key), node in text_nodes.items():
+        if any(CJK.search(value) for value in strings(node)):
+            counts[ident] = counts.get(ident, 0) + 1
+    return counts
 
 
-@dataclass
-class Token:
-    kind: str
-    value: str
-
-
-@dataclass
-class Scalar:
-    value: str
-    quoted: bool = False
-
-
-class Parser:
-    def __init__(self, text: str) -> None:
-        self.tokens = self._tokenize(text)
-        self.i = 0
-
-    def _tokenize(self, text: str) -> list[Token]:
-        tokens: list[Token] = []
-        i = 0
-        while i < len(text):
-            c = text[i]
-            if c.isspace():
-                i += 1
-            elif c in "{}[]:,":
-                tokens.append(Token(c, c))
-                i += 1
-            elif c == '"':
-                j = i + 1
-                escaped = False
-                value = ""
-                while j < len(text):
-                    ch = text[j]
-                    if escaped:
-                        value += "\\" + ch
-                        escaped = False
-                    elif ch == "\\":
-                        escaped = True
-                    elif ch == '"':
-                        break
-                    else:
-                        value += ch
-                    j += 1
-                tokens.append(Token("string", value))
-                i = j + 1
-            else:
-                j = i
-                while j < len(text) and not text[j].isspace() and text[j] not in "{}[]:,":
-                    j += 1
-                tokens.append(Token("bare", text[i:j]))
-                i = j
-        return tokens
-
-    def peek(self) -> Token:
-        return self.tokens[self.i]
-
-    def take(self, kind: str | None = None) -> Token:
-        token = self.tokens[self.i]
-        if kind is not None and token.kind != kind:
-            raise ValueError(f"Expected {kind}, got {token.kind}")
-        self.i += 1
-        return token
-
-    def parse(self):
-        return self.parse_value()
-
-    def parse_value(self):
-        token = self.peek()
-        if token.kind == "{":
-            return self.parse_object()
-        if token.kind == "[":
-            return self.parse_list()
-        if token.kind == "string":
-            return Scalar(self.take("string").value, quoted=True)
-        return Scalar(self.take("bare").value, quoted=False)
-
-    def parse_object(self):
-        items = []
-        self.take("{")
-        while self.peek().kind != "}":
-            key = self.take().value
-            self.take(":")
-            items.append([key, self.parse_value()])
-            if self.peek().kind == ",":
-                self.take(",")
-        self.take("}")
-        return {"type": "object", "items": items}
-
-    def parse_list(self):
-        values = []
-        self.take("[")
-        while self.peek().kind != "]":
-            values.append(self.parse_value())
-            if self.peek().kind == ",":
-                self.take(",")
-        self.take("]")
-        return {"type": "list", "values": values}
-
-
-def scalar_text(value) -> str | None:
-    if isinstance(value, Scalar):
-        return value.value
-    return None
-
-
-def object_id(obj) -> str | None:
-    if not isinstance(obj, dict) or obj.get("type") != "object":
-        return None
-    for key, value in obj["items"]:
-        if key == "id":
-            return scalar_text(value)
-    return None
-
-
-def has_cjk(value) -> bool:
-    if isinstance(value, Scalar):
-        return bool(re.search(r"[\u3400-\u9fff\U00020000-\U0002EBEF]", value.value))
-    if isinstance(value, dict) and value.get("type") == "list":
-        return any(has_cjk(v) for v in value["values"])
-    if isinstance(value, dict) and value.get("type") == "object":
-        return any(has_cjk(v) for _, v in value["items"])
-    return False
-
-
-def text_score(obj) -> int:
-    score = 0
-    for key, value in obj["items"]:
-        if key in TEXT_KEYS and has_cjk(value):
-            score += 1
-    return score
-
-
-def walk(value):
-    if isinstance(value, dict) and value.get("type") == "object":
-        yield value
-        for _, child in value["items"]:
-            yield from walk(child)
-    elif isinstance(value, dict) and value.get("type") == "list":
-        for child in value["values"]:
-            yield from walk(child)
-
-
-def collect_by_id(root) -> dict[str, object]:
-    by_id = {}
-    for obj in walk(root):
-        oid = object_id(obj)
-        if oid:
-            by_id.setdefault(oid, obj)
-    return by_id
-
-
-def merge_id_maps(base: dict[str, object], incoming: dict[str, object]) -> None:
-    for oid, obj in incoming.items():
-        if oid not in base or text_score(obj) < text_score(base[oid]):
-            base[oid] = obj
-
-
-def prepare_text(text: str) -> tuple[str, dict[str, str]]:
-    commands: dict[str, str] = {}
-
-    def replace(match: re.Match) -> str:
-        placeholder = f"__FTBQ_COMMAND_{len(commands)}__"
-        commands[placeholder] = match.group(2)
-        return f'{match.group(1)}"{placeholder}"'
-
-    return re.sub(r'(?m)^(\s*command:\s*)(".*")$', replace, text), commands
-
-
-def restore_commands(text: str, commands: dict[str, str]) -> str:
-    for placeholder, original in commands.items():
-        text = text.replace(quote(placeholder), original)
-    return text
-
-
-def copy_text_fields(dst, src) -> int:
-    src_fields = {key: value for key, value in src["items"] if key in TEXT_KEYS}
-    changed = 0
-    for item in dst["items"]:
-        key, old_value = item
-        if key in src_fields:
-            item[1] = src_fields[key]
-            changed += 1
-    return changed
-
-
-def merge_texts(public_root, private_root, fallback_roots) -> tuple[int, int]:
-    private_ids = {}
-    private_roots_by_rel = {}
-    source_roots = [private_root, *fallback_roots]
+def collect_source_fields(source_roots: list[Path]) -> dict[tuple[str, str], str]:
+    """Map (object id, text key) -> raw SNBT text of the best source field."""
+    best: dict[tuple[str, str], tuple[int, str]] = {}
     for source_root in source_roots:
-        for path in source_root.rglob("*.snbt"):
+        if not source_root.is_dir():
+            print(f"AVISO: fonte nao encontrada, ignorando: {source_root}")
+            continue
+        for path in sorted(source_root.rglob("*.snbt")):
             if "quests_backup" in path.parts:
                 continue
             try:
-                prepared, _ = prepare_text(path.read_text(encoding="utf-8"))
-                ast = Parser(prepared).parse()
-                merge_id_maps(private_ids, collect_by_id(ast))
-                rel = path.relative_to(source_root)
-                if rel not in private_roots_by_rel or text_score(ast) < text_score(private_roots_by_rel[rel]):
-                    private_roots_by_rel[rel] = ast
+                text = path.read_text(encoding="utf-8")
+                _root, nodes = fields(text)
             except Exception as exc:
                 print(f"AVISO: nao consegui ler fonte {path}: {exc}")
+                continue
+            scores = cjk_field_count(nodes)
+            for (ident, key), node in nodes.items():
+                score = scores.get(ident, 0)
+                current = best.get((ident, key))
+                if current is None or score < current[0]:
+                    best[(ident, key)] = (score, text[node.start:node.end])
+    return {key: raw for key, (_score, raw) in best.items()}
 
+
+def merge_texts(target_root: Path, source_fields: dict[tuple[str, str], str],
+                write: bool) -> tuple[int, int]:
+    """Replace text fields in target files with the source versions.
+
+    Replacement uses the parser's character offsets, so everything outside
+    the replaced fields keeps its original formatting.
+    """
     files_changed = 0
     fields_changed = 0
-    for path in public_root.rglob("*.snbt"):
+    for path in sorted(target_root.rglob("*.snbt")):
         try:
-            prepared, commands = prepare_text(path.read_text(encoding="utf-8"))
-            ast = Parser(prepared).parse()
+            text = path.read_text(encoding="utf-8")
+            _root, nodes = fields(text)
         except Exception as exc:
-            print(f"AVISO: nao consegui ler publico {path}: {exc}")
+            print(f"AVISO: nao consegui ler destino {path}: {exc}")
             continue
-        changed_here = 0
-        rel = path.relative_to(public_root)
-        if rel in private_roots_by_rel:
-            changed_here += copy_text_fields(ast, private_roots_by_rel[rel])
-        for obj in walk(ast):
-            oid = object_id(obj)
-            if oid and oid in private_ids:
-                changed_here += copy_text_fields(obj, private_ids[oid])
-        if changed_here:
-            path.write_text(restore_commands(dump(ast), commands) + "\n", encoding="utf-8", newline="\n")
-            files_changed += 1
-            fields_changed += changed_here
+        replacements = []
+        for (ident, key), node in nodes.items():
+            raw = source_fields.get((ident, key))
+            if raw is not None and text[node.start:node.end] != raw:
+                replacements.append((node.start, node.end, raw))
+        if not replacements:
+            continue
+        files_changed += 1
+        fields_changed += len(replacements)
+        if write:
+            for start, end, raw in sorted(replacements, reverse=True):
+                text = text[:start] + raw + text[end:]
+            path.write_text(text, encoding="utf-8", newline="\n")
     return files_changed, fields_changed
-
-
-def quote(value: str) -> str:
-    value = value.replace("\\", "\\\\").replace('"', '\\"')
-    return f'"{value}"'
-
-
-def dump(value, level: int = 0) -> str:
-    tab = "\t"
-    if isinstance(value, Scalar):
-        return quote(value.value) if value.quoted else value.value
-    if isinstance(value, dict) and value.get("type") == "list":
-        values = value["values"]
-        if not values:
-            return "[ ]"
-        if all(isinstance(v, Scalar) for v in values) and len(values) <= 2:
-            return "[" + ", ".join(dump(v, level) for v in values) + "]"
-        inner = "\n".join(f"{tab * (level + 1)}{dump(v, level + 1)}" for v in values)
-        return f"[\n{inner}\n{tab * level}]"
-    if isinstance(value, dict) and value.get("type") == "object":
-        if not value["items"]:
-            return "{ }"
-        lines = [f"{tab * (level + 1)}{key}: {dump(child, level + 1)}" for key, child in value["items"]]
-        return "{\n" + "\n".join(lines) + f"\n{tab * level}" + "}"
-    raise TypeError(value)
 
 
 def strip_build_noise(path: Path) -> None:
@@ -292,19 +115,97 @@ def strip_build_noise(path: Path) -> None:
         noisy.unlink()
 
 
-def main() -> None:
-    for pack in PACKS:
-        target = ROOT / pack["name"] / "config" / "ftbquests"
-        if target.exists():
-            shutil.rmtree(target.parent.parent)
-        shutil.copytree(pack["public"], target)
-        strip_build_noise(target)
-        if pack["merge"]:
-            files, fields = merge_texts(target, pack["private"], pack["fallbacks"])
-            print(f"{pack['name']}: {files} arquivos atualizados, {fields} campos de texto substituidos.")
-        else:
-            print(f"{pack['name']}: copiado como base PT-BR existente.")
+def process_pack(pack: dict, root: Path, execute: bool) -> None:
+    name = pack["name"]
+    public = Path(pack["public"]).expanduser()
+    if not public.is_dir():
+        raise SystemExit(f"{name}: pasta publica nao encontrada: {public}")
+    pack_dir = (root / name).resolve()
+    if root.resolve() not in pack_dir.parents:
+        raise SystemExit(f"{name}: destino fora do repositorio: {pack_dir}")
+    public_resolved = public.resolve()
+    if (public_resolved == pack_dir or pack_dir in public_resolved.parents
+            or public_resolved in pack_dir.parents):
+        raise SystemExit(f"{name}: origem e destino se sobrepoem: {public} -> {pack_dir}")
+    target = pack_dir / "config" / "ftbquests"
+
+    if not execute:
+        print(f"{name}: [dry-run] copiaria {public} -> {target}"
+              + (f", com backup de {pack_dir}" if pack_dir.exists() else ""))
+        if pack.get("merge", True):
+            sources = [Path(pack["private"]).expanduser()] if pack.get("private") else []
+            sources += [Path(p).expanduser() for p in pack.get("fallbacks", [])]
+            print(f"{name}: [dry-run] mesclaria textos de {sources}")
+        return
+
+    backup = None
+    if pack_dir.exists():
+        stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+        backup = pack_dir.with_name(f"{pack_dir.name}.backup-{stamp}")
+        if backup.exists():
+            raise SystemExit(f"{name}: backup ja existe, abortando: {backup}")
+        shutil.move(str(pack_dir), str(backup))
+        print(f"{name}: backup criado em {backup}")
+    try:
+        shutil.copytree(public, target)
+    except Exception:
+        # Never leave the pack missing: drop the partial copy and put the
+        # backup back where it was.
+        shutil.rmtree(pack_dir, ignore_errors=True)
+        if backup is not None:
+            shutil.move(str(backup), str(pack_dir))
+            print(f"{name}: copia falhou, backup restaurado em {pack_dir}")
+        raise
+    strip_build_noise(target)
+
+    if pack.get("merge", True):
+        sources = [Path(pack["private"]).expanduser()] if pack.get("private") else []
+        sources += [Path(p).expanduser() for p in pack.get("fallbacks", [])]
+        source_fields = collect_source_fields(sources)
+        files, changed = merge_texts(target, source_fields, write=True)
+        print(f"{name}: {files} arquivos atualizados, {changed} campos de texto substituidos.")
+    else:
+        print(f"{name}: copiado como base PT-BR existente.")
+
+
+def load_packs(args) -> list[dict]:
+    if args.config:
+        packs = json.loads(Path(args.config).read_text(encoding="utf-8"))
+        if not isinstance(packs, list) or not packs:
+            raise SystemExit("config deve ser uma lista nao vazia de pacotes")
+        return packs
+    if not (args.name and args.public):
+        raise SystemExit("informe --config ou --name e --public")
+    return [{
+        "name": args.name,
+        "public": args.public,
+        "private": args.private,
+        "fallbacks": args.fallback,
+        "merge": not args.no_merge,
+    }]
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--config", help="JSON file with the pack list")
+    parser.add_argument("--name", help="pack folder name inside the repository")
+    parser.add_argument("--public", help="public ftbquests folder to copy from")
+    parser.add_argument("--private", help="private instance ftbquests folder with translations")
+    parser.add_argument("--fallback", action="append", default=[],
+                        help="extra source folder; repeatable")
+    parser.add_argument("--no-merge", action="store_true",
+                        help="only copy, without merging translated text")
+    parser.add_argument("--root", default=str(ROOT),
+                        help="repository root (default: parent of tools/)")
+    parser.add_argument("--yes", action="store_true",
+                        help="actually write; without it, only prints the plan")
+    args = parser.parse_args(argv)
+    for pack in load_packs(args):
+        process_pack(pack, Path(args.root), execute=args.yes)
+    if not args.yes:
+        print("Dry-run: nada foi alterado. Rode com --yes para executar.")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
