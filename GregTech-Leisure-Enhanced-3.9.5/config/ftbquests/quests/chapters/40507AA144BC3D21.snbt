@@ -1076,7 +1076,7 @@
 		}
 		{
 			dependencies: ["2C3C46AC660CC54E"]
-			description: ["Opcional. Pessoalmente, acho a Starspinner (星璇号) mais forte"]
+			description: ["Opcional. Pessoalmente, acho a Starspinner mais forte"]
 			icon_scale: 1.3d
 			id: "04AAE00320F3AF3D"
 			quest_enhance_disable_scroll_paging: false

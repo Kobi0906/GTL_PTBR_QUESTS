@@ -18,5 +18,5 @@
 		{ item: "dishanhai:infinite_coin" }
 		{ item: "dishanhai:coin_secondary", weight: 20.0f }
 	]
-	title: "高级货币"
+	title: "Advanced Currency"
 }

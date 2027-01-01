@@ -21,5 +21,5 @@
 		{ item: "gt_shanhai:me_requestable_input_bus", weight: 5.0f }
 		{ item: "gt_shanhai:cosmic_clean_gravity_maintenance_hatch", weight: 5.0f }
 	]
-	title: "随机仓室"
+	title: "Compartimento aleatório"
 }

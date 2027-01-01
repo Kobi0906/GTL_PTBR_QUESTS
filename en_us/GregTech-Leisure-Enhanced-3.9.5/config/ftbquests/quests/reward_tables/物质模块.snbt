@@ -20,5 +20,5 @@
 		{ item: "dishanhai:wzcz3", weight: 0.2f }
 		{ item: "dishanhai:reality_anchor_module", weight: 0.1f }
 	]
-	title: "随机模块"
+	title: "Random Module"
 }

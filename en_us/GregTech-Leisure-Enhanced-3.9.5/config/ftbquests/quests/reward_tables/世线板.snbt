@@ -20,5 +20,5 @@
 		{ item: "dishanhai:wl_board_max", random_bonus: 10, weight: 0.5f }
 		{ item: "dishanhai:wl_board_eternal", random_bonus: 8, weight: 0.1f }
 	]
-	title: "随机世线板"
+	title: "Random Worldline Plate"
 }

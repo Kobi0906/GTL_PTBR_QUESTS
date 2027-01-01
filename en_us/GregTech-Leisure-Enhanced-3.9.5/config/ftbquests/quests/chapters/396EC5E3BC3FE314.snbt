@@ -14,7 +14,7 @@
 		{
 			dependencies: ["46F82A0A3D57C225"]
 			description: [
-				"&6&l» 进入蒸汽时代"
+				"&6&l» Entering the Steam Age"
 				"&f- Get the bronze ingot and you can start the age of steam!"
 				"&f- Take courage and step towards the first voltage of GregTech!"
 				""
@@ -921,7 +921,7 @@
 		{
 			dependencies: ["707E5114B7979898"]
 			description: [
-				"&f- 你的第一颗ULV电路，你需要用它帮忙做更便宜的，做几个就够了"
+				"&f- Your first ULV circuit. You will use it to make cheaper ones; a few are enough"
 			]
 			icon_scale: 2.0d
 			id: "5CD26DECB937FC71"

@@ -832,7 +832,7 @@
 			dependencies: ["0A2D46609F5C3CAB"]
 			description: [
 		"An upgraded version of the large void mining machine"
-		"大幅度提升了效率 支持安装并行控制仓"
+		"Greatly improves efficiency and supports installing a parallel control hatch"
 	]
 			icon_scale: 2.0d
 			id: "1AB557B3207FF370"

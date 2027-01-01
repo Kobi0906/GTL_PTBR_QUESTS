@@ -12,5 +12,5 @@
 		{ item: "dishanhai:naquadah_coin", random_bonus: 10 }
 		{ item: "dishanhai:neutronium_coin", random_bonus: 5 }
 	]
-	title: "普通货币奖励"
+	title: "Recompensa em moeda comum"
 }

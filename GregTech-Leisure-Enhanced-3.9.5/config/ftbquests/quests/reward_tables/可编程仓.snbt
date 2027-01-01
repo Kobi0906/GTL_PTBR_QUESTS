@@ -19,5 +19,5 @@
 		{ count: 18, item: "gt_shanhai:opv_programmable_hatch", random_bonus: 20 }
 		{ count: 12, item: "gt_shanhai:programmable_hatch", random_bonus: 15 }
 	]
-	title: "可编程仓"
+	title: "Compartimento programável"
 }

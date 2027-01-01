@@ -15,5 +15,5 @@
 		{ item: "dishanhai:wzhy" }
 		{ item: "dishanhai:wzsw", weight: 0.5f }
 	]
-	title: "基础模块抽奖"
+	title: "Basic Module Raffle"
 }

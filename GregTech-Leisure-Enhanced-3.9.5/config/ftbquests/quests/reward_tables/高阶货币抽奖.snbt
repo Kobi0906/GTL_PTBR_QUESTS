@@ -17,5 +17,5 @@
 		{ item: "dishanhai:star_gate_crystal_slurry_coin", random_bonus: 2, weight: 0.1f }
 		{ item: "dishanhai:spacetime_coin", random_bonus: 100, weight: 20.0f }
 	]
-	title: "高阶货币"
+	title: "Moeda de alto nível"
 }
