@@ -89,19 +89,22 @@ def extract_file(path: Path, root: Path, source_lang: str):
     text = path.read_text(encoding="utf-8")
     relpath = str(path.relative_to(root)).replace("\\", "/")
     seen_spans: set[tuple[int, int]] = set()
-    single_spans = [(match.start(), match.end()) for match in SINGLE_STRING_RE.finditer(text)]
+    all_spans = ([(match.start(), match.end()) for match in DOUBLE_STRING_RE.finditer(text)]
+                 + [(match.start(), match.end()) for match in SINGLE_STRING_RE.finditer(text)])
 
-    def inside_single(span: tuple[int, int]) -> bool:
-        # A double-quoted string inside a single-quoted one is part of the
-        # outer string (item NBT text components), not a separate entry.
+    def inside_another(span: tuple[int, int]) -> bool:
+        # A quoted string inside another quoted string is part of the outer
+        # string (item NBT text components, quoted speech), not a separate
+        # entry. Only the outermost string is extracted.
         start, end = span
-        return any(start > s_start and end < s_end for s_start, s_end in single_spans)
+        return any(o_start <= start and end <= o_end and (o_end - o_start) > (end - start)
+                   for o_start, o_end in all_spans)
 
     for regex, quote, decoder in ((DOUBLE_STRING_RE, "double", decode_double),
                                   (SINGLE_STRING_RE, "single", decode_single)):
         for match in regex.finditer(text):
             span = (match.start(), match.end())
-            if quote == "double" and inside_single(span):
+            if inside_another(span):
                 continue
             if span in seen_spans:
                 continue
@@ -163,7 +166,7 @@ def cmd_extract(args):
 def cmd_apply(args):
     source_root = Path(args.root)
     out_root = Path(args.out)
-    rows = [row for row in read_jsonl(Path(args.translations)) if row.get("translation")]
+    rows = [row for row in read_jsonl(Path(args.translations)) if (row.get("translation") or "").strip()]
     warnings = token_warnings(rows)
     cjk = [row for row in rows if CJK_RE.search(row["translation"])]
     if (warnings or cjk) and not args.allow_warnings:
@@ -211,7 +214,7 @@ def cmd_merge(args):
         paths = sorted(Path().glob(input_text)) if any(char in input_text for char in "*?[") else [Path(input_text)]
         for path in paths:
             for row in read_jsonl(path):
-                if row.get("translation"):
+                if (row.get("translation") or "").strip():
                     updates[row["id"]] = row["translation"]
     changed = 0
     for row in rows:
@@ -226,7 +229,7 @@ def cmd_merge(args):
 def token_warnings(rows: list[dict]) -> list[tuple]:
     warnings = []
     for row in rows:
-        if not row.get("translation"):
+        if not (row.get("translation") or "").strip():
             continue
         before = row.get("protected") or protected_tokens(row["source"])
         after = protected_tokens(row["translation"])
@@ -239,7 +242,7 @@ def token_warnings(rows: list[dict]) -> list[tuple]:
 
 def cmd_check(args) -> int:
     rows = read_jsonl(Path(args.translations))
-    done = [row for row in rows if row.get("translation")]
+    done = [row for row in rows if (row.get("translation") or "").strip()]
     pending = len(rows) - len(done)
     cjk = sum(1 for row in done if CJK_RE.search(row["translation"]))
     warnings = token_warnings(rows)

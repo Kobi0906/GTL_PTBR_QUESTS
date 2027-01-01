@@ -35,6 +35,9 @@ class CheckTests(unittest.TestCase):
     def test_remaining_chinese_fails(self):
         self.assertEqual(self.check([row("开始游戏", "Comece 开始")]), 1)
 
+    def test_whitespace_only_translation_is_pending(self):
+        self.assertEqual(self.check([row("开始", "   ")]), 1)
+
     def test_broken_protected_token_fails(self):
         self.assertEqual(self.check([row("开始 &a游戏 {player}", "Comece o jogo")]), 1)
 
@@ -66,6 +69,16 @@ class ExtractTests(unittest.TestCase):
             rows = list(st.extract_file(path, root, "zh"))
             self.assertEqual(len(rows), 1)
             self.assertEqual(rows[0]["quote"], "single")
+
+
+    def test_nested_quotes_extract_only_outermost(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "a.snbt"
+            path.write_text("{title: \"他说'开始'的话\"}", encoding="utf-8")
+            rows = list(st.extract_file(path, root, "zh"))
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["quote"], "double")
 
 
 if __name__ == "__main__":
