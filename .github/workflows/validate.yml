@@ -1,0 +1,45 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "tools/**"
+      - ".github/workflows/validate.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  tools:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile tools
+        run: python -m compileall -q tools
+      - name: Validate JSON files in tools
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          bad = []
+          for path in sorted(Path("tools").glob("*.json")):
+              try:
+                  json.loads(path.read_text(encoding="utf-8"))
+              except Exception as exc:
+                  bad.append(f"{path}: {exc}")
+          if bad:
+              raise SystemExit("\n".join(bad))
+          print("JSON OK")
+          PY
+      - name: Run unit tests
+        working-directory: tools
+        run: python -m unittest discover -v
