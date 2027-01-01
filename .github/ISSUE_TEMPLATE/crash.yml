@@ -1,0 +1,50 @@
+name: Crash ou erro de instalação
+description: O jogo ou o servidor não abre, crasha ou a importação falha
+title: "[crash] "
+labels: ["crash"]
+body:
+  - type: input
+    id: versao
+    attributes:
+      label: Versão e arquivo baixado
+      description: Versão do pacote, idioma e nome do arquivo importado.
+      placeholder: "Ex.: Enhanced 4.0.2, GregTech-Leisure-Enhanced-4.0.2-pt_br.mrpack"
+    validations:
+      required: true
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Ambiente
+      options:
+        - Cliente (Prism Launcher)
+        - Cliente (outro launcher)
+        - Servidor dedicado
+    validations:
+      required: true
+  - type: input
+    id: java
+    attributes:
+      label: Versão do Java
+      placeholder: "Ex.: Java 21"
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que você fez e o que aconteceu
+      description: Passo a passo até o erro e em que momento ele acontece (importação, abertura, criação de mundo, entrada no mundo...).
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Anexe o latest.log e o crash report, se houver. Sem o log, geralmente não dá para identificar a causa.
+    validations:
+      required: true
+  - type: checkboxes
+    id: backup
+    attributes:
+      label: Backup
+      options:
+        - label: Fiz backup do mundo antes de atualizar de versão
