@@ -31,6 +31,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            GregTech-Leisure-Enhanced-4.0
+            GregTech-Leisure-Enhanced-3.9.5
+            GTL-11TH
+            en_us/GregTech-Leisure-Enhanced-4.0
+            en_us/GregTech-Leisure-Enhanced-3.9.5
+            en_us/GTL-11TH
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -64,3 +73,9 @@ jobs:
           --strict-pack en_us/GregTech-Leisure-Enhanced-4.0
           --strict-pack en_us/GregTech-Leisure-Enhanced-3.9.5
           --strict-pack en_us/GTL-11TH
+          --pack GregTech-Leisure-Enhanced-4.0
+          --pack GregTech-Leisure-Enhanced-3.9.5
+          --pack GTL-11TH
+          --pack en_us/GregTech-Leisure-Enhanced-4.0
+          --pack en_us/GregTech-Leisure-Enhanced-3.9.5
+          --pack en_us/GTL-11TH
