@@ -29,7 +29,13 @@ from quest_text import fields, strings
 
 CJK = re.compile(r"[㐀-䶿一-鿿豈-﫿]")
 # Custom material glyphs that intentionally stay in Chinese.
-CJK_ALLOWLIST = set("鿫鿏鿭")
+CJK_ALLOWLIST = set("鿫鿏鿭鿔锘铹")
+# Pattern-provider mapping names that must be typed exactly as shown, so the
+# Chinese term stays in the translated text next to its translation.
+CJK_ALLOWED_TERMS = ("聚爆", "电路装配", "超时空", "电路组装")
+# Credits chapter: contributor and sponsor nicknames are proper names and
+# stay in Chinese in every language.
+CJK_EXEMPT_FILES = {"1051E55CD6BF7E7B.snbt"}
 # FTB Quests object ids are 16 hex characters. Item ids inside tasks and
 # rewards also use an "id:" key ("minecraft:iron_ingot"), so matching every
 # id: value would report thousands of false duplicates.
@@ -52,6 +58,8 @@ def discover_packs(root: Path) -> list[tuple[str, Path]]:
 
 
 def has_untranslated_cjk(text: str) -> bool:
+    for term in CJK_ALLOWED_TERMS:
+        text = text.replace(term, "")
     return any(ch not in CJK_ALLOWLIST for ch in CJK.findall(text))
 
 
@@ -83,7 +91,8 @@ def validate_pack(name: str, pack_dir: Path) -> dict:
             continue
         for (ident, key), node in text_nodes.items():
             text_fields += 1
-            if any(has_untranslated_cjk(value) for value in strings(node)):
+            if path.name not in CJK_EXEMPT_FILES and any(
+                    has_untranslated_cjk(value) for value in strings(node)):
                 cjk_fields += 1
                 errors.append(f"{rel}: {key} of {ident} still contains Chinese text")
 
