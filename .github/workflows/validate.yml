@@ -6,10 +6,22 @@ on:
     paths:
       - "tools/**"
       - ".github/workflows/validate.yml"
+      - "GregTech-Leisure-Enhanced-4.0/**"
+      - "GregTech-Leisure-Enhanced-3.9.5/**"
+      - "GTL-11TH/**"
+      - "en_us/GregTech-Leisure-Enhanced-4.0/**"
+      - "en_us/GregTech-Leisure-Enhanced-3.9.5/**"
+      - "en_us/GTL-11TH/**"
   pull_request:
     paths:
       - "tools/**"
       - ".github/workflows/validate.yml"
+      - "GregTech-Leisure-Enhanced-4.0/**"
+      - "GregTech-Leisure-Enhanced-3.9.5/**"
+      - "GTL-11TH/**"
+      - "en_us/GregTech-Leisure-Enhanced-4.0/**"
+      - "en_us/GregTech-Leisure-Enhanced-3.9.5/**"
+      - "en_us/GTL-11TH/**"
 
 permissions:
   contents: read
@@ -43,3 +55,12 @@ jobs:
       - name: Run unit tests
         working-directory: tools
         run: python -m unittest discover -v
+      - name: Validate translations
+        run: >
+          python tools/validate_translations.py
+          --strict-pack GregTech-Leisure-Enhanced-4.0
+          --strict-pack GregTech-Leisure-Enhanced-3.9.5
+          --strict-pack GTL-11TH
+          --strict-pack en_us/GregTech-Leisure-Enhanced-4.0
+          --strict-pack en_us/GregTech-Leisure-Enhanced-3.9.5
+          --strict-pack en_us/GTL-11TH
