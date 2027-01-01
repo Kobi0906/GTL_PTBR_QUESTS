@@ -89,16 +89,19 @@ def extract_file(path: Path, root: Path, source_lang: str):
     text = path.read_text(encoding="utf-8")
     relpath = str(path.relative_to(root)).replace("\\", "/")
     seen_spans: set[tuple[int, int]] = set()
-    double_spans = [(match.start(), match.end()) for match in DOUBLE_STRING_RE.finditer(text)]
+    single_spans = [(match.start(), match.end()) for match in SINGLE_STRING_RE.finditer(text)]
 
-    def inside_double(span: tuple[int, int]) -> bool:
+    def inside_single(span: tuple[int, int]) -> bool:
+        # A double-quoted string inside a single-quoted one is part of the
+        # outer string (item NBT text components), not a separate entry.
         start, end = span
-        return any(start > d_start and end < d_end for d_start, d_end in double_spans)
+        return any(start > s_start and end < s_end for s_start, s_end in single_spans)
 
-    for regex, quote, decoder in ((DOUBLE_STRING_RE, "double", decode_double),):
+    for regex, quote, decoder in ((DOUBLE_STRING_RE, "double", decode_double),
+                                  (SINGLE_STRING_RE, "single", decode_single)):
         for match in regex.finditer(text):
             span = (match.start(), match.end())
-            if quote == "single" and inside_double(span):
+            if quote == "double" and inside_single(span):
                 continue
             if span in seen_spans:
                 continue
@@ -161,6 +164,14 @@ def cmd_apply(args):
     source_root = Path(args.root)
     out_root = Path(args.out)
     rows = [row for row in read_jsonl(Path(args.translations)) if row.get("translation")]
+    warnings = token_warnings(rows)
+    cjk = [row for row in rows if CJK_RE.search(row["translation"])]
+    if (warnings or cjk) and not args.allow_warnings:
+        for warning in warnings[:40]:
+            print("!", *warning)
+        raise SystemExit(
+            f"Apply abortado: {len(warnings)} avisos de tokens protegidos e "
+            f"{len(cjk)} traducoes ainda com chines. Corrija ou use --allow-warnings.")
     if out_root.exists():
         if not args.force:
             raise SystemExit(f"Saida ja existe: {out_root}. Use --force.")
@@ -212,24 +223,39 @@ def cmd_merge(args):
     print(f"Arquivo: {args.out}")
 
 
-def cmd_check(args):
-    rows = read_jsonl(Path(args.translations))
-    done = [row for row in rows if row.get("translation")]
-    cjk = sum(1 for row in done if CJK_RE.search(row["translation"]))
+def token_warnings(rows: list[dict]) -> list[tuple]:
     warnings = []
-    for row in done:
+    for row in rows:
+        if not row.get("translation"):
+            continue
         before = row.get("protected") or protected_tokens(row["source"])
         after = protected_tokens(row["translation"])
         for key in ("format", "resources", "placeholders"):
             if before.get(key, []) != after.get(key, []):
-                warnings.append((row["id"], row["relpath"], row.get("line", 0), key, before.get(key, []), after.get(key, [])))
+                warnings.append((row["id"], row["relpath"], row.get("line", 0), key,
+                                 before.get(key, []), after.get(key, [])))
+    return warnings
+
+
+def cmd_check(args) -> int:
+    rows = read_jsonl(Path(args.translations))
+    done = [row for row in rows if row.get("translation")]
+    pending = len(rows) - len(done)
+    cjk = sum(1 for row in done if CJK_RE.search(row["translation"]))
+    warnings = token_warnings(rows)
     print(f"Entradas: {len(rows)}")
     print(f"Traduzidas: {len(done)}")
-    print(f"Pendentes: {len(rows) - len(done)}")
+    print(f"Pendentes: {pending}")
     print(f"Traducoes ainda com chines: {cjk}")
     print(f"Avisos de tokens protegidos: {len(warnings)}")
     for warning in warnings[:40]:
         print("!", *warning)
+    if pending or cjk or warnings:
+        print("Check FALHOU: ha pendencias, chines restante ou tokens quebrados.",
+              file=sys.stderr)
+        return 1
+    print("Check OK.")
+    return 0
 
 
 def main():
@@ -257,11 +283,13 @@ def main():
     apply.add_argument("--translations", required=True)
     apply.add_argument("--out", required=True)
     apply.add_argument("--force", action="store_true")
+    apply.add_argument("--allow-warnings", action="store_true",
+                       help="aplica mesmo com tokens quebrados ou chines restante")
     apply.set_defaults(func=cmd_apply)
 
     args = parser.parse_args()
-    args.func(args)
+    return args.func(args) or 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
