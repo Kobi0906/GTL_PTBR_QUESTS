@@ -35,7 +35,7 @@
 			description: [
 		"Your cables need to start using higher grade rubber and resin"
 		""
-		"建议线缆统一使用同一种高级橡胶"
+		"It is recommended to use the same type of advanced rubber for all cables"
 		""
 		"Note that the two high-grade rubbers will have exclusive formulas in the future, as will ordinary rubber."
 	]
@@ -22229,7 +22229,7 @@
 		""
 		"The tag inventory bus/bin is used in the same way as the tag storage bus"
 		""
-		"注意：1.由于在进入存档时AE需要重新组网，库存仓室会在一段很短的时间内断网进而导致无法使机器获得输入"
+		"Note: 1. When entering the world, AE needs to reform its network, so inventory hatches will briefly disconnect and machines will not receive inputs"
 		""
 		"2. Multiple inventory input bins/buses in the same multi-block structure cannot be marked with the same content."
 	]

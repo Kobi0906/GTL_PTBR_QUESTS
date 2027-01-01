@@ -613,12 +613,12 @@
 				"4059A907154E2865"
 			]
 			description: [
-		"同时也是装配线，电路装配线的激光版本，耗时倍数0.4，拥有无损超频"
+		"Também é uma linha de montagem, a versão a laser da linha de montagem de circuitos, com multiplicador de tempo de 0,4 e overclock sem perdas"
 		""
-		"&c&l注意无论是否需要研究都必须连接数据库！！！&r&r&r"
-		"多方块成型只需要&b&l过滤器机械方块"
+		"&c&lAtenção: é preciso conectar ao banco de dados, precise de pesquisa ou não!!!&r&r&r"
+		"Para formar o multibloco, basta o &b&lbloco mecânico de filtro"
 		""
-		"注意：如果使用电路装配线模式，在使用样板总成的前提下更换机器人的同时要清除掉配方缓存（把样板拿出来放回去，挖掉样板总成再放回去等等），否则会出现更换后样板总成不识别新的机器人导致无法合成的问题"
+		"Atenção: se usar o modo de linha de montagem de circuitos, ao trocar o robô com o conjunto de padrões instalado é preciso limpar o cache de receitas (tirar o padrão e colocá-lo de volta, quebrar o conjunto de padrões e recolocá-lo etc.), senão o conjunto de padrões não reconhece o novo robô e a fabricação falha"
 		""
 		"&6&l» Recursos principais"
 		"&f- Com o paralelismo de tipo de receita cruzada extremamente nobre &b&f, uma máquina pode lidar com todos os tipos de receita suportados simultaneamente."

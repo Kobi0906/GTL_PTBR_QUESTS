@@ -14,5 +14,5 @@
 		{ item: "dishanhai:wzgl", weight: 2.0f }
 		{ item: "dishanhai:wzhy" }
 	]
-	title: "基础模块抽奖"
+	title: "Sorteio de módulo básico"
 }

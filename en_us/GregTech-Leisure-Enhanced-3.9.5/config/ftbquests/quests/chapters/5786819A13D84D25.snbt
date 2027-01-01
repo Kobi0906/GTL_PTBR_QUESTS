@@ -613,12 +613,12 @@
 				"4059A907154E2865"
 			]
 			description: [
-		"同时也是装配线，电路装配线的激光版本，耗时倍数0.4，拥有无损超频"
+		"It is also an assembly line, the laser version of the circuit assembly line, with a 0.4 time multiplier and lossless overclocking"
 		""
-		"&c&l注意无论是否需要研究都必须连接数据库！！！&r&r&r"
-		"多方块成型只需要&b&l过滤器机械方块"
+		"&c&lNote: you must connect to the database whether research is required or not!!!&r&r&r"
+		"To form the multiblock, you only need the &b&lfilter machine block"
 		""
-		"注意：如果使用电路装配线模式，在使用样板总成的前提下更换机器人的同时要清除掉配方缓存（把样板拿出来放回去，挖掉样板总成再放回去等等），否则会出现更换后样板总成不识别新的机器人导致无法合成的问题"
+		"Note: if you use circuit assembly line mode, when swapping the robot with a pattern assembly installed you must clear the recipe cache (take the pattern out and put it back, break the pattern assembly and replace it, etc.), otherwise the pattern assembly will not recognize the new robot and crafting will fail"
 		""
 		"&6&l» Core Features"
 		"&f- With the extremely noble &bcross-recipe type parallelism &f, one machine can handle all supported recipe types simultaneously."

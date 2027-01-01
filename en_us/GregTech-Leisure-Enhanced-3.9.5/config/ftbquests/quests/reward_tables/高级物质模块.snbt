@@ -16,5 +16,5 @@
 		{ item: "dishanhai:wzsw", weight: 0.25f }
 		{ item: "dishanhai:wzcx", weight: 0.15f }
 	]
-	title: "高级物质模块"
+	title: "Advanced Matter Module"
 }

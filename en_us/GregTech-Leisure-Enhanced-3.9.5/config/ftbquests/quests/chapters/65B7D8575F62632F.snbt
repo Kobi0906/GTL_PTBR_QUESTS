@@ -695,7 +695,7 @@
 				"027197A71E630966"
 				"360787FE602FBF66"
 			]
-			description: [ "你现在只能用四氯化钛制作钛锭" ]
+			description: [ "For now, you can only make titanium ingots from titanium tetrachloride" ]
 			id: "74D9136DE32F9129"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -721,7 +721,7 @@
 		"&f- Generates electricity without any fuel or maintenance"
 		""
 		"&7▌ Suggestions:"
-		"&l&6在机器上放置末地水晶即可"
+		"&l&6Just place an End Crystal on the machine"
 	]
 			id: "33B057D830449C50"
 			quest_enhance_disable_scroll_paging: false
@@ -751,7 +751,7 @@
 		""
 		"&a&l» Operation steps"
 		"&a- 0. &fOpen the adaptive distribution network system terminal, click on permission control, and enter your fingerprint."
-		"&a- 1. &f将频率设置调整为 &e1&f。"
+		"&a- 1. &fSet the frequency to &e1&f"
 		"&a- 2. &fUse network configuration flash &aLeft click &fClick on the terminal to complete the binding."
 		"&aleft button &f&aleft button &f&aleft button &f&aleft button &f&aleft button &f&aleft button &f&aleft button &f&aLeft button &f"
 		"&a- 3. &fPut 64 &e&fgrid energy warehouses of the same level into the terminal."

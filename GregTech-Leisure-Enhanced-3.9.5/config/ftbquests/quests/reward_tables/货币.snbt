@@ -14,5 +14,5 @@
 		{ count: 16, item: "dishanhai:neutronium_coin", random_bonus: 100, weight: 3.0f }
 		{ count: 4, item: "dishanhai:dog_coins", random_bonus: 8 }
 	]
-	title: "高级货币抽奖"
+	title: "Sorteio de moeda avançada"
 }

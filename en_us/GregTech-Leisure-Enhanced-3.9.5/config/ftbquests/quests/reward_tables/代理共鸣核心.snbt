@@ -12,7 +12,7 @@
 					Icon: "dishanhai_item:item/stupid_coin"
 				}
 			}
-			title: "什么也没有"
+			title: "Nothing"
 			type: "toast"
 			weight: 40.0f
 		}
@@ -35,5 +35,5 @@
 		{ item: "dishanhai:proxy_resonance_core_mk6a", weight: 0.6f }
 		{ item: "dishanhai:proxy_resonance_core_mk6b", weight: 3.0f }
 	]
-	title: "代理共鸣核心"
+	title: "Proxy Resonance Core"
 }

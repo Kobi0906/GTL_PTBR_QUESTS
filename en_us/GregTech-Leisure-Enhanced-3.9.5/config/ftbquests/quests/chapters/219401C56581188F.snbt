@@ -1101,7 +1101,7 @@
 		""
 		"&6&l» Opening steps"
 		"&f- &aNormal mode &f: It takes 5 seconds and the output is calculated according to the formula."
-		"&f- &a跨配方模式&f：必须在右下角主槽位放入 &e1个普通星阵&f（不收压缩星阵），此时UU增幅液与UU物质成功率锁定为100%，耗时固定为1秒，但额外消耗 &e16倍 &f总能耗。"
+		"&f- &aCross-recipe mode&f : place &e1 regular star array&f in the main slot at the bottom right (compressed star arrays are not accepted). The UU amplifier and UU matter success rates are locked at 100% and the time is fixed at 1 second, but it consumes an extra &e16x &ftotal energy."
 		""
 		"&6&l» Maximize efficiency"
 		""

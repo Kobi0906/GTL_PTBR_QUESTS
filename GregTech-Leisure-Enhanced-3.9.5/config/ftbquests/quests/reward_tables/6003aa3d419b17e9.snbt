@@ -25,5 +25,5 @@
 		{ item: "gtceu:molecular_assembler_matrix" }
 		{ count: 56, item: "gtceu:naquadah_alloy_frame" }
 	]
-	title: "分子操作者"
+	title: "Manipulador molecular"
 }

@@ -43,7 +43,7 @@
 				"&f- This is a pure technology integration package that takes you through the complete process of climbing the technology tree."
 				"&f- You will witness the spectacular multi-block giant machine, experience the ultimate efficiency of magic modification, and enjoy the super refreshing fun of stacking."
 				""
-				"&4此版本非GregTech Leisure官方版本，请注意辨别。"
+				"&4This is not an official GregTech Leisure version. Please be careful."
 				"&4If you want to play the official version of GregTech Leisure, please go to the official channel to get it."
 				""
 				"&e&l» Now, let me ask you a question:"
@@ -364,7 +364,7 @@
 				""
 				"&6&l» Main parameters"
 				"&f- Machine processing speed: &e0.2 &f(i.e. 5 times faster)"
-				"&f- 原始虚空采矿机：&a开启"
+				"&f- Primitive Void Miner: &aOn"
 				"&f- Mineral processing magnification: &e3 times"
 				""
 				"&4&l» Important reminder: GTL Additions super sample assembly"
@@ -1489,7 +1489,7 @@
 				"&4&l» Cutting tool"
 				"&c- When using the shear tool, try not to rotate, otherwise some NBT data of the block may be lost."
 				""
-				"&6&l» 无线仓室"
+				"&6&l» Wireless Hatch"
 				"&f- The wireless energy warehouse, wireless power warehouse, and wireless laser warehouse placed or copied using the above tools need to be manually bound to the wireless network by right-clicking the &dflash memory &f."
 				"&c- If not bound, the warehouse will be unable to interact with the wireless network, resulting in no power or output."
 			]
@@ -1588,7 +1588,7 @@
 			dependencies: ["71A79CC3C94E4126"]
 			description: [
 				"Don't click on this mission. This mission is just to prevent you from triggering the achievement \"The Eyes Are Like a Torch\" in the future."
-				"如果你感觉没必要 想完成全部任务 可以点这个任务"
+				"If you feel it is unnecessary and want to complete all quests, you can click this quest"
 			]
 			id: "7EC485E306E518CA"
 			quest_enhance_disable_scroll_paging: false

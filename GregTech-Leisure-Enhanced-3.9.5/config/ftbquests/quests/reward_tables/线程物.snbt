@@ -11,5 +11,5 @@
 		{ item: "dishanhai:thread_shard_4", weight: 5.0f }
 		{ item: "dishanhai:time_reversal_protocol", weight: 0.05f }
 	]
-	title: "线程物品抽奖"
+	title: "Sorteio de item de fio"
 }

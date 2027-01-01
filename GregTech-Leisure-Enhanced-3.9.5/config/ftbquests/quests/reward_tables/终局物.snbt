@@ -10,10 +10,10 @@
 		{ item: "dishanhai:collapse_tear", weight: 10.0f }
 		{
 			description: ""
-			title: "恭喜你抽到了滚木"
+			title: "Parabéns, você sorteou um tronco rolante"
 			type: "toast"
 			weight: 70.0f
 		}
 	]
-	title: "结局物"
+	title: "Item final"
 }

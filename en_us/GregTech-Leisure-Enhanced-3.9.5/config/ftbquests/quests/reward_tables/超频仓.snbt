@@ -18,5 +18,5 @@
 		{ item: "gt_shanhai:opv_overclock_hatch", random_bonus: 2 }
 		{ item: "gt_shanhai:overclock_hatch", random_bonus: 1 }
 	]
-	title: "超频仓"
+	title: "Overclock Hatch"
 }

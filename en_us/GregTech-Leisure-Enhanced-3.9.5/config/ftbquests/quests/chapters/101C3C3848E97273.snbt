@@ -462,7 +462,7 @@
 		"&f- If you see a powder in a recipe that can be obtained through a mineral, don't look for the corresponding mineral."
 		"&f- This mineral can only be obtained later through a large void mining machine or space elevator."
 		""
-		"&f- 目前唯一获取渠道：在化学反应釜中反应三氧化钨粉。"
+		"&f- Currently the only way to obtain it: react tungsten trioxide powder in a chemical reactor."
 	]
 			id: "3A8A37094C997BF8"
 			quest_enhance_disable_scroll_paging: false
@@ -952,7 +952,7 @@
 		}
 		{
 			dependencies: ["0375D068023B13D7"]
-			description: [ "终于不用忍受小碎采了" ]
+			description: [ "Finally, no more putting up with tiny crushed ores" ]
 			icon_scale: 1.3d
 			id: "1EA774CF3D03C009"
 			quest_enhance_disable_scroll_paging: false
