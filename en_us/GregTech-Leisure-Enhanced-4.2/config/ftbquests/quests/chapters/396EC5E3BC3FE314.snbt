@@ -9,7 +9,7 @@
 		{
 			click: "#19A588E594BEF4E9"
 			height: 5.22d
-			hover: ["工业泛用蒸汽机"]
+			hover: ["Industrial Steam Engine"]
 			image: "item:gtl_enhancedcore:industrial_steam_platform"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#4BFC342697BDE75A"
 			height: 0.825d
-			hover: ["烧开第一锅"]
+			hover: ["First Boil"]
 			image: "item:gtceu:lp_steam_solid_boiler"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#335ED39019FC62E7"
 			height: 0.825d
-			hover: ["远古世界"]
+			hover: ["Ancient World"]
 			image: "item:kubejs:reactor_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#6E69F45AEA66D5ED"
 			height: 0.825d
-			hover: ["接入 ME"]
+			hover: ["Connect to ME"]
 			image: "item:ae2:controller"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#19A588E594BEF4E9"
 			height: 0.825d
-			hover: ["蒸汽平台"]
+			hover: ["Steam Platform"]
 			image: "item:gtl_enhancedcore:industrial_steam_platform"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#5CE50DDC960340D8"
 			height: 0.825d
-			hover: ["土法炼钢"]
+			hover: ["Primitive Steelmaking"]
 			image: "item:gtceu:primitive_blast_furnace"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#1AB29FA99478121D"
 			height: 0.825d
-			hover: ["采矿与管道"]
+			hover: ["Mining & Pipes"]
 			image: "item:gtceu:primitive_void_ore"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#5065BEDC95AE564E"
 			height: 0.825d
-			hover: ["手搓电路"]
+			hover: ["Handmade Circuits"]
 			image: "item:gtceu:basic_electronic_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -97,7 +97,7 @@
 		{
 			click: "#328D5CF265FCCCA3"
 			height: 0.825d
-			hover: ["大型锅炉"]
+			hover: ["Large Boiler"]
 			image: "item:gtceu:bronze_large_boiler"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

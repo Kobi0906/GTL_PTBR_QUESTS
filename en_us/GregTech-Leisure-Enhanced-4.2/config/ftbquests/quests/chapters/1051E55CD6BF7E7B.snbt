@@ -9,7 +9,7 @@
 		{
 			click: "#626F62880AFC2843"
 			height: 5.2d
-			hover: ["维度聚焦无尽合成阵列"]
+			hover: ["Dimensional Infinity Crafting Array"]
 			image: "item:gtladditions:dimension_focus_infinity_crafting_array"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#48925ECBCC5D268D"
 			height: 0.825d
-			hover: ["脉冲核心"]
+			hover: ["Pulse Core"]
 			image: "item:kubejs:command_block_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#429AEBE4BF55B1FF"
 			height: 0.825d
-			hover: ["连锁核心"]
+			hover: ["Chain Core"]
 			image: "item:kubejs:chain_command_block_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#5BA55D56C47EA2C4"
 			height: 0.825d
-			hover: ["循环核心"]
+			hover: ["Cycle Core"]
 			image: "item:kubejs:repeating_command_block_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#626F62880AFC2843"
 			height: 0.825d
-			hover: ["无尽合成"]
+			hover: ["Infinity Crafting"]
 			image: "item:gtladditions:dimension_focus_infinity_crafting_array"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#0B87BB83444F0ED0"
 			height: 0.825d
-			hover: ["星阵"]
+			hover: ["Star Array"]
 			image: "item:gtladditions:astral_array"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#1ED0816BECCA098D"
 			height: 0.825d
-			hover: ["创造组件"]
+			hover: ["Creative Components"]
 			image: "item:gtladditions:super_parallel_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#516498830339A0A9"
 			height: 0.825d
-			hover: ["终点"]
+			hover: ["The End"]
 			image: "item:minecraft:dragon_egg"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

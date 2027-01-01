@@ -9,7 +9,7 @@
 		{
 			click: "#63D47FFCCD8CE12E"
 			height: 5.68d
-			hover: ["天基宇宙探测器接收器"]
+			hover: ["Space Probe Receiver"]
 			image: "item:gtceu:space_cosmic_probe_receivers"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#3E5EBC2B23A503C1"
 			height: 0.825d
-			hover: ["鸿蒙之眼"]
+			hover: ["Eye of Primordial Chaos"]
 			image: "item:gtceu:eye_of_harmony"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#63998161D9D731E7"
 			height: 0.825d
-			hover: ["超时空金属"]
+			hover: ["Transdimensional Metal"]
 			image: "item:gtceu:transcendentmetal_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#63D47FFCCD8CE12E"
 			height: 0.825d
-			hover: ["宇宙接收器"]
+			hover: ["Cosmic Receiver"]
 			image: "item:gtceu:space_cosmic_probe_receivers"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#3FBFE193579C28E3"
 			height: 0.825d
-			hover: ["恒星催化剂"]
+			hover: ["Stellar Catalyst"]
 			image: "item:gtceu:dimensionallytranscendentstellarcatalyst_bucket"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#04420B8E0278D7AD"
 			height: 0.825d
-			hover: ["永恒锭"]
+			hover: ["Eternal Ingot"]
 			image: "item:gtceu:eternity_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#296DE95F3BE7DC54"
 			height: 0.825d
-			hover: ["创造之门"]
+			hover: ["Gate of Creation"]
 			image: "item:gtceu:door_of_create"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#0610CD9378D8B0AD"
 			height: 0.825d
-			hover: ["人造恒星"]
+			hover: ["Artificial Star"]
 			image: "item:gtceu:annihilate_generator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -97,7 +97,7 @@
 		{
 			click: "#1A37218D0F8BE570"
 			height: 0.825d
-			hover: ["调律源金"]
+			hover: ["Harmonized Source Gold"]
 			image: "item:gtceu:shirabon_dust"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

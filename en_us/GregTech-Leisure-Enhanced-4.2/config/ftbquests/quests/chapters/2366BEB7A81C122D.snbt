@@ -9,7 +9,7 @@
 		{
 			click: "#7A7C73D046390488"
 			height: 5.68d
-			hover: ["太空电梯"]
+			hover: ["Space Elevator"]
 			image: "item:gtceu:space_elevator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#035C470213E8B4DB"
 			height: 0.825d
-			hover: ["中子素"]
+			hover: ["Neutronium"]
 			image: "item:gtceu:neutronium_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#7A7C73D046390488"
 			height: 0.825d
-			hover: ["太空电梯"]
+			hover: ["Space Elevator"]
 			image: "item:gtceu:space_elevator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#7ADB50ACF5AE1D13"
 			height: 0.825d
-			hover: ["轨道采集"]
+			hover: ["Orbital Collection"]
 			image: "item:gtceu:resource_collection"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#5E7F20C5F8530E1E"
 			height: 0.825d
-			hover: ["生物处理器"]
+			hover: ["Bioprocessor"]
 			image: "item:kubejs:bioware_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#43A7282802A06626"
 			height: 0.825d
-			hover: ["活性芯片"]
+			hover: ["Living Chip"]
 			image: "item:kubejs:bioware_processing_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#53EB6E99F976AF31"
 			height: 0.825d
-			hover: ["电路装配"]
+			hover: ["Circuit Assembly"]
 			image: "item:gtceu:circuit_assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#36A2AF68AE67C70A"
 			height: 0.825d
-			hover: ["部件量产"]
+			hover: ["Mass Part Production"]
 			image: "item:gtceu:component_assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

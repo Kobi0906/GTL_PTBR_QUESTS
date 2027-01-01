@@ -9,7 +9,7 @@
 		{
 			click: "#181A1B6F5AD15F52"
 			height: 5.26d
-			hover: ["超级计算机"]
+			hover: ["Supercomputer"]
 			image: "item:gtceu:super_computation"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#181A1B6F5AD15F52"
 			height: 0.825d
-			hover: ["超级计算"]
+			hover: ["Supercomputing"]
 			image: "item:gtceu:super_computation"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#07B45AA08AA91467"
 			height: 0.825d
-			hover: ["X 射线"]
+			hover: ["X-Rays"]
 			image: "item:kubejs:x_ray_laser"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#26607B94D873E07A"
 			height: 0.825d
-			hover: ["基岩与振金"]
+			hover: ["Bedrock & Vibranium"]
 			image: "item:gtceu:vibranium_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#39F73A63746EE6E8"
 			height: 0.825d
-			hover: ["奇异主机"]
+			hover: ["Singularity Computer"]
 			image: "item:kubejs:exotic_mainframe"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#3076E2C285962350"
 			height: 0.825d
-			hover: ["异星化工"]
+			hover: ["Alien Chemistry"]
 			image: "item:gtladditions:exotic_chemical_complex"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#2AA6041AC73CD47E"
 			height: 0.825d
-			hover: ["龙芯与聚合"]
+			hover: ["Dragon Core & Polymerization"]
 			image: "item:kubejs:draconic_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#78350872B1ACF525"
 			height: 0.825d
-			hover: ["精金冶炼"]
+			hover: ["Adamantite Smelting"]
 			image: "item:gtceu:adamantine_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

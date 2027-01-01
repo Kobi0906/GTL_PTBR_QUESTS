@@ -9,7 +9,7 @@
 		{
 			click: "#2880531AF7540B24"
 			height: 5.05d
-			hover: ["超维度等离子锻炉"]
+			hover: ["Hyperdimensional Plasma Forge"]
 			image: "item:gtceu:dimensionally_transcendent_plasma_forge"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#67588B6F4C26CF4C"
 			height: 0.825d
-			hover: ["质量发生"]
+			hover: ["Mass Generation"]
 			image: "item:gtceu:mass_fabricator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#2880531AF7540B24"
 			height: 0.825d
-			hover: ["等离子锻炉"]
+			hover: ["Plasma Forge"]
 			image: "item:gtceu:dimensionally_transcendent_plasma_forge"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#515737DB7910465C"
 			height: 0.825d
-			hover: ["恒星锻造"]
+			hover: ["Stellar Forging"]
 			image: "item:gtceu:star_ultimate_material_forge_factory"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#5F304D82574BA2D8"
 			height: 0.825d
-			hover: ["约束聚变"]
+			hover: ["Confinement Fusion"]
 			image: "item:gtl_enhancedcore:stellar_confinement_fusion_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#106303E7A3296E76"
 			height: 0.825d
-			hover: ["超短脉冲"]
+			hover: ["Ultrashort Pulse"]
 			image: "item:kubejs:ultrashort_pulse_laser"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#3F242A785D049ADC"
 			height: 0.825d
-			hover: ["飞米电路"]
+			hover: ["Femtometer Circuits"]
 			image: "item:kubejs:fm_chip"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#6C6A3B91957A0B7B"
 			height: 0.825d
-			hover: ["寰宇处理器"]
+			hover: ["Universal Processor"]
 			image: "item:kubejs:cosmic_mainframe"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
