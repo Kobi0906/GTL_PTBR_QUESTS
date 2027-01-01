@@ -9,7 +9,7 @@
 		{
 			click: "#423069D993B77269"
 			height: 4.41d
-			hover: ["空间缩放仪"]
+			hover: ["Escalador Espacial"]
 			image: "item:gtladditions:space_scaling_instrument"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#41B4A5048EBCE287"
 			height: 0.825d
-			hover: ["星能与质子"]
+			hover: ["Energia Estelar e Prótons"]
 			image: "item:kubejs:space_probe_mk2"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#108792B10FDEC848"
 			height: 0.825d
-			hover: ["龙锭"]
+			hover: ["Lingote de Dragão"]
 			image: "item:gtceu:draconium_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#4C667361F07F4243"
 			height: 0.825d
-			hover: ["觉醒核心"]
+			hover: ["Núcleo Despertado"]
 			image: "item:kubejs:awakened_core"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#423069D993B77269"
 			height: 0.825d
-			hover: ["空间缩放"]
+			hover: ["Escala Espacial"]
 			image: "item:gtladditions:space_scaling_instrument"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#2E46491F39351B94"
 			height: 0.825d
-			hover: ["稳定虫洞"]
+			hover: ["Buraco de Minhoca Estável"]
 			image: "item:kubejs:stabilized_wormhole_generator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#32186EFF7020D432"
 			height: 0.825d
-			hover: ["超因果主机"]
+			hover: ["Computador Supracausal"]
 			image: "item:kubejs:supracausal_mainframe"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#00A227F06D7F109E"
 			height: 0.825d
-			hover: ["无尽之锭"]
+			hover: ["Lingote Infinito"]
 			image: "item:avaritia:infinity_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

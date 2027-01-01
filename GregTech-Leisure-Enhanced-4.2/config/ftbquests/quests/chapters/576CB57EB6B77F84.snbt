@@ -10,7 +10,7 @@
 		{
 			click: "#25F672CF48091CEC"
 			height: 4.26d
-			hover: ["进阶超能反应堆"]
+			hover: ["Reator de Superenergia Avançado"]
 			image: "item:gtceu:advanced_hyper_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -21,7 +21,7 @@
 		{
 			click: "#25F672CF48091CEC"
 			height: 0.825d
-			hover: ["超能反应堆"]
+			hover: ["Reator de Superenergia"]
 			image: "item:gtceu:advanced_hyper_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -32,7 +32,7 @@
 		{
 			click: "#4B77B8E853F123C6"
 			height: 0.825d
-			hover: ["十连抽"]
+			hover: ["Sorteio x10"]
 			image: "item:gtceu:gold_credit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -43,7 +43,7 @@
 		{
 			click: "#400F0B799A92376E"
 			height: 0.825d
-			hover: ["无线供电"]
+			hover: ["Energia Sem Fio"]
 			image: "item:kubejs:create_ultimate_battery"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -54,7 +54,7 @@
 		{
 			click: "#7BBBF338330F4793"
 			height: 0.825d
-			hover: ["硅岩反应堆"]
+			hover: ["Reator de Naquadah"]
 			image: "item:gtceu:large_naquadah_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -65,7 +65,7 @@
 		{
 			click: "#5CA04083FCFD26A8"
 			height: 0.825d
-			hover: ["人造恒星"]
+			hover: ["Estrela Artificial"]
 			image: "item:gtceu:annihilate_generator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -76,7 +76,7 @@
 		{
 			click: "#3DEBBDC0BC45921B"
 			height: 0.825d
-			hover: ["末晶谐振器"]
+			hover: ["Ressonador de Cristal Final"]
 			image: "item:gtl_enhancedcore:lv_crystal_resonator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -87,7 +87,7 @@
 		{
 			click: "#262E449DB06D600C"
 			height: 0.825d
-			hover: ["极限反应堆"]
+			hover: ["Reator Extremo"]
 			image: "item:gtl_enhancedcore:extreme_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

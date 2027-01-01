@@ -9,7 +9,7 @@
 		{
 			click: "#650980AB3D2A6AF6"
 			height: 4.56d
-			hover: ["大型集气室"]
+			hover: ["Câmara de Coleta de Gás"]
 			image: "item:gtceu:large_gas_collector"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#5CE474BD971D9A4B"
 			height: 0.825d
-			hover: ["二阶火箭"]
+			hover: ["Foguete Tier 2"]
 			image: "item:kubejs:disabled_rocket_tier_2"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#4C43D30FD9B89965"
 			height: 0.825d
-			hover: ["大电流供电"]
+			hover: ["Energia de Alta Corrente"]
 			image: "item:gtmadvancedhatch:ev_2a_net_energy_input_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#650980AB3D2A6AF6"
 			height: 0.825d
-			hover: ["大型集气"]
+			hover: ["Coleta de Gás Grande"]
 			image: "item:gtceu:large_gas_collector"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#4DDFAAF4A8E0622A"
 			height: 0.825d
-			hover: ["量子之眼"]
+			hover: ["Olho Quântico"]
 			image: "item:gtceu:quantum_eye"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#5B65662B72C369E7"
 			height: 0.825d
-			hover: ["钨钢与力场"]
+			hover: ["Aço-Tungstênio e Campo de Força"]
 			image: "item:gtceu:tungsten_steel_ingot"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#56F6FC6F9E106A2F"
 			height: 0.825d
-			hover: ["纳米处理器"]
+			hover: ["Nanoprocessador"]
 			image: "item:gtceu:nano_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#0889DB18E2C68D67"
 			height: 0.825d
-			hover: ["深空采集"]
+			hover: ["Coleta no Espaço Profundo"]
 			image: "item:kubejs:disabled_rocket_tier_4"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d

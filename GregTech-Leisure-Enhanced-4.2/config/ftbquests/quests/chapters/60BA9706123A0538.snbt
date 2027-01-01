@@ -9,7 +9,7 @@
 		{
 			click: "#07D0D7005DA4F446"
 			height: 4.0d
-			hover: ["电力高炉"]
+			hover: ["Alto-Forno Elétrico"]
 			image: "item:gtceu:electric_blast_furnace"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#6653935113B23F52"
 			height: 0.825d
-			hover: ["无线供电"]
+			hover: ["Energia Sem Fio"]
 			image: "item:gtl_enhancedcore:lv_crystal_resonator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#2D6BB32B642AE8BA"
 			height: 0.825d
-			hover: ["基础加工"]
+			hover: ["Processamento Básico"]
 			image: "item:gtceu:lv_electric_motor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#20F6BF1EDC6EBDC1"
 			height: 0.825d
-			hover: ["白铜线圈"]
+			hover: ["Bobina de Cuproníquel"]
 			image: "item:gtceu:cupronickel_coil_block"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#07D0D7005DA4F446"
 			height: 0.825d
-			hover: ["电力高炉"]
+			hover: ["Alto-Forno Elétrico"]
 			image: "item:gtceu:lv_muffler_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#11B60450D7F3C188"
 			height: 0.825d
-			hover: ["铝与橡胶"]
+			hover: ["Alumínio e Borracha"]
 			image: "item:gtceu:aluminium_gear"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#51A6B6CDC90D7E76"
 			height: 0.825d
-			hover: ["电路工坊"]
+			hover: ["Oficina de Circuitos"]
 			image: "item:gtceu:basic_electronic_circuit"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -86,7 +86,7 @@
 		{
 			click: "#51F0CE5F1BCC78D1"
 			height: 0.825d
-			hover: ["材料加工"]
+			hover: ["Processamento de Materiais"]
 			image: "item:gtceu:steel_plate"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -97,7 +97,7 @@
 		{
 			click: "#3A726EDBF7AC5E5B"
 			height: 0.825d
-			hover: ["仓储物流"]
+			hover: ["Armazenamento e Logística"]
 			image: "item:minecraft:chest"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -108,7 +108,7 @@
 		{
 			click: "#388E5C1034C54D19"
 			height: 0.825d
-			hover: ["迈向中压"]
+			hover: ["Rumo ao MV"]
 			image: "item:gtceu:mv_machine_hull"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -1305,7 +1305,7 @@
 							1L
 						]
 						display: {
-							Name: "{\"text\":\"屠宰元件包\",\"italic\":false}"
+							Name: "{\"text\":\"Kit de Células de Abate\",\"italic\":false}"
 						}
 						ic: 22L
 						internalCurrentPower: 20000.0d

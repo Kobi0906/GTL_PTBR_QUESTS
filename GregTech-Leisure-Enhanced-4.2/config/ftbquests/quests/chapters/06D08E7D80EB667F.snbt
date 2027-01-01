@@ -9,7 +9,7 @@
 		{
 			click: "#7F8C2ECC7CE2BF20"
 			height: 5.0d
-			hover: ["装配线"]
+			hover: ["Linha de Montagem"]
 			image: "item:gtceu:assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -20,7 +20,7 @@
 		{
 			click: "#5C0FDE482C836394"
 			height: 0.825d
-			hover: ["建造工具"]
+			hover: ["Ferramentas de Construção"]
 			image: "item:gtl_enhancedcore:multiblock_builder"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -31,7 +31,7 @@
 		{
 			click: "#0F22A8CE63F369CA"
 			height: 0.825d
-			hover: ["力场与高温"]
+			hover: ["Campo de Força e Calor"]
 			image: "item:gtceu:iv_field_generator"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -42,7 +42,7 @@
 		{
 			click: "#31AC84CBD7C26566"
 			height: 0.825d
-			hover: ["量子芯片"]
+			hover: ["Chip Quântico"]
 			image: "item:gtceu:quantum_processor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -53,7 +53,7 @@
 		{
 			click: "#15580C25FF239402"
 			height: 0.825d
-			hover: ["供电与提速"]
+			hover: ["Energia e Velocidade"]
 			image: "item:gtmadvancedhatch:iv_2a_net_energy_input_hatch"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -64,7 +64,7 @@
 		{
 			click: "#7F8C2ECC7CE2BF20"
 			height: 0.825d
-			hover: ["装配线"]
+			hover: ["Linha de Montagem"]
 			image: "item:gtceu:assembly_line"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -75,7 +75,7 @@
 		{
 			click: "#365298DB6520227A"
 			height: 0.825d
-			hover: ["裂变供热"]
+			hover: ["Calor de Fissão"]
 			image: "item:gtceu:fission_reactor"
 			quest_enhance_exclude_from_box_selection: true
 			rotation: 0.0d
@@ -341,7 +341,7 @@
 								bufferPos: -17592186257408L
 								dimension: "kubejs:flat"
 								keepByProduct: 0b
-								name: "合金冶炼炉"
+								name: "Forno de Fundição de Ligas"
 								patterns: [
 									{
 										cacheCount: 1b
